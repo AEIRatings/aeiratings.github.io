@@ -1,61 +1,4 @@
 away team,home team,game date (Pacific)
-Liberty Flames,St. Thomas-Minnesota Tommies,2026-11-27
-St. John's Red Storm,Iowa State Cyclones,2026-11-27
-Vermont Catamounts,Merrimack Warriors,2026-11-27
-Hampton Pirates,UMass Lowell River Hawks,2026-11-27
-Wake Forest Demon Deacons,Memphis Tigers,2026-11-27
-Southern Jaguars,Vanderbilt Commodores,2026-11-27
-South Alabama Jaguars,Fresno State Bulldogs,2026-11-27
-Navy Midshipmen,Fairfield Stags,2026-11-27
-Maine Black Bears,Le Moyne Dolphins,2026-11-27
-Georgetown Hoyas,UCLA Bruins,2026-11-27
-Texas State Bobcats,Louisiana Tech Bulldogs,2026-11-27
-Princeton Tigers,UNC Wilmington Seahawks,2026-11-27
-TCU Horned Frogs,Baylor Bears,2026-11-27
-Bellarmine Knights,Butler Bulldogs,2026-11-27
-La Salle Explorers,Bucknell Bison,2026-11-27
-Colgate Raiders,Hofstra Pride,2026-11-27
-Oregon Ducks,Maryland Terrapins,2026-11-27
-Arkansas-Pine Bluff Golden Lions,Missouri Tigers,2026-11-27
-Radford Highlanders,American University Eagles,2026-11-27
-UMBC Retrievers,George Washington Revolutionaries,2026-11-27
-Cincinnati Bearcats,Boston College Eagles,2026-11-27
-Niagara Purple Eagles,Lafayette Leopards,2026-11-27
-Texas Longhorns,Saint Mary's Gaels,2026-11-27
-Villanova Wildcats,Kansas Jayhawks,2026-11-27
-Marquette Golden Eagles,Texas A&M Aggies,2026-11-27
-Old Dominion Monarchs,Virginia Tech Hokies,2026-11-27
-Drake Bulldogs,Boise State Broncos,2026-11-27
-Michigan Wolverines,Kansas State Wildcats,2026-11-27
-Western Kentucky Hilltoppers,Illinois Fighting Illini,2026-11-27
-Bowling Green Falcons,Indiana Hoosiers,2026-11-27
-Towson Tigers,Pennsylvania Quakers,2026-11-27
-UCF Knights,Georgia Bulldogs,2026-11-27
-Lehigh Mountain Hawks,UC Santa Barbara Gauchos,2026-11-27
-West Virginia Mountaineers,North Carolina Tar Heels,2026-11-27
-Charleston Southern Buccaneers,East Tennessee State Buccaneers,2026-11-27
-Oakland Golden Grizzlies,Houston Cougars,2026-11-27
-Penn State Nittany Lions,Mississippi State Bulldogs,2026-11-27
-Missouri State Bears,Oral Roberts Golden Eagles,2026-11-27
-North Dakota State Bison,North Texas Mean Green,2026-11-27
-Idaho Vandals,Washington State Cougars,2026-11-27
-Northeastern Huskies,Northwestern Wildcats,2026-11-27
-Pacific Tigers,UC Davis Aggies,2026-11-27
-Miami Hurricanes,Alabama Crimson Tide,2026-11-27
-Tennessee Volunteers,Louisville Cardinals,2026-11-27
-Wichita State Shockers,Kentucky Wildcats,2026-11-27
-Jacksonville State Gamecocks,Omaha Mavericks,2026-11-27
-Creighton Bluejays,Gonzaga Bulldogs,2026-11-27
-San Diego State Aztecs,Texas Tech Red Raiders,2026-11-27
-Siena Saints,Seton Hall Pirates,2026-11-28
-Princeton Tigers,St. Thomas-Minnesota Tommies,2026-11-28
-Elon Phoenix,NC State Wolfpack,2026-11-28
-Robert Morris Colonials,Northern Iowa Panthers,2026-11-28
-Wofford Terriers,Purdue Fort Wayne Mastodons,2026-11-28
-Hampton Pirates,Radford Highlanders,2026-11-28
-Vermont Catamounts,Colgate Raiders,2026-11-28
-Alcorn State Braves,Georgia Tech Yellow Jackets,2026-11-28
-North Carolina Central Eagles,Gardner-Webb Runnin' Bulldogs,2026-11-28
 Lehigh Mountain Hawks,Pepperdine Waves,2026-11-28
 Manhattan Jaspers,Morgan State Bears,2026-11-28
 North Florida Ospreys,Columbia Lions,2026-11-28
@@ -82,7 +25,7 @@ Northern Illinois Huskies,Eastern Illinois Panthers,2026-11-28
 Brown Bears,Air Force Falcons,2026-11-28
 North Texas Mean Green,Boise State Broncos,2026-11-28
 Merrimack Warriors,Hofstra Pride,2026-11-28
-Buffalo Bulls,Towson Tigers,2026-11-28
+Towson Tigers,Buffalo Bulls,2026-11-28
 Tennessee Tech Golden Eagles,Eastern Kentucky Colonels,2026-11-28
 McNeese Cowboys,Louisiana Ragin' Cajuns,2026-11-28
 Drexel Dragons,Mount St. Mary's Mountaineers,2026-11-28
@@ -109,6 +52,7 @@ South Carolina State Bulldogs,Duquesne Dukes,2026-11-28
 Stonehill Skyhawks,Notre Dame Fighting Irish,2026-11-28
 California Golden Bears,Minnesota Golden Gophers,2026-11-28
 Loyola Marymount Lions,UC San Diego Tritons,2026-11-28
+Louisville Cardinals,Creighton Bluejays,2026-11-28
 Niagara Purple Eagles,Maine Black Bears,2026-11-29
 Merrimack Warriors,Colgate Raiders,2026-11-29
 Memphis Tigers,Dayton Flyers,2026-11-29
@@ -117,7 +61,6 @@ Radford Highlanders,UMass Lowell River Hawks,2026-11-29
 Dartmouth Big Green,App State Mountaineers,2026-11-29
 Canisius Golden Griffins,UIC Flames,2026-11-29
 North Dakota Fighting Hawks,Green Bay Phoenix,2026-11-29
-Milwaukee Panthers,Oregon State Beavers,2026-11-29
 Howard Bison,Charleston Cougars,2026-11-29
 IU Indianapolis Jaguars,Tulsa Golden Hurricane,2026-11-29
 Utah State Aggies,New Mexico Lobos,2026-11-29
@@ -129,6 +72,7 @@ Rice Owls,Arkansas State Red Wolves,2026-11-29
 NJIT Highlanders,Sacred Heart Pioneers,2026-11-29
 UL Monroe Warhawks,Tulane Green Wave,2026-11-29
 West Georgia Wolves,South Carolina Upstate Spartans,2026-11-29
+Milwaukee Panthers,Oregon State Beavers,2026-11-29
 Vermont Catamounts,Hofstra Pride,2026-11-29
 Le Moyne Dolphins,Lafayette Leopards,2026-11-29
 Western Carolina Catamounts,Charlotte 49ers,2026-11-29
@@ -304,8 +248,8 @@ Utah Valley Wolverines,Long Beach State Beach,2026-12-03
 Sacramento State Hornets,Cal State Fullerton Titans,2026-12-03
 Eastern Washington Eagles,Portland State Vikings,2026-12-03
 California Baptist Lancers,UC San Diego Tritons,2026-12-03
-Columbia Lions,New Haven Chargers,2026-12-04
 Grambling Tigers,Tennessee State Tigers,2026-12-04
+Columbia Lions,New Haven Chargers,2026-12-04
 Brown Bears,Bryant Bulldogs,2026-12-04
 Mount St. Mary's Mountaineers,Niagara Purple Eagles,2026-12-04
 UConn Huskies,Illinois Fighting Illini,2026-12-04
@@ -367,7 +311,6 @@ Georgia State Panthers,UL Monroe Warhawks,2026-12-05
 Wofford Terriers,Mercer Bears,2026-12-05
 Furman Paladins,UNC Greensboro Spartans,2026-12-05
 Richmond Spiders,Old Dominion Monarchs,2026-12-05
-Miami (OH) RedHawks,Buffalo Bulls,2026-12-05
 Western Michigan Broncos,Bowling Green Falcons,2026-12-05
 Wisconsin Badgers,Marquette Golden Eagles,2026-12-05
 New Mexico State Aggies,New Mexico Lobos,2026-12-05
@@ -398,6 +341,7 @@ Houston Christian Huskies,McNeese Cowboys,2026-12-05
 Cal State Northridge Matadors,Cal State Bakersfield Roadrunners,2026-12-05
 Idaho Vandals,Portland State Vikings,2026-12-05
 Samford Bulldogs,Tennessee Tech Golden Eagles,2026-12-05
+Miami (OH) RedHawks,Buffalo Bulls,2026-12-05
 Texas State Bobcats,Houston Cougars,2026-12-05
 East Texas A&M Lions,Stephen F. Austin Lumberjacks,2026-12-05
 Kennesaw State Owls,Austin Peay Governors,2026-12-05
