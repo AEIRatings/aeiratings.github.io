@@ -1,26 +1,26 @@
 Team,Elo,Division,Notes,RatingUpdated
-Buffalo Bills,1102.2470215758717,AFC East,,True
+Buffalo Bills,1102.2470215758717,AFC East,,False
 Miami Dolphins,912.492524381983,AFC East,,False
 New England Patriots,997.9247788885814,AFC East,,False
 New York Jets,925.3753926759119,AFC East,,False
 Baltimore Ravens,941.8398502982644,AFC North,,False
 Cincinnati Bengals,1066.2703551347754,AFC North,,False
 Cleveland Browns,1002.8136724092552,AFC North,,False
-Pittsburgh Steelers,1016.4354823969775,AFC North,,False
+Pittsburgh Steelers,1046.945718524318,AFC North,,True
 Houston Texans,1004.2794131818775,AFC South,,False
 Indianapolis Colts,923.0304877138065,AFC South,,False
 Jacksonville Jaguars,1066.331306366137,AFC South,,False
 Tennessee Titans,901.8661562953101,AFC South,,False
-Denver Broncos,1058.9086188185747,AFC West,,False
-Kansas City Chiefs,1074.2751002002622,AFC West,,True
+Denver Broncos,1028.3983826912342,AFC West,,True
+Kansas City Chiefs,1074.2751002002622,AFC West,,False
 Las Vegas Raiders,940.3692265767371,AFC West,,False
 Los Angeles Chargers,898.5478412865325,AFC West,,False
-Dallas Cowboys,979.450985216377,NFC East,,True
+Dallas Cowboys,979.450985216377,NFC East,,False
 New York Giants,1020.1830589366836,NFC East,,False
-Philadelphia Eagles,939.7972251128034,NFC East,,True
+Philadelphia Eagles,939.7972251128034,NFC East,,False
 Washington Commanders,982.9588525695617,NFC East,,False
-Chicago Bears,1094.5811962549928,NFC North,,True
-Detroit Lions,1062.5711510569467,NFC North,,True
+Chicago Bears,1094.5811962549928,NFC North,,False
+Detroit Lions,1062.5711510569467,NFC North,,False
 Green Bay Packers,1011.7352205470526,NFC North,,False
 Minnesota Vikings,1040.255750336287,NFC North,,False
 Atlanta Falcons,957.1443939149071,NFC South,,False
