@@ -61,6 +61,9 @@
         const rElo = parseFloat(roadElo);
         const hElo = parseFloat(homeElo);
 
+        // A rating of exactly 1000 is the untouched starting rating: no pick.
+        if (rElo === 1000 || hElo === 1000) return { percent: 'No pick', favorite: 'none' };
+
         const roadWinProb = 1 / (1 + Math.pow(10, (hElo - rElo) / 400));
         const homeWinProb = 1 - roadWinProb;
 
