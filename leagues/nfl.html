@@ -6,18 +6,6 @@
   <meta name="theme-color" content="#1d4ed8" />
   <title>NFL Elo Ratings | AEIRatings</title>
   <link rel="stylesheet" href="/assets/style.css" />
-  <style>
-    [hidden]{display:none !important}
-    .h-step{padding:8px 12px;border-radius:10px;border:1px solid var(--border);background:#fff;cursor:pointer;font-size:16px;line-height:1}
-    .h-step:disabled{opacity:.4;cursor:default}
-    .h-up{color:#15803d}
-    .h-down{color:#b91c1c}
-    .h-chip{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:var(--surface);border:1px solid var(--border);font-size:11px;color:var(--muted);vertical-align:middle}
-    .h-games-title{margin:20px 0 6px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-    .h-games{list-style:none;margin:0;padding:0;columns:2 280px;column-gap:24px;font-size:14px}
-    .h-games li{padding:5px 0;border-bottom:1px solid var(--border);break-inside:avoid}
-    .h-win{font-weight:700}
-  </style>
 </head>
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZKH8HFD2C"></script>
@@ -59,13 +47,13 @@
           <option value="team">Team (A → Z)</option>
         </select>
 
-        <label for="nflSeason">Season</label>
-        <select id="nflSeason">
+        <label for="histSeason">Season</label>
+        <select id="histSeason">
           <option value="current" selected>Current</option>
         </select>
         <button type="button" id="h-prev" class="h-step" aria-label="Previous week">‹</button>
-        <label for="nflWeek">Week</label>
-        <select id="nflWeek" disabled><option>Latest</option></select>
+        <label for="histWeek">Week</label>
+        <select id="histWeek" disabled><option>Latest</option></select>
         <button type="button" id="h-next" class="h-step" aria-label="Next week">›</button>
         <label>Rows</label>
         <select id="rowsPerPage">
@@ -96,6 +84,6 @@
   </main>
 
   <script src="/assets/script.js" type="module"></script>
-  <script src="/assets/nfl-history.js" defer></script>
+  <script src="/assets/league-history.js" defer></script>
 </body>
 </html>
