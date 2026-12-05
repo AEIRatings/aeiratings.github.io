@@ -32,8 +32,10 @@
     const as = parseInt(g['away score'], 10), hs = parseInt(g['home score'], 10);
     const pr = roadWin(ae, he);
     const pickAway = pr > 0.5;
-    const decided = as !== hs && ae !== he;
-    return { ...g, ae, he, as, hs, pr, pickAway, pickProb: pickAway ? pr : 1 - pr,
+    // A team still at exactly 1000 (the starting rating) gets no pick.
+    const noPick = ae === 1000 || he === 1000 || ae === he;
+    const decided = as !== hs && !noPick;
+    return { ...g, ae, he, as, hs, pr, pickAway, noPick, pickProb: pickAway ? pr : 1 - pr,
              decided, right: decided && (as > hs) === pickAway };
   }
 
@@ -54,15 +56,16 @@
 
   function gameRow(g) {
     const pick = g.pickAway ? g['away team'] : g['home team'];
-    const verdict = !g.decided ? '<span class="res-push">No pick</span>'
+    const verdict = !g.decided ? '<span class="res-push">Tie</span>'
       : g.right ? '<span class="res-ok">✓ Right</span>' : '<span class="res-bad">✗ Wrong</span>';
-    return `<div class="game res-game">
-        ${side(g['away team'], g.ae, g.as, g.as > g.hs, false)}
-        <span class="at-separator res-mid">
+    const mid = g.noPick ? `<span class="at-separator res-mid"><span class="res-pct">No pick</span></span>` : `<span class="at-separator res-mid">
           <img src="${logo(pick)}" class="team-logo" style="width:20px;height:20px;margin-bottom:2px" alt="" onerror="this.style.display='none'">
           <span class="res-pct" title="AEI's pick and its chance before the game">${(g.pickProb * 100).toFixed(1)}%</span>
           ${verdict}
-        </span>
+        </span>`;
+    return `<div class="game res-game">
+        ${side(g['away team'], g.ae, g.as, g.as > g.hs, false)}
+        ${mid}
         ${side(g['home team'], g.he, g.hs, g.hs > g.as, true)}
       </div>`;
   }
