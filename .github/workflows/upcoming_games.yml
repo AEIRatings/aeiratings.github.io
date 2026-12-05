@@ -2,8 +2,10 @@ name: Daily Upcoming Games Update (MCBB, WCBB, CFB, WVB, NFL)
 
 on:
   schedule:
-    # Runs daily at 10:30 AM UTC (6:30 AM ET), shortly after your ELO updates
-    - cron: '30 10 * * *'
+    # Every 4 hours (first run 10:30 AM UTC / 6:30 AM ET, after the ELO
+    # updates), so tournament matchups fill in soon after the round before
+    # them ends instead of waiting a full day.
+    - cron: '30 2,6,10,14,18,22 * * *'
 
   # Allows you to run this manually from the Actions tab
   workflow_dispatch:

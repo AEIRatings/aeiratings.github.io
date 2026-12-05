@@ -36,6 +36,11 @@ jobs:
         # so a missed run is caught up automatically.
         run: python getMCBBscores.py
 
+      - name: Log Predictions vs Results
+        # Before the updater, so each game is saved with the ratings both
+        # teams carried into it (shown on the predictions page).
+        run: python results_log.py --league mcbb
+
       - name: Run ELO Updater Script
         run: python elo_updater_mcbb.py
 
@@ -51,5 +56,5 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily mcbb ELO Update: New scores and ratings"
-          file_pattern: data/mcbb.csv data/mcbb_last_update.txt
+          file_pattern: data/mcbb.csv data/mcbb_last_update.txt data/mcbb_results.csv
           commit_author: 'GitHub Actions Bot <action@github.com>'

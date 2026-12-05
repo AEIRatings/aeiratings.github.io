@@ -453,3 +453,17 @@ tbody tr:hover{background:var(--surface)}
     min-width: 55px;
   }
 }
+
+/* --- Season results on the predictions pages (assets/results.js) --- */
+.res-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.res-kpis div{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
+.res-kpis b{font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.res-kpis span{font-size:13px;color:var(--muted)}
+.res-mid{display:flex;flex-direction:column;align-items:center;min-width:72px}
+.res-pct{font-size:0.85em;font-weight:bold}
+.res-ok,.res-bad,.res-push{font-size:12px;font-weight:700;white-space:nowrap}
+.res-ok{color:#15803d}
+.res-bad{color:#b91c1c}
+.res-push{color:var(--muted)}
+.res-score{font-weight:700;font-variant-numeric:tabular-nums;min-width:1.6em;text-align:center;color:var(--muted)}
+.res-score.won{color:var(--ink)}

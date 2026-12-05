@@ -68,6 +68,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install pandas
 
+      - name: Log Predictions vs Results
+        # Before the updater, so each game is saved with the ratings both
+        # teams carried into it (shown on the predictions page).
+        run: python results_log.py --league wvb
+
       - name: Run ELO Updater Script
         run: |
           echo "Running elo_updater_wvb.py to replay each match set-by-set..."
@@ -77,6 +82,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily wvb ELO Update: New set-by-set scores and ratings"
-          file_pattern: data/wvb.csv
+          file_pattern: data/wvb.csv data/wvb_results.csv
           commit_author: 'GitHub Actions Bot <action@github.com>'
           skip_dirty_check: true
