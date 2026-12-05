@@ -12,7 +12,7 @@ Indianapolis Colts,909.6812889110095,AFC South,,False
 Jacksonville Jaguars,1070.6533013170178,AFC South,,False
 Tennessee Titans,895.5935471192555,AFC South,,False
 Denver Broncos,1034.3519572584587,AFC West,,False
-Kansas City Chiefs,1083.967730578292,AFC West,,True
+Kansas City Chiefs,1083.967730578292,AFC West,,False
 Las Vegas Raiders,961.9448059694128,AFC West,,False
 Los Angeles Chargers,887.5673287875352,AFC West,,False
 Dallas Cowboys,975.8506600748067,NFC East,,False
@@ -28,6 +28,6 @@ Carolina Panthers,1013.1128978875155,NFC South,,False
 New Orleans Saints,949.3435488431119,NFC South,,False
 Tampa Bay Buccaneers,980.9669086632193,NFC South,,False
 Arizona Cardinals,905.6051852344584,NFC West,,False
-Los Angeles Rams,1048.1723583961482,NFC West,,True
+Los Angeles Rams,1048.1723583961482,NFC West,,False
 San Francisco 49ers,1099.7731239449104,NFC West,,False
 Seattle Seahawks,1041.4520942719073,NFC West,,False
