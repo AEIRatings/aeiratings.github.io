@@ -75,13 +75,12 @@
     const conf = record(games.filter(g => g.pickProb >= 0.7));
     section.innerHTML = `
       <h2>Season results</h2>
-      <p>Every completed game this season, with the pick AEI made from the ratings both teams carried into it.</p>
       <div class="res-kpis">
         <div><b>${season.r}–${season.w}</b><span>picks right–wrong</span></div>
         <div><b>${season.pct}%</b><span>season accuracy</span></div>
         <div><b>${last7.pct}%</b><span>last ${Math.min(7, days.length)} game days (${last7.r}–${last7.w})</span></div>
         <div><b>${conf.n ? conf.pct + '%' : '–'}</b><span>when AEI gave 70%+ (${conf.r}–${conf.w})</span></div>
-        <div><b>${season.brier.toFixed(3)}</b><span>Brier score (0 is perfect, 0.25 a coin flip)</span></div>
+        <div><b>${season.brier.toFixed(3)}</b><span>Brier score</span></div>
       </div>
       <div class="row small" style="margin-top:14px">
         <label for="resDay">Select day</label>
