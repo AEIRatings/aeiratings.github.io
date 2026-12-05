@@ -86,7 +86,15 @@ def sets_won(sets):
 # ---------------------------------------------------------------- daily log
 
 def log_daily(league):
-    """Appends the games in <league>_scores_previous_day.csv with today's (pre-update) ratings."""
+    """
+    Appends the games in <league>_scores_previous_day.csv, each with the
+    ratings both teams carried into it. The file can hold several days when
+    a job catches up after a missed run, so the days are replayed in order
+    (the same way the updater applies them): each day's games get that day's
+    starting ratings, and volleyball matches get the ratings right before
+    the match, as in --backfill.
+    """
+    from elo_updater_wvb import calculate_new_elo  # same formula as every league; needs only pandas
     if not os.path.exists(scores_file(league)):
         print(f'{scores_file(league)} not found; nothing to log.')
         return
@@ -95,21 +103,33 @@ def log_daily(league):
     yesterday = (datetime.now() - timedelta(days=1)).strftime(DATE_FMT)
     new = []
     if league == 'wvb':
+        matches = []
         for _, sets in scores.groupby('match_id', sort=False):
             sets = sets.sort_values('set', key=lambda s: s.astype(int))
+            matches.append((sets.iloc[0]['start_time'], sets))
+        matches.sort(key=lambda m: (not m[0], m[0]))
+        for start_time, sets in matches:
             away, home = sets.iloc[0]['away team'], sets.iloc[0]['home team']
             if away not in ratings or home not in ratings:
                 continue
-            a, h = sets_won([(int(x), int(y)) for x, y in zip(sets['away score'], sets['home score'])])
-            day = pacific_day(sets.iloc[0]['start_time'], yesterday)
-            new.append(row(day, away, home, ratings[away], ratings[home], a, h))
+            pts = [(int(x), int(y)) for x, y in zip(sets['away score'], sets['home score'])]
+            a, h = sets_won(pts)
+            new.append(row(pacific_day(start_time, yesterday), away, home, ratings[away], ratings[home], a, h))
+            for x, y in pts:
+                ratings[away], ratings[home] = calculate_new_elo(ratings[away], ratings[home], x, y)
     else:
-        for _, g in scores.iterrows():
-            away, home = g['away team'], g['home team']
-            if away not in ratings or home not in ratings or g['away score'] == '' or g['home score'] == '':
-                continue
-            day = g['date'] if 'date' in g and g['date'] else yesterday
-            new.append(row(day, away, home, ratings[away], ratings[home], g['away score'], g['home score']))
+        if 'date' not in scores.columns:
+            scores['date'] = yesterday
+        scores['date'] = scores['date'].replace('', yesterday)
+        for day in sorted(scores['date'].unique()):
+            start_of_day = dict(ratings)
+            for _, g in scores[scores['date'] == day].iterrows():
+                away, home = g['away team'], g['home team']
+                if away not in ratings or home not in ratings or g['away score'] == '' or g['home score'] == '':
+                    continue
+                a, h = int(g['away score']), int(g['home score'])
+                new.append(row(day, away, home, start_of_day[away], start_of_day[home], a, h))
+                ratings[away], ratings[home] = calculate_new_elo(ratings[away], ratings[home], a, h)
     total = write_results(league, read_results(league) + new)
     print(f'Logged {len(new)} game(s); {results_file(league)} now has {total}.')
 
