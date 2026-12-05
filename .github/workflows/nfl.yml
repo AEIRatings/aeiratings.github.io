@@ -74,18 +74,24 @@ jobs:
         # Installs pandas, required by elo_updater_nfl.py
         run: |
           python -m pip install --upgrade pip
-          pip install beautifulsoup4 pandas 
+          pip install beautifulsoup4 pandas requests
         
       - name: Run ELO Updater Script
         run: |
           echo "Running elo_updater_nfl.py to calculate new ELO ratings..."
           python elo_updater_nfl.py
         
+      - name: Rebuild This Season's Weekly History
+        # Week-by-week ratings for the season selector on leagues/nfl.html.
+        # A failure here must not block the ratings commit.
+        continue-on-error: true
+        run: python build_nfl_history.py --seasons current
+
       - name: Commit and Push Changes
         # Automatically commits and pushes the updated data files
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily nfl ELO Update: New scores and ratings"
           # FIX: Only commit data/nfl.csv, resolving the 'pathspec did not match' error
-          file_pattern: data/nfl.csv
+          file_pattern: data/nfl.csv data/nfl_history/*.json
           commit_author: 'GitHub Actions Bot <action@github.com>'
