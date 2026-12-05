@@ -91,8 +91,7 @@ def log_daily(league):
     ratings both teams carried into it. The file can hold several days when
     a job catches up after a missed run, so the days are replayed in order
     (the same way the updater applies them): each day's games get that day's
-    starting ratings, and volleyball matches get the ratings right before
-    the match, as in --backfill.
+    starting ratings, as in --backfill. Volleyball's file is always one day.
     """
     from elo_updater_wvb import calculate_new_elo  # same formula as every league; needs only pandas
     if not os.path.exists(scores_file(league)):
@@ -108,15 +107,14 @@ def log_daily(league):
             sets = sets.sort_values('set', key=lambda s: s.astype(int))
             matches.append((sets.iloc[0]['start_time'], sets))
         matches.sort(key=lambda m: (not m[0], m[0]))
+        start_of_day = dict(ratings)  # the scores file holds one day: yesterday
         for start_time, sets in matches:
             away, home = sets.iloc[0]['away team'], sets.iloc[0]['home team']
             if away not in ratings or home not in ratings:
                 continue
             pts = [(int(x), int(y)) for x, y in zip(sets['away score'], sets['home score'])]
             a, h = sets_won(pts)
-            new.append(row(pacific_day(start_time, yesterday), away, home, ratings[away], ratings[home], a, h))
-            for x, y in pts:
-                ratings[away], ratings[home] = calculate_new_elo(ratings[away], ratings[home], x, y)
+            new.append(row(yesterday, away, home, start_of_day[away], start_of_day[home], a, h))
     else:
         if 'date' not in scores.columns:
             scores['date'] = yesterday
@@ -188,13 +186,17 @@ def backfill(league, start, end):
             matches = fetch_matches_for_date(day, valid)
             matches.sort(key=lambda m: (not m.get('start_time'), m.get('start_time') or ''))
             for m in matches:
-                away, home = m['away_team'], m['home_team']
-                for t in (away, home):
+                for t in (m['away_team'], m['home_team']):
                     ratings.setdefault(t, STARTING_ELO)
+            # Every match of the day gets the ratings from the start of the
+            # day, as the predictions page showed them, even when a team
+            # plays twice that day.
+            start_of_day = dict(ratings)
+            for m in matches:
+                away, home = m['away_team'], m['home_team']
                 a, h = sets_won(m['sets'])
                 if m['sets']:
-                    rows.append(row(pacific_day(m.get('start_time') or '', d), away, home,
-                                    ratings[away], ratings[home], a, h))
+                    rows.append(row(d, away, home, start_of_day[away], start_of_day[home], a, h))
                 for x, y in m['sets']:
                     ratings[away], ratings[home] = calculate_new_elo(ratings[away], ratings[home], x, y)
             n = len(matches)
