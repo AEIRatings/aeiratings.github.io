@@ -24,6 +24,16 @@ STARTING_ELO = 1000
 MAX_PAGES = 20  # safety cap; ESPN paginates ~50 teams/page and D1 WVB has ~330 teams
 
 
+# Non-D1 schools that ESPN's volleyball team list includes; keep them out of
+# the D1 roster so their matches are skipped like any other non-D1 opponent.
+NON_D1 = {
+    'Bowie State Bulldogs', 'Centenary Gentlemen', 'Edward Waters Tigers',
+    'Montreat Cavaliers', 'Northeastern State RiverHawks', 'Rust Bearcats',
+    'Saint Francis Red Flash', 'Savannah State Tigers', 'Seattle Pacific Falcons',
+    'St. Francis Brooklyn Terriers', 'Tuskegee Golden Tigers', 'Wiley Wildcats',
+}
+
+
 def fetch_all_teams():
     teams = []
     seen = set()
@@ -47,6 +57,9 @@ def fetch_all_teams():
                     team = entry.get('team', {})
                     name = team.get('displayName')
                     name = {'Valparaiso VALPARAISO': 'Valparaiso Beacons'}.get(name, name)
+                    # ESPN's volleyball team list also carries some non-D1 schools.
+                    if name in NON_D1 or (name or '').endswith(' null'):
+                        continue
                     if name and name not in seen:
                         seen.add(name)
                         page_teams.append(name)
