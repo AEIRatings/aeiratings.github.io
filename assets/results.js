@@ -76,11 +76,24 @@
     const season = record(games);
     const last7 = record(games.filter(g => g.date >= days[Math.min(6, days.length - 1)]));
     const conf = record(games.filter(g => g.pickProb >= 0.7));
+    // Accuracy after initialization: leave out the first four weeks, while
+    // ratings are still settling from the preseason values. The season starts
+    // on the first day with at least a quarter of the busiest day's games, so
+    // an opener or an early tournament on its own doesn't start the clock.
+    const perDay = {};
+    games.forEach(g => { perDay[g.date] = (perDay[g.date] || 0) + 1; });
+    const busiest = Math.max(...Object.values(perDay));
+    const start = Object.keys(perDay).sort().find(d => perDay[d] >= busiest / 4);
+    const [sy, sm, sd] = start.split('-').map(Number);
+    const cut = new Date(Date.UTC(sy, sm - 1, sd + 28)).toISOString().slice(0, 10);
+    const cutLabel = new Date(cut + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    const init = record(games.filter(g => g.date >= cut));
     section.innerHTML = `
       <h2>Season results</h2>
       <div class="res-kpis">
         <div><b>${season.r}–${season.w}</b><span>picks right–wrong</span></div>
         <div><b>${season.pct}%</b><span>season accuracy</span></div>
+        <div title="Games since ${cutLabel}: leaves out the first four weeks, while ratings are still settling"><b>${init.n ? init.pct + '%' : '–'}</b><span>after first 4 weeks (${init.r}–${init.w})</span></div>
         <div><b>${last7.pct}%</b><span>last ${Math.min(7, days.length)} game days (${last7.r}–${last7.w})</span></div>
         <div><b>${conf.n ? conf.pct + '%' : '–'}</b><span>when AEI gave 70%+ (${conf.r}–${conf.w})</span></div>
         <div><b>${season.brier.toFixed(3)}</b><span>Brier score</span></div>
