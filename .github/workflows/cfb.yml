@@ -74,7 +74,7 @@ jobs:
         # Installs pandas, required by elo_updater_cfb.py
         run: |
           python -m pip install --upgrade pip
-          pip install beautifulsoup4 pandas 
+          pip install beautifulsoup4 pandas requests
         
       - name: Log Predictions vs Results
         # Before the updater, so each game is saved with the ratings both
@@ -86,11 +86,17 @@ jobs:
           echo "Running elo_updater_cfb.py to calculate new ELO ratings..."
           python elo_updater_cfb.py
         
+      - name: Rebuild This Season's Weekly History
+        # Week-by-week ratings for the season selector on leagues/cfb.html.
+        # A failure here must not block the ratings commit.
+        continue-on-error: true
+        run: python build_cfb_history.py --seasons current
+
       - name: Commit and Push Changes
         # Automatically commits and pushes the updated data files
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily cfb ELO Update: New scores and ratings"
           # FIX: Only commit data/cfb.csv, resolving the 'pathspec did not match' error
-          file_pattern: data/cfb.csv data/cfb_results.csv
+          file_pattern: data/cfb.csv data/cfb_results.csv data/cfb_history/*.json
           commit_author: 'GitHub Actions Bot <action@github.com>'

@@ -297,6 +297,17 @@ th,td{padding:12px;text-align:left;border-bottom:1px solid var(--border)}
 th{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;}
 tbody tr:hover{background:var(--surface)}
 .small{font-size:14px}
+/* Weekly history (leagues/nfl.html, leagues/cfb.html; assets/league-history.js) */
+[hidden]{display:none !important}
+.h-step{padding:8px 12px;border-radius:10px;border:1px solid var(--border);background:#fff;cursor:pointer;font-size:16px;line-height:1}
+.h-step:disabled{opacity:.4;cursor:default}
+.h-up{color:#15803d}
+.h-down{color:#b91c1c}
+.h-chip{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:var(--surface);border:1px solid var(--border);font-size:11px;color:var(--muted);vertical-align:middle}
+.h-games-title{margin:20px 0 6px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.h-games{list-style:none;margin:0;padding:0;columns:2 280px;column-gap:24px;font-size:14px}
+.h-games li{padding:5px 0;border-bottom:1px solid var(--border);break-inside:avoid}
+.h-win{font-weight:700}
 
 /* * LOGOS * */
 .team-cell {

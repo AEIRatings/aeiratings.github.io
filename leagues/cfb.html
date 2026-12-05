@@ -46,6 +46,15 @@
     <option value="team">Team (A → Z)</option>
   </select>
 
+  <label for="histSeason">Season</label>
+  <select id="histSeason">
+    <option value="current" selected>Current</option>
+  </select>
+  <button type="button" id="h-prev" class="h-step" aria-label="Previous week">‹</button>
+  <label for="histWeek">Week</label>
+  <select id="histWeek" disabled><option>Latest</option></select>
+  <button type="button" id="h-next" class="h-step" aria-label="Next week">›</button>
+
   <label>League Type</label>
   <select id="leagueTypeFilter">
     <option value="fbs" selected>FBS</option>
@@ -79,9 +88,12 @@
     </section>
 
 
+    <section class="card" id="historyCard" hidden></section>
+
     <footer class="foot muted">© AEIRatings</footer>
   </main>
 
   <script src="/assets/script.js" type="module"></script>
+  <script src="/assets/league-history.js" defer></script>
 </body>
 </html>
