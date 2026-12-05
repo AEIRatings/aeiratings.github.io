@@ -40,12 +40,19 @@ def strip_accents(text):
     return ''.join(c for c in unicodedata.normalize('NFD', text) if unicodedata.category(c) != 'Mn')
 
 
+# ESPN names to replace with the school's real team name.
+ESPN_NAME_FIXES = {
+    'Valparaiso VALPARAISO': 'Valparaiso Beacons',  # ESPN volleyball feed carries the old placeholder mascot
+}
+
+
 def normalize_name(raw_name):
     if not raw_name:
         return raw_name
     name = unicodedata.normalize('NFC', raw_name)
     name = name.replace('JosÃ©', 'José').replace('San Jose', 'San José')
-    return name.replace("No. ", "").strip()
+    name = name.replace("No. ", "").strip()
+    return ESPN_NAME_FIXES.get(name, name)
 
 
 # Every character seen in the wild standing in for an apostrophe/okina in a

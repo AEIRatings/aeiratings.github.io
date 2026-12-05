@@ -46,6 +46,7 @@ def fetch_all_teams():
                 for entry in league.get('teams', []):
                     team = entry.get('team', {})
                     name = team.get('displayName')
+                    name = {'Valparaiso VALPARAISO': 'Valparaiso Beacons'}.get(name, name)
                     if name and name not in seen:
                         seen.add(name)
                         page_teams.append(name)

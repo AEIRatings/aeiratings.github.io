@@ -84,13 +84,20 @@ def _key(name):
     return strip_accents(name.lower()).strip()
 
 
+# ESPN names to replace with the school's real team name.
+ESPN_NAME_FIXES = {
+    'Valparaiso VALPARAISO': 'Valparaiso Beacons',  # ESPN volleyball feed carries the old placeholder mascot
+}
+
+
 def normalize_name(raw_name):
     """Fixes ESPN encoding quirks such as 'San JosÃ©' and 'No. 5 ' prefixes."""
     if not raw_name:
         return raw_name
     name = unicodedata.normalize('NFC', raw_name)
     name = name.replace('JosÃ©', 'José').replace('San Jose', 'San José')
-    return name.replace('No. ', '').strip()
+    name = name.replace('No. ', '').strip()
+    return ESPN_NAME_FIXES.get(name, name)
 
 
 def load_name_lookup(league):

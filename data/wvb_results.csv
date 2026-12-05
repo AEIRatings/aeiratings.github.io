@@ -36,7 +36,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-08-28,NJIT Highlanders,Fairleigh Dickinson Knights,1000.00,1000.00,0,3
 2026-08-28,Southern Jaguars,Jacksonville Dolphins,1000.00,1000.00,0,3
 2026-08-28,Stonehill Skyhawks,Nicholls Colonels,1000.00,1000.00,2,3
-2026-08-28,UAB Blazers,Valparaiso VALPARAISO,1000.00,1000.00,2,3
+2026-08-28,UAB Blazers,Valparaiso Beacons,1000.00,1000.00,2,3
 2026-08-28,Murray State Racers,Northern Illinois Huskies,1000.00,998.78,0,3
 2026-08-28,Florida International Panthers,Stetson Hatters,1000.00,1000.00,3,2
 2026-08-28,St. John's Red Storm,Elon Phoenix,1000.00,1000.00,3,1
@@ -125,7 +125,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-08-28,Grambling Tigers,West Georgia Wolves,973.47,1026.22,3,2
 2026-08-28,Oral Roberts Golden Eagles,Nicholls Colonels,1026.31,1006.15,3,2
 2026-08-28,Texas Southern Tigers,East Texas A&M Lions,1000.00,1000.00,0,3
-2026-08-28,Valparaiso VALPARAISO,Chattanooga Mocs,1007.01,1033.30,3,1
+2026-08-28,Valparaiso Beacons,Chattanooga Mocs,1007.01,1033.30,3,1
 2026-08-28,Kansas Jayhawks,Pittsburgh Panthers,1000.00,1062.52,1,3
 2026-08-28,Ball State Cardinals,Notre Dame Fighting Irish,1000.00,1000.00,3,2
 2026-08-28,North Texas Mean Green,Cal State Bakersfield Roadrunners,1000.00,1023.18,3,1
@@ -291,7 +291,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-08-29,Canisius Golden Griffins,Youngstown State Penguins,946.91,1019.62,0,3
 2026-08-29,Coppin State Eagles,Virginia Tech Hokies,1012.46,993.27,1,3
 2026-08-29,Nicholls Colonels,Alcorn State Braves,994.00,974.91,3,2
-2026-08-29,Valparaiso VALPARAISO,Tennessee State Tigers,1043.79,940.23,3,0
+2026-08-29,Valparaiso Beacons,Tennessee State Tigers,1043.79,940.23,3,0
 2026-08-29,Tarleton State Texans,Arizona Wildcats,972.68,1041.46,0,3
 2026-08-29,San José State Spartans,Weber State Wildcats,989.91,1029.05,0,3
 2026-08-29,UConn Huskies,Penn State Nittany Lions,1005.32,1000.00,0,3
@@ -697,7 +697,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-04,Northwestern Wildcats,Mississippi State Bulldogs,1063.24,1053.32,1,3
 2026-09-04,Bucknell Bison,Boston College Eagles,947.76,1078.82,0,3
 2026-09-04,Bryant Bulldogs,Rhode Island Rams,961.24,1029.79,3,0
-2026-09-04,Cincinnati Bearcats,Valparaiso VALPARAISO,996.89,1067.77,3,0
+2026-09-04,Cincinnati Bearcats,Valparaiso Beacons,996.89,1067.77,3,0
 2026-09-04,McNeese Cowboys,Rice Owls,902.99,1065.94,0,3
 2026-09-04,Temple Owls,San Francisco Dons,1023.00,1017.80,3,0
 2026-09-04,Tarleton State Texans,UTSA Roadrunners,983.56,984.27,0,3
@@ -892,7 +892,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-05,Western Carolina Catamounts,Jacksonville State Gamecocks,980.96,960.56,3,1
 2026-09-05,Sam Houston Bearkats,UT Arlington Mavericks,1041.76,989.93,3,2
 2026-09-05,Lindenwood Lions,Northern Illinois Huskies,1039.02,958.73,3,0
-2026-09-05,Oakland Golden Grizzlies,Valparaiso VALPARAISO,987.94,1015.96,1,3
+2026-09-05,Oakland Golden Grizzlies,Valparaiso Beacons,987.94,1015.96,1,3
 2026-09-05,Mercer Bears,North Dakota Fighting Hawks,1008.41,975.96,1,3
 2026-09-05,New Mexico Lobos,Colorado Buffaloes,984.37,1088.85,2,3
 2026-09-05,San Francisco Dons,Grand Canyon Lopes,982.16,1027.94,3,0
@@ -945,7 +945,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-06,LSU New Orleans Privateers,San José State Spartans,929.73,1039.49,0,3
 2026-09-06,USC Trojans,San Diego Toreros,962.85,1011.19,3,0
 2026-09-06,Northern Colorado Bears,Colorado Buffaloes,983.73,1078.67,2,3
-2026-09-06,Michigan Wolverines,Valparaiso VALPARAISO,1074.67,1031.58,3,1
+2026-09-06,Michigan Wolverines,Valparaiso Beacons,1074.67,1031.58,3,1
 2026-09-06,Temple Owls,Grand Canyon Lopes,1078.33,982.22,1,3
 2026-09-06,Pittsburgh Panthers,Utah Utes,1101.10,1049.67,3,1
 2026-09-06,Kentucky Wildcats,Penn State Nittany Lions,1081.90,1063.28,3,1
@@ -1039,7 +1039,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-10,Louisiana Ragin' Cajuns,Florida A&M Rattlers,948.24,924.58,2,3
 2026-09-10,South Carolina State Bulldogs,Tuskegee Golden Tigers,923.77,1000.00,3,1
 2026-09-10,Saint Mary's Gaels,Eastern Washington Eagles,998.47,1023.97,3,0
-2026-09-10,Coppin State Eagles,Valparaiso VALPARAISO,943.43,1004.29,3,1
+2026-09-10,Coppin State Eagles,Valparaiso Beacons,943.43,1004.29,3,1
 2026-09-10,Cal Poly Mustangs,Indiana Hoosiers,1018.42,1023.64,0,3
 2026-09-10,Temple Owls,Binghamton Bearcats,1027.08,1023.76,2,3
 2026-09-10,Southern Illinois Salukis,Iowa Hawkeyes,1000.33,1051.82,1,3
@@ -1147,7 +1147,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-11,St. John's Red Storm,Central Connecticut Blue Devils,1069.45,886.92,3,0
 2026-09-11,Milwaukee Panthers,Indiana State Sycamores,1011.83,986.21,3,1
 2026-09-11,Omaha Mavericks,UC Riverside Highlanders,1023.25,938.76,3,0
-2026-09-11,Valparaiso VALPARAISO,Cleveland State Vikings,964.73,966.97,3,2
+2026-09-11,Valparaiso Beacons,Cleveland State Vikings,964.73,966.97,3,2
 2026-09-11,Green Bay Phoenix,Long Island University Sharks,1028.48,891.77,3,1
 2026-09-11,IU Indianapolis Jaguars,Gonzaga Bulldogs,983.36,971.14,2,3
 2026-09-11,Alabama A&M Bulldogs,Southeast Missouri State Redhawks,975.26,1003.55,1,3
@@ -1265,7 +1265,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-12,Cal State Fullerton Titans,The Citadel Bulldogs,1036.69,896.48,1,3
 2026-09-12,Delaware State Hornets,Bucknell Bison,1043.84,983.85,0,3
 2026-09-12,Holy Cross Crusaders,Manhattan Jaspers,981.05,843.21,3,1
-2026-09-12,Valparaiso VALPARAISO,Akron Zips,984.34,972.52,1,3
+2026-09-12,Valparaiso Beacons,Akron Zips,984.34,972.52,1,3
 2026-09-12,Houston Cougars,Purdue Boilermakers,1069.61,1040.49,0,3
 2026-09-12,Buffalo Bulls,Chattanooga Mocs,980.12,1001.57,3,0
 2026-09-12,East Texas A&M Lions,Gonzaga Bulldogs,1013.04,986.64,3,2
@@ -1597,7 +1597,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-18,Navy Midshipmen,Colgate Raiders,921.45,1008.67,3,2
 2026-09-18,UT Arlington Mavericks,Jackson State Tigers,954.71,908.22,3,0
 2026-09-18,New Haven Chargers,NJIT Highlanders,891.57,848.71,3,1
-2026-09-18,Valparaiso VALPARAISO,Le Moyne Dolphins,973.01,803.54,3,0
+2026-09-18,Valparaiso Beacons,Le Moyne Dolphins,973.01,803.54,3,0
 2026-09-18,UNC Asheville Bulldogs,Mercyhurst Lakers,1033.60,951.28,3,1
 2026-09-18,UTSA Roadrunners,Houston Cougars,1100.09,1016.43,3,1
 2026-09-18,Loyola Chicago Ramblers,DePaul Blue Demons,995.92,1031.95,2,3
@@ -1680,7 +1680,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-18,Fairleigh Dickinson Knights,Syracuse Orange,893.25,991.06,1,3
 2026-09-18,Kent State Golden Flashes,Youngstown State Penguins,1011.99,969.27,1,3
 2026-09-18,Le Moyne Dolphins,Canisius Golden Griffins,784.71,856.75,0,3
-2026-09-18,Valparaiso VALPARAISO,Niagara Purple Eagles,991.84,870.91,3,0
+2026-09-18,Valparaiso Beacons,Niagara Purple Eagles,991.84,870.91,3,0
 2026-09-18,Bethune-Cookman Wildcats,South Carolina State Bulldogs,929.98,881.81,3,1
 2026-09-18,Stetson Hatters,Florida Atlantic Owls,914.42,1017.82,0,3
 2026-09-18,Portland Pilots,Nevada Wolf Pack,1040.08,950.96,3,2
@@ -1814,7 +1814,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-19,Cal State Bakersfield Roadrunners,Nevada Wolf Pack,996.90,963.45,2,3
 2026-09-19,Jacksonville Dolphins,Florida International Panthers,985.91,1036.71,0,3
 2026-09-19,Sam Houston Bearkats,Lamar Cardinals,1019.07,923.66,3,0
-2026-09-19,Valparaiso VALPARAISO,Canisius Golden Griffins,1015.80,873.88,3,1
+2026-09-19,Valparaiso Beacons,Canisius Golden Griffins,1015.80,873.88,3,1
 2026-09-19,Le Moyne Dolphins,Niagara Purple Eagles,767.59,846.95,0,3
 2026-09-19,Mercyhurst Lakers,Ohio Bobcats,953.22,1017.21,1,3
 2026-09-19,Stephen F. Austin Lumberjacks,Abilene Christian Wildcats,999.92,1033.56,1,3
@@ -2070,7 +2070,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-25,VCU Rams,Loyola Chicago Ramblers,993.71,1006.38,3,2
 2026-09-25,Villanova Wildcats,Butler Bulldogs,1041.75,964.65,0,3
 2026-09-25,Iowa State Cyclones,Texas Tech Red Raiders,1026.17,1008.67,3,2
-2026-09-25,Belmont Bruins,Valparaiso VALPARAISO,985.85,1011.47,3,1
+2026-09-25,Belmont Bruins,Valparaiso Beacons,985.85,1011.47,3,1
 2026-09-25,Murray State Racers,Drake Bulldogs,924.24,899.73,0,3
 2026-09-25,Southern Illinois Salukis,Evansville Purple Aces,936.47,912.44,3,2
 2026-09-25,Illinois State Redbirds,UIC Flames,1106.67,983.72,3,1
@@ -2198,7 +2198,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-26,Rutgers Scarlet Knights,Iowa Hawkeyes,1100.67,1066.89,0,3
 2026-09-26,Cal State Northridge Matadors,Cal Poly Mustangs,969.40,1025.98,1,3
 2026-09-26,USC Trojans,Illinois Fighting Illini,1074.47,1130.51,0,3
-2026-09-26,Illinois State Redbirds,Valparaiso VALPARAISO,1110.33,970.42,3,2
+2026-09-26,Illinois State Redbirds,Valparaiso Beacons,1110.33,970.42,3,2
 2026-09-26,Southern Utah Thunderbirds,Portland State Vikings,800.57,928.37,1,3
 2026-09-26,Cal State Fullerton Titans,UC Irvine Anteaters,904.93,934.55,1,3
 2026-09-26,Long Beach State 49ers,UC San Diego Tritons,1133.63,1018.11,3,1
@@ -2271,7 +2271,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-09-30,Vanderbilt Commodores,LSU Tigers,1091.63,1100.34,3,0
 2026-09-30,Jackson State Tigers,Mississippi Valley State Delta Devils,868.08,771.15,3,0
 2026-09-30,Grambling Tigers,Arkansas-Pine Bluff Golden Lions,953.69,783.87,3,1
-2026-09-30,UIC Flames,Valparaiso VALPARAISO,945.80,998.21,1,3
+2026-09-30,UIC Flames,Valparaiso Beacons,945.80,998.21,1,3
 2026-09-30,UAB Blazers,Memphis Tigers,958.77,984.97,1,3
 2026-09-30,Marquette Golden Eagles,DePaul Blue Demons,1108.73,1080.67,2,3
 2026-10-01,Houston Christian Huskies,Texas A&M-Corpus Christi Islanders,888.76,943.88,0,3
@@ -2402,7 +2402,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-02,Northern Iowa Panthers,Bradley Braves,1117.83,1043.92,3,0
 2026-10-02,Drake Bulldogs,Illinois State Redbirds,941.48,1054.24,3,2
 2026-10-02,Evansville Purple Aces,Murray State Racers,906.26,854.67,3,1
-2026-10-02,Valparaiso VALPARAISO,Southern Illinois Salukis,992.61,977.39,2,3
+2026-10-02,Valparaiso Beacons,Southern Illinois Salukis,992.61,977.39,2,3
 2026-10-02,DePaul Blue Demons,Creighton Bluejays,1090.37,1074.68,1,3
 2026-10-02,Liberty Flames,Jacksonville State Gamecocks,1100.81,902.50,3,0
 2026-10-02,Holy Cross Crusaders,Lafayette Leopards,911.24,927.81,3,2
@@ -2639,7 +2639,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-08,Baylor Bears,Texas Tech Red Raiders,1088.48,958.30,3,0
 2026-10-08,Southern Illinois Salukis,Belmont Bruins,963.35,1098.60,0,3
 2026-10-08,Drake Bulldogs,Northern Iowa Panthers,993.94,1139.08,0,3
-2026-10-08,Evansville Purple Aces,Valparaiso VALPARAISO,900.69,971.86,1,3
+2026-10-08,Evansville Purple Aces,Valparaiso Beacons,900.69,971.86,1,3
 2026-10-08,UT Arlington Mavericks,Abilene Christian Wildcats,905.77,1059.37,1,3
 2026-10-08,North Alabama Lions,Austin Peay Governors,1025.33,977.37,3,2
 2026-10-08,Central Arkansas Bears,Tarleton State Texans,940.36,970.91,3,2
@@ -2772,7 +2772,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-09,Alabama A&M Bulldogs,Prairie View A&M Panthers,1025.39,916.72,3,1
 2026-10-09,Jackson State Tigers,Alcorn State Braves,878.69,825.91,3,2
 2026-10-09,Eastern Illinois Panthers,UT Martin Skyhawks,847.79,917.68,1,3
-2026-10-09,Murray State Racers,Valparaiso VALPARAISO,845.73,971.95,0,3
+2026-10-09,Murray State Racers,Valparaiso Beacons,845.73,971.95,0,3
 2026-10-09,Arizona Wildcats,TCU Horned Frogs,1033.16,1158.43,0,3
 2026-10-09,Oregon Ducks,Michigan State Spartans,1167.82,1181.42,3,1
 2026-10-09,Northwestern Wildcats,Penn State Nittany Lions,979.46,1140.68,0,3
@@ -3095,7 +3095,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-16,Marquette Golden Eagles,St. John's Red Storm,1128.42,1073.67,3,0
 2026-10-16,UIC Flames,Drake Bulldogs,1009.87,983.97,3,1
 2026-10-16,Illinois State Redbirds,Evansville Purple Aces,1030.35,892.59,3,1
-2026-10-16,Valparaiso VALPARAISO,Northern Iowa Panthers,978.17,1150.14,0,3
+2026-10-16,Valparaiso Beacons,Northern Iowa Panthers,978.17,1150.14,0,3
 2026-10-16,Missouri State Bears,Kennesaw State Owls,1030.53,1058.12,3,2
 2026-10-16,Troy Trojans,Louisiana Tech Bulldogs,1079.46,890.19,3,1
 2026-10-16,Delaware Blue Hens,Sam Houston Bearkats,920.03,1011.17,2,3
@@ -3222,7 +3222,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-17,Providence Friars,Butler Bulldogs,1047.86,1030.95,3,2
 2026-10-17,Belmont Bruins,Evansville Purple Aces,1074.81,884.85,3,1
 2026-10-17,Bradley Braves,Southern Illinois Salukis,1035.28,903.33,3,1
-2026-10-17,Valparaiso VALPARAISO,Drake Bulldogs,958.66,973.50,1,3
+2026-10-17,Valparaiso Beacons,Drake Bulldogs,958.66,973.50,1,3
 2026-10-17,UIC Flames,Northern Iowa Panthers,1020.34,1169.65,0,3
 2026-10-17,Creighton Bluejays,Georgetown Hoyas,1142.04,1033.80,2,3
 2026-10-17,Manhattan Jaspers,Rider Broncs,895.97,870.77,1,3
@@ -3318,7 +3318,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-22,Arkansas State Red Wolves,Southern Miss Golden Eagles,1122.86,1049.48,3,2
 2026-10-22,South Alabama Jaguars,Troy Trojans,998.11,1086.47,3,1
 2026-10-22,McNeese Cowboys,Incarnate Word Cardinals,975.83,1057.10,2,3
-2026-10-22,Valparaiso VALPARAISO,UIC Flames,940.93,1006.22,0,3
+2026-10-22,Valparaiso Beacons,UIC Flames,940.93,1006.22,0,3
 2026-10-22,North Dakota State Bison,Omaha Mavericks,1061.42,964.21,3,0
 2026-10-22,Nicholls Colonels,Houston Christian Huskies,825.11,883.93,1,3
 2026-10-22,Texas A&M-Corpus Christi Islanders,LSU New Orleans Privateers,867.63,771.72,3,0
@@ -3560,7 +3560,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-24,Illinois Fighting Illini,Rutgers Scarlet Knights,1108.83,1049.66,3,0
 2026-10-24,UCLA Bruins,Iowa Hawkeyes,1124.42,1028.56,2,3
 2026-10-24,Seton Hall Pirates,Villanova Wildcats,919.82,1047.07,1,3
-2026-10-24,Indiana State Sycamores,Valparaiso VALPARAISO,910.43,927.82,3,2
+2026-10-24,Indiana State Sycamores,Valparaiso Beacons,910.43,927.82,3,2
 2026-10-24,Northern Colorado Bears,Portland State Vikings,1016.56,989.26,2,3
 2026-10-24,UC San Diego Tritons,UC Irvine Anteaters,986.26,1037.09,3,1
 2026-10-24,Arizona State Sun Devils,BYU Cougars,1198.38,1256.64,1,3
@@ -3772,7 +3772,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-30,St. John's Red Storm,Butler Bulldogs,1048.12,994.26,3,2
 2026-10-30,Drake Bulldogs,Belmont Bruins,987.04,1099.49,1,3
 2026-10-30,Southern Illinois Salukis,Bradley Braves,872.44,987.60,2,3
-2026-10-30,Valparaiso VALPARAISO,Illinois State Redbirds,910.91,1026.38,1,3
+2026-10-30,Valparaiso Beacons,Illinois State Redbirds,910.91,1026.38,1,3
 2026-10-30,American University Eagles,Lehigh Mountain Hawks,1126.72,1069.22,2,3
 2026-10-30,Holy Cross Crusaders,Army Black Knights,1023.62,997.57,0,3
 2026-10-30,Loyola Maryland Greyhounds,Bucknell Bison,932.41,989.80,1,3
@@ -3911,7 +3911,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-10-31,Cal State Bakersfield Roadrunners,Cal State Fullerton Titans,928.23,911.21,3,2
 2026-10-31,Navy Midshipmen,Bucknell Bison,985.76,996.83,0,3
 2026-10-31,Gardner-Webb Runnin' Bulldogs,South Carolina Upstate Spartans,949.06,910.81,2,3
-2026-10-31,Valparaiso VALPARAISO,Bradley Braves,920.07,968.29,3,0
+2026-10-31,Valparaiso Beacons,Bradley Braves,920.07,968.29,3,0
 2026-10-31,Drake Bulldogs,Murray State Racers,995.56,934.26,3,2
 2026-10-31,Northern Iowa Panthers,Evansville Purple Aces,1203.58,869.48,3,1
 2026-10-31,American University Eagles,Lafayette Leopards,1099.63,851.65,3,1
@@ -4067,7 +4067,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-11-06,Tulsa Golden Hurricane,Charlotte 49ers,1055.51,900.49,3,0
 2026-11-06,George Washington Revolutionaries,Duquesne Dukes,1054.24,1031.60,2,3
 2026-11-06,VCU Rams,Fordham Rams,947.24,954.61,3,2
-2026-11-06,Valparaiso VALPARAISO,Indiana State Sycamores,966.72,969.10,3,2
+2026-11-06,Valparaiso Beacons,Indiana State Sycamores,966.72,969.10,3,2
 2026-11-06,DePaul Blue Demons,Georgetown Hoyas,1039.78,966.67,2,3
 2026-11-06,Stony Brook Seawolves,Campbell Fighting Camels,1010.16,1076.88,0,3
 2026-11-06,Elon Phoenix,North Carolina A&T Aggies,994.41,1065.17,0,3
@@ -4236,7 +4236,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-11-07,Long Island University Sharks,Stonehill Skyhawks,1156.93,909.05,3,0
 2026-11-07,Loyola Marymount Lions,Saint Mary's Gaels,1135.40,1059.43,3,1
 2026-11-07,DePaul Blue Demons,Villanova Wildcats,1001.65,1007.61,3,1
-2026-11-07,Valparaiso VALPARAISO,Evansville Purple Aces,979.74,900.04,3,0
+2026-11-07,Valparaiso Beacons,Evansville Purple Aces,979.74,900.04,3,0
 2026-11-07,Brown Bears,Cornell Big Red,963.74,1138.23,2,3
 2026-11-07,Yale Bulldogs,Columbia Lions,1126.05,944.59,3,0
 2026-11-07,Dartmouth Big Green,Pennsylvania Quakers,965.71,1009.71,2,3
@@ -4476,7 +4476,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-11-13,Temple Owls,Wichita State Shockers,1064.80,998.58,3,2
 2026-11-13,Fordham Rams,Davidson Wildcats,912.97,1010.71,0,3
 2026-11-13,Bradley Braves,Belmont Bruins,977.06,1004.68,3,2
-2026-11-13,Drake Bulldogs,Valparaiso VALPARAISO,1027.69,999.06,3,0
+2026-11-13,Drake Bulldogs,Valparaiso Beacons,1027.69,999.06,3,0
 2026-11-13,Evansville Purple Aces,Southern Illinois Salukis,930.61,909.04,3,2
 2026-11-13,Northern Iowa Panthers,UIC Flames,1199.69,947.64,3,2
 2026-11-13,Georgetown Hoyas,Creighton Bluejays,968.85,1195.15,0,3
@@ -4592,7 +4592,7 @@ date,away team,home team,away elo,home elo,away score,home score
 2026-11-14,Drake Bulldogs,UIC Flames,1048.25,969.63,1,3
 2026-11-14,North Dakota Fighting Hawks,South Dakota Coyotes,908.32,1123.69,0,3
 2026-11-14,Indiana State Sycamores,Southern Illinois Salukis,932.10,907.25,2,3
-2026-11-14,Northern Iowa Panthers,Valparaiso VALPARAISO,1177.70,978.50,3,0
+2026-11-14,Northern Iowa Panthers,Valparaiso Beacons,1177.70,978.50,3,0
 2026-11-14,Canisius Golden Griffins,Sacred Heart Pioneers,813.87,1034.36,1,3
 2026-11-14,Marist Red Foxes,Merrimack Warriors,982.77,850.08,3,0
 2026-11-14,Kent State Golden Flashes,Akron Zips,917.61,990.52,2,3
