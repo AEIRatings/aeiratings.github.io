@@ -76,6 +76,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install beautifulsoup4 pandas requests
         
+      - name: Log Predictions vs Results
+        # Before the updater, so each game is saved with the ratings both
+        # teams carried into it (shown on the predictions page).
+        run: python results_log.py --league nfl
+
       - name: Run ELO Updater Script
         run: |
           echo "Running elo_updater_nfl.py to calculate new ELO ratings..."
@@ -93,5 +98,5 @@ jobs:
         with:
           commit_message: "🤖 Daily nfl ELO Update: New scores and ratings"
           # FIX: Only commit data/nfl.csv, resolving the 'pathspec did not match' error
-          file_pattern: data/nfl.csv data/nfl_history/*.json
+          file_pattern: data/nfl.csv data/nfl_history/*.json data/nfl_results.csv
           commit_author: 'GitHub Actions Bot <action@github.com>'

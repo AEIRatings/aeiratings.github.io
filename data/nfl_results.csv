@@ -1,0 +1,181 @@
+date,away team,home team,away elo,home elo,away score,home score
+2026-09-09,New England Patriots,Seattle Seahawks,1000.00,1000.00,10,13
+2026-09-10,San Francisco 49ers,Los Angeles Rams,1000.00,1000.00,27,7
+2026-09-13,Tampa Bay Buccaneers,Cincinnati Bengals,1000.00,1000.00,27,33
+2026-09-13,New Orleans Saints,Detroit Lions,1000.00,1000.00,30,31
+2026-09-13,New York Jets,Tennessee Titans,1000.00,1000.00,23,10
+2026-09-13,Baltimore Ravens,Indianapolis Colts,1000.00,1000.00,41,23
+2026-09-13,Atlanta Falcons,Pittsburgh Steelers,1000.00,1000.00,13,20
+2026-09-13,Chicago Bears,Carolina Panthers,1000.00,1000.00,59,37
+2026-09-13,Cleveland Browns,Jacksonville Jaguars,1000.00,1000.00,10,34
+2026-09-13,Buffalo Bills,Houston Texans,1000.00,1000.00,36,31
+2026-09-13,Miami Dolphins,Las Vegas Raiders,1000.00,1000.00,13,27
+2026-09-13,Green Bay Packers,Minnesota Vikings,1000.00,1000.00,22,39
+2026-09-13,Washington Commanders,Philadelphia Eagles,1000.00,1000.00,22,24
+2026-09-13,Arizona Cardinals,Los Angeles Chargers,1000.00,1000.00,26,14
+2026-09-13,Dallas Cowboys,New York Giants,1000.00,1000.00,20,28
+2026-09-14,Denver Broncos,Kansas City Chiefs,1000.00,1000.00,10,31
+2026-09-17,Detroit Lions,Buffalo Bills,1000.00,1014.15,31,41
+2026-09-20,Carolina Panthers,Atlanta Falcons,975.12,985.85,34,3
+2026-09-20,Minnesota Vikings,Chicago Bears,1021.36,1024.88,9,3
+2026-09-20,Philadelphia Eagles,Tennessee Titans,1006.67,979.80,24,20
+2026-09-20,Pittsburgh Steelers,New England Patriots,1014.15,991.08,3,20
+2026-09-20,Green Bay Packers,New York Jets,978.64,1020.20,20,17
+2026-09-20,Cleveland Browns,Tampa Bay Buccaneers,975.12,986.89,23,19
+2026-09-20,New Orleans Saints,Baltimore Ravens,1000.00,1022.96,24,17
+2026-09-20,Cincinnati Bengals,Houston Texans,1013.11,985.85,20,6
+2026-09-20,Jacksonville Jaguars,Denver Broncos,1024.88,976.54,13,20
+2026-09-20,Las Vegas Raiders,Los Angeles Chargers,1019.58,980.42,26,14
+2026-09-20,Washington Commanders,Dallas Cowboys,993.33,984.90,20,37
+2026-09-20,Seattle Seahawks,Arizona Cardinals,1008.92,1019.58,31,7
+2026-09-20,Miami Dolphins,San Francisco 49ers,980.42,1023.95,13,35
+2026-09-20,Indianapolis Colts,Kansas City Chiefs,977.04,1023.46,30,33
+2026-09-21,New York Giants,Los Angeles Rams,1015.10,976.05,6,28
+2026-09-24,Atlanta Falcons,Green Bay Packers,954.13,995.59,35,14
+2026-09-27,Los Angeles Chargers,Buffalo Bills,966.32,1027.76,16,24
+2026-09-27,Carolina Panthers,Cleveland Browns,1006.84,991.05,18,21
+2026-09-27,New York Jets,Detroit Lions,1003.25,986.38,24,31
+2026-09-27,Houston Texans,Indianapolis Colts,969.74,972.73,17,19
+2026-09-27,Kansas City Chiefs,Miami Dolphins,1027.77,962.35,24,10
+2026-09-27,Tennessee Titans,New York Giants,970.84,985.07,7,12
+2026-09-27,Cincinnati Bengals,Pittsburgh Steelers,1029.22,988.43,27,30
+2026-09-27,Seattle Seahawks,Washington Commanders,1037.81,969.46,31,33
+2026-09-27,New England Patriots,Jacksonville Jaguars,1016.80,1004.98,6,35
+2026-09-27,Arizona Cardinals,San Francisco 49ers,990.68,1042.02,30,36
+2026-09-27,Minnesota Vikings,Tampa Bay Buccaneers,1037.89,970.97,23,16
+2026-09-27,Baltimore Ravens,Dallas Cowboys,1002.87,1008.78,34,31
+2026-09-27,Las Vegas Raiders,New Orleans Saints,1033.68,1020.09,35,27
+2026-09-27,Los Angeles Rams,Denver Broncos,1006.08,996.44,26,30
+2026-09-28,Philadelphia Eagles,Chicago Bears,1015.63,1008.35,7,27
+2026-10-01,Pittsburgh Steelers,Cleveland Browns,1002.09,1003.07,24,27
+2026-10-04,Indianapolis Colts,Washington Commanders,978.30,981.76,30,13
+2026-10-04,New England Patriots,Buffalo Bills,986.55,1037.01,29,26
+2026-10-04,New York Jets,Chicago Bears,985.71,1033.69,12,23
+2026-10-04,Jacksonville Jaguars,Cincinnati Bengals,1035.23,1015.56,22,17
+2026-10-04,Arizona Cardinals,New York Giants,982.87,994.06,24,36
+2026-10-04,Los Angeles Rams,Philadelphia Eagles,993.00,990.30,24,20
+2026-10-04,Green Bay Packers,Tampa Bay Buccaneers,964.83,961.60,17,14
+2026-10-04,Tennessee Titans,Baltimore Ravens,961.85,1016.78,18,24
+2026-10-04,Dallas Cowboys,Houston Texans,994.87,964.18,34,30
+2026-10-04,Miami Dolphins,Minnesota Vikings,948.72,1047.26,10,15
+2026-10-04,Kansas City Chiefs,Las Vegas Raiders,1041.40,1047.19,30,27
+2026-10-04,Denver Broncos,San Francisco 49ers,1009.51,1049.83,14,24
+2026-10-04,Los Angeles Chargers,Seattle Seahawks,957.08,1025.52,23,30
+2026-10-04,Detroit Lions,Carolina Panthers,1003.92,994.82,26,32
+2026-10-05,Atlanta Falcons,New Orleans Saints,984.89,1006.58,45,24
+2026-10-08,Tampa Bay Buccaneers,Dallas Cowboys,950.90,1003.63,24,16
+2026-10-11,Philadelphia Eagles,Jacksonville Jaguars,978.27,1045.62,17,19
+2026-10-11,Chicago Bears,Green Bay Packers,1045.66,975.52,7,31
+2026-10-11,Houston Texans,Tennessee Titans,955.41,954.07,26,3
+2026-10-11,Cincinnati Bengals,Miami Dolphins,1005.17,943.34,31,24
+2026-10-11,Las Vegas Raiders,New England Patriots,1033.24,1004.04,17,45
+2026-10-11,Minnesota Vikings,New Orleans Saints,1052.64,977.71,23,13
+2026-10-11,Cleveland Browns,New York Jets,1011.98,973.74,12,17
+2026-10-11,Indianapolis Colts,Pittsburgh Steelers,1002.17,993.17,22,34
+2026-10-11,New York Giants,Washington Commanders,1009.50,957.88,27,27
+2026-10-11,Denver Broncos,Los Angeles Chargers,997.89,948.90,23,17
+2026-10-11,Detroit Lions,Arizona Cardinals,988.34,967.43,45,21
+2026-10-11,San Francisco 49ers,Seattle Seahawks,1061.45,1033.69,32,29
+2026-10-11,Baltimore Ravens,Atlanta Falcons,1024.56,1013.76,30,23
+2026-10-12,Buffalo Bills,Los Angeles Rams,1019.51,1005.02,37,34
+2026-10-15,Seattle Seahawks,Denver Broncos,1026.06,1007.48,14,17
+2026-10-18,Houston Texans,Jacksonville Jaguars,980.37,1047.27,34,31
+2026-10-18,Chicago Bears,Atlanta Falcons,1011.52,1000.67,31,23
+2026-10-18,Baltimore Ravens,Cleveland Browns,1037.65,995.22,10,13
+2026-10-18,Tennessee Titans,Indianapolis Colts,929.11,981.36,26,20
+2026-10-18,New York Jets,New England Patriots,990.50,1036.04,19,26
+2026-10-18,New Orleans Saints,New York Giants,966.80,1005.53,34,27
+2026-10-18,Carolina Panthers,Philadelphia Eagles,1010.41,976.63,25,14
+2026-10-18,Pittsburgh Steelers,Tampa Bay Buccaneers,1013.98,973.94,26,19
+2026-10-18,Arizona Cardinals,Los Angeles Rams,945.97,996.24,18,16
+2026-10-18,Los Angeles Chargers,Kansas City Chiefs,939.31,1055.36,6,22
+2026-10-18,Buffalo Bills,Las Vegas Raiders,1028.29,1001.24,33,30
+2026-10-18,Dallas Cowboys,Green Bay Packers,980.60,1009.66,13,23
+2026-10-19,Washington Commanders,San Francisco 49ers,961.85,1069.08,17,23
+2026-10-22,New England Patriots,Chicago Bears,1045.06,1025.43,24,30
+2026-10-25,Pittsburgh Steelers,New Orleans Saints,1024.77,988.00,16,10
+2026-10-25,San Francisco 49ers,Atlanta Falcons,1075.12,986.77,20,29
+2026-10-25,Cleveland Browns,Tennessee Titans,1008.99,950.10,27,24
+2026-10-25,Indianapolis Colts,Minnesota Vikings,960.37,1063.55,10,16
+2026-10-25,Miami Dolphins,New York Jets,933.61,981.48,28,25
+2026-10-25,Tampa Bay Buccaneers,Carolina Panthers,963.15,1024.31,43,13
+2026-10-25,Cincinnati Bengals,Baltimore Ravens,1014.90,1023.88,35,13
+2026-10-25,New York Giants,Houston Texans,984.33,998.74,27,21
+2026-10-25,Denver Broncos,Arizona Cardinals,1019.78,961.74,30,16
+2026-10-25,Green Bay Packers,Detroit Lions,1022.09,1009.80,17,20
+2026-10-25,Los Angeles Rams,Las Vegas Raiders,980.47,993.46,35,21
+2026-10-25,Kansas City Chiefs,Seattle Seahawks,1067.35,1013.76,3,20
+2026-10-26,Dallas Cowboys,Philadelphia Eagles,968.17,962.72,38,21
+2026-10-29,Carolina Panthers,Green Bay Packers,987.21,1010.36,19,27
+2026-11-01,Baltimore Ravens,Buffalo Bills,996.17,1036.08,10,36
+2026-11-01,Tennessee Titans,Cincinnati Bengals,943.78,1042.61,36,43
+2026-11-01,Arizona Cardinals,Dallas Cowboys,947.68,988.65,33,30
+2026-11-01,Minnesota Vikings,Detroit Lions,1069.70,1021.53,15,19
+2026-11-01,Las Vegas Raiders,New York Jets,969.43,964.34,38,33
+2026-11-01,Cleveland Browns,Pittsburgh Steelers,1015.31,1034.91,6,27
+2026-11-01,Atlanta Falcons,Tampa Bay Buccaneers,1011.63,1000.25,0,16
+2026-11-01,Indianapolis Colts,Jacksonville Jaguars,954.22,1028.90,7,42
+2026-11-01,Los Angeles Chargers,Los Angeles Rams,927.32,1004.50,9,24
+2026-11-01,Kansas City Chiefs,Denver Broncos,1038.72,1033.85,24,28
+2026-11-01,New England Patriots,Miami Dolphins,1028.24,950.75,24,19
+2026-11-01,Philadelphia Eagles,Washington Commanders,942.24,955.82,10,27
+2026-11-02,Chicago Bears,Seattle Seahawks,1042.24,1042.39,34,17
+2026-11-05,Jacksonville Jaguars,Baltimore Ravens,1049.80,976.24,33,10
+2026-11-08,Cincinnati Bengals,Atlanta Falcons,1049.81,987.85,34,17
+2026-11-08,Dallas Cowboys,Indianapolis Colts,971.85,933.31,27,23
+2026-11-08,New York Jets,Kansas City Chiefs,951.96,1026.39,12,35
+2026-11-08,Detroit Lions,Miami Dolphins,1037.56,943.30,19,9
+2026-11-08,Cleveland Browns,New Orleans Saints,995.86,977.86,22,23
+2026-11-08,New York Giants,Philadelphia Eagles,1002.63,923.96,19,11
+2026-11-08,Los Angeles Rams,Washington Commanders,1017.62,974.10,20,13
+2026-11-08,Denver Broncos,Carolina Panthers,1046.18,975.97,26,21
+2026-11-08,Houston Texans,Los Angeles Chargers,980.43,914.20,44,22
+2026-11-08,Green Bay Packers,New England Patriots,1021.60,1035.69,45,27
+2026-11-08,Las Vegas Raiders,San Francisco 49ers,981.81,1050.25,17,38
+2026-11-08,Arizona Cardinals,Seattle Seahawks,964.48,1022.00,3,17
+2026-11-08,Tampa Bay Buccaneers,Chicago Bears,1024.03,1062.63,24,27
+2026-11-09,Buffalo Bills,Minnesota Vikings,1056.01,1053.66,23,6
+2026-11-12,Washington Commanders,New York Giants,963.53,1012.36,24,21
+2026-11-15,New England Patriots,Detroit Lions,1009.16,1047.74,10,35
+2026-11-15,Kansas City Chiefs,Atlanta Falcons,1043.14,972.69,35,13
+2026-11-15,Houston Texans,Cleveland Browns,997.74,992.99,24,27
+2026-11-15,Minnesota Vikings,Green Bay Packers,1032.26,1048.14,30,10
+2026-11-15,Jacksonville Jaguars,Tennessee Titans,1066.79,936.58,40,23
+2026-11-15,Miami Dolphins,Indianapolis Colts,933.13,924.90,22,24
+2026-11-15,Carolina Panthers,New Orleans Saints,968.33,980.74,20,17
+2026-11-15,Buffalo Bills,New York Jets,1077.41,935.21,31,12
+2026-11-15,Seattle Seahawks,Las Vegas Raiders,1035.38,965.69,21,13
+2026-11-15,Los Angeles Rams,Arizona Cardinals,1028.20,951.10,34,6
+2026-11-15,San Francisco 49ers,Dallas Cowboys,1066.37,980.26,46,40
+2026-11-15,Pittsburgh Steelers,Cincinnati Bengals,1054.36,1064.98,18,38
+2026-11-16,Los Angeles Chargers,Baltimore Ravens,896.89,959.26,23,20
+2026-11-19,Indianapolis Colts,Houston Texans,933.65,987.18,3,26
+2026-11-22,Miami Dolphins,Buffalo Bills,924.37,1089.72,9,26
+2026-11-22,New Orleans Saints,Chicago Bears,965.96,1067.08,13,21
+2026-11-22,Tennessee Titans,Dallas Cowboys,924.56,972.50,30,51
+2026-11-22,Tampa Bay Buccaneers,Detroit Lions,1019.58,1067.32,21,31
+2026-11-22,Arizona Cardinals,Kansas City Chiefs,932.46,1059.94,7,34
+2026-11-22,Pittsburgh Steelers,Philadelphia Eagles,1034.41,914.24,16,19
+2026-11-22,Baltimore Ravens,Carolina Panthers,941.48,983.10,33,35
+2026-11-22,New York Jets,Los Angeles Chargers,922.90,914.67,27,24
+2026-11-22,Las Vegas Raiders,Denver Broncos,955.74,1053.82,24,38
+2026-11-22,Jacksonville Jaguars,New York Giants,1078.81,995.04,18,23
+2026-11-22,Minnesota Vikings,San Francisco 49ers,1060.08,1074.13,10,35
+2026-11-23,Cincinnati Bengals,Washington Commanders,1084.93,980.84,20,22
+2026-11-25,Green Bay Packers,Los Angeles Rams,1020.31,1046.84,13,26
+2026-11-26,Chicago Bears,Detroit Lions,1074.88,1078.49,39,35
+2026-11-26,Philadelphia Eagles,Dallas Cowboys,931.47,990.05,39,38
+2026-11-26,Kansas City Chiefs,Buffalo Bills,1075.77,1100.67,10,13
+2026-11-27,Denver Broncos,Pittsburgh Steelers,1065.43,1017.18,5,27
+2026-11-29,New Orleans Saints,Cincinnati Bengals,958.16,1071.14,9,19
+2026-11-29,New York Giants,Indianapolis Colts,1014.61,915.63,34,30
+2026-11-29,New York Jets,Miami Dolphins,932.63,913.43,23,12
+2026-11-29,Atlanta Falcons,Minnesota Vikings,955.88,1038.32,14,28
+2026-11-29,Tennessee Titans,Jacksonville Jaguars,907.00,1059.24,20,37
+2026-11-29,Baltimore Ravens,Houston Texans,938.91,1005.20,23,26
+2026-11-29,New England Patriots,Los Angeles Chargers,989.57,904.93,35,10
+2026-11-29,Washington Commanders,Arizona Cardinals,994.63,916.63,27,17
+2026-11-29,Seattle Seahawks,San Francisco 49ers,1045.34,1095.89,17,20
+2026-11-29,Las Vegas Raiders,Cleveland Browns,944.13,1003.55,16,13
+2026-11-30,Carolina Panthers,Tampa Bay Buccaneers,985.67,1008.41,38,20
+2026-12-03,Kansas City Chiefs,Los Angeles Rams,1070.79,1061.35,17,10

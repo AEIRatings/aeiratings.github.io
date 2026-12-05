@@ -36,6 +36,11 @@ jobs:
         # so a missed run is caught up automatically.
         run: python getWCBBscores.py
 
+      - name: Log Predictions vs Results
+        # Before the updater, so each game is saved with the ratings both
+        # teams carried into it (shown on the predictions page).
+        run: python results_log.py --league wcbb
+
       - name: Run ELO Updater Script
         run: python elo_updater_wcbb.py
 
@@ -51,5 +56,5 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily wcbb ELO Update: New scores and ratings"
-          file_pattern: data/wcbb.csv data/wcbb_last_update.txt
+          file_pattern: data/wcbb.csv data/wcbb_last_update.txt data/wcbb_results.csv
           commit_author: 'GitHub Actions Bot <action@github.com>'
