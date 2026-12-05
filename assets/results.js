@@ -1,0 +1,107 @@
+// Season results on the predictions pages: every completed game this season,
+// the pick AEI made from the ratings both teams carried into it, and whether
+// it was right. Reads data/<league>_results.csv (kept by results_log.py in
+// the daily workflows) and fills <section id="results"> on the page.
+(function () {
+  const section = document.getElementById('results');
+  if (!section) return;
+  const league = document.querySelector('main').getAttribute('data-league');
+  const SETS = league === 'wvb';
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const logo = team => `/logos/${league === 'nfl' ? 'nfl' : 'cfb'}/${team.toLowerCase().trim().replace(/\s+/g, '_').replace(/[^a-z0-9_]/g, '')}.png`;
+  const dayLabel = d => {
+    const [y, m, dd] = d.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, dd)).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  };
+  // Same formula as the upcoming games above: road win chance from the two Elo ratings.
+  const roadWin = (r, h) => 1 / (1 + Math.pow(10, (h - r) / 400));
+
+  function parse(text) {
+    const lines = text.trim().split('\n');
+    const head = lines.shift().split(',').map(h => h.trim().replace(/^﻿/, ''));
+    return lines.map(l => {
+      const v = l.split(','), o = {};
+      head.forEach((h, i) => { o[h] = (v[i] || '').trim(); });
+      return o;
+    }).filter(g => g.date && g['away team'] && g['home team']);
+  }
+
+  function enrich(g) {
+    const ae = parseFloat(g['away elo']), he = parseFloat(g['home elo']);
+    const as = parseInt(g['away score'], 10), hs = parseInt(g['home score'], 10);
+    const pr = roadWin(ae, he);
+    const pickAway = pr > 0.5;
+    const decided = as !== hs && ae !== he;
+    return { ...g, ae, he, as, hs, pr, pickAway, pickProb: pickAway ? pr : 1 - pr,
+             decided, right: decided && (as > hs) === pickAway };
+  }
+
+  function record(list) {
+    const d = list.filter(g => g.decided), r = d.filter(g => g.right).length;
+    const brier = d.length ? d.reduce((s, g) => s + ((g.as > g.hs ? 1 : 0) - g.pr) ** 2, 0) / d.length : 0;
+    return { n: d.length, r, w: d.length - r, pct: d.length ? (r / d.length * 100).toFixed(1) : '–', brier };
+  }
+
+  function side(team, elo, score, won, home) {
+    return `<span class="team-cell${home ? ' home-team' : ''}">
+        <img src="${logo(team)}" alt="" class="team-logo" onerror="this.style.display='none'">
+        <span class="team-name-text"${won ? ' style="font-weight:700"' : ''}>${esc(team)}</span>
+        <span class="elo">(${elo.toFixed(0)})</span>
+        <span class="res-score${won ? ' won' : ''}">${score}</span>
+      </span>`;
+  }
+
+  function gameRow(g) {
+    const pick = g.pickAway ? g['away team'] : g['home team'];
+    const verdict = !g.decided ? '<span class="res-push">No pick</span>'
+      : g.right ? '<span class="res-ok">✓ Right</span>' : '<span class="res-bad">✗ Wrong</span>';
+    return `<div class="game res-game">
+        ${side(g['away team'], g.ae, g.as, g.as > g.hs, false)}
+        <span class="at-separator res-mid">
+          <img src="${logo(pick)}" class="team-logo" style="width:20px;height:20px;margin-bottom:2px" alt="" onerror="this.style.display='none'">
+          <span class="res-pct" title="AEI's pick and its chance before the game">${(g.pickProb * 100).toFixed(1)}%</span>
+          ${verdict}
+        </span>
+        ${side(g['home team'], g.he, g.hs, g.hs > g.as, true)}
+      </div>`;
+  }
+
+  function render(games) {
+    if (!games.length) { section.innerHTML = '<h2>Season results</h2><p>No completed games yet this season.</p>'; return; }
+    const days = [...new Set(games.map(g => g.date))].sort().reverse();
+    const season = record(games);
+    const last7 = record(games.filter(g => g.date >= days[Math.min(6, days.length - 1)]));
+    const conf = record(games.filter(g => g.pickProb >= 0.7));
+    section.innerHTML = `
+      <h2>Season results</h2>
+      <p>Every completed game this season, with the pick AEI made from the ratings both teams carried into it.</p>
+      <div class="res-kpis">
+        <div><b>${season.r}–${season.w}</b><span>picks right–wrong</span></div>
+        <div><b>${season.pct}%</b><span>season accuracy</span></div>
+        <div><b>${last7.pct}%</b><span>last ${Math.min(7, days.length)} game days (${last7.r}–${last7.w})</span></div>
+        <div><b>${conf.n ? conf.pct + '%' : '–'}</b><span>when AEI gave 70%+ (${conf.r}–${conf.w})</span></div>
+        <div><b>${season.brier.toFixed(3)}</b><span>Brier score (0 is perfect, 0.25 a coin flip)</span></div>
+      </div>
+      <div class="row small" style="margin-top:14px">
+        <label for="resDay">Select day</label>
+        <select id="resDay">${days.map(d => `<option value="${d}">${dayLabel(d)}</option>`).join('')}</select>
+        <span class="muted" id="resDayRec"></span>
+      </div>
+      <div id="resList"></div>`;
+    const sel = document.getElementById('resDay');
+    const show = () => {
+      const list = games.filter(g => g.date === sel.value).sort((a, b) => (a.right === b.right ? b.pickProb - a.pickProb : a.right ? 1 : -1));
+      const rec = record(list);
+      document.getElementById('resDayRec').textContent = `${rec.r}–${rec.w} that day`;
+      document.getElementById('resList').innerHTML = `<div class="game-day">${list.map(gameRow).join('')}</div>`;
+    };
+    sel.addEventListener('change', show);
+    show();
+  }
+
+  fetch(`../data/${league}_results.csv`, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(t => render(parse(t).map(enrich)))
+    .catch(() => { section.innerHTML = '<h2>Season results</h2><p>Results are not available yet.</p>'; });
+})();
