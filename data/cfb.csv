@@ -60,9 +60,9 @@ Kansas,1005.4862365665987,Big 12,,False
 Kansas State,938.2047533974327,Big 12,,False
 Oklahoma State,1071.3935373548165,Big 12,,False
 TCU,1010.1740708481483,Big 12,,False
-Texas Tech,1141.4581780980247,Big 12,,False
+Texas Tech,1145.1686216162002,Big 12,,True
 UCF,996.384571494908,Big 12,,False
-Utah,1167.128750814539,Big 12,,False
+Utah,1163.4183072963635,Big 12,,True
 West Virginia,969.1186966003107,Big 12,,False
 Cal Poly,606.1103688594252,Big Sky,,False
 Eastern Washington,612.8440505417122,Big Sky,,False
@@ -92,9 +92,9 @@ Towson,690.4386505139648,CAA,,False
 UAlbany,774.1516068839125,CAA,,False
 Delaware,994.6756751538303,CUSA,,False
 Florida International,960.2697127090686,CUSA,,False
-Jacksonville State,1055.326175732322,CUSA,,False
+Jacksonville State,1075.2290065493182,CUSA,,True
 Kennesaw State,1007.070871899406,CUSA,,False
-Liberty,1144.3638542173749,CUSA,,False
+Liberty,1124.4610234003787,CUSA,,True
 Middle Tennessee,982.7107663673958,CUSA,,False
 Missouri State,932.6985447455581,CUSA,,False
 New Mexico State,899.1320204202948,CUSA,,False
@@ -134,8 +134,8 @@ South Carolina State,786.4340114635862,MEAC,,False
 Air Force,1063.2474458020772,Mountain West,,False
 Hawai'i,938.4028180488689,Mountain West,,False
 Nevada,967.8976637173969,Mountain West,,False
-New Mexico,1120.212434094688,Mountain West,,False
-North Dakota State,1096.93792897125,Mountain West,,False
+New Mexico,1125.2297542198794,Mountain West,,True
+North Dakota State,1091.9206088460585,Mountain West,,True
 Northern Illinois,836.0082116135102,Mountain West,,False
 San Jose State,944.3927886422292,Mountain West,,False
 UNLV,1049.8132437569127,Mountain West,,False
@@ -166,11 +166,11 @@ Southeast Missouri State,722.270506399646,OVC,,False
 Tennessee State,621.9409916893417,OVC,,False
 UT Martin,701.3154059917615,OVC,,False
 Western Illinois,761.8247079046502,OVC,,False
-Boise State,1098.036395733188,PAC 12,,False
+Boise State,1107.1714155075265,PAC 12,,True
 Colorado State,860.6244386150968,PAC 12,,False
 Fresno State,1004.8196982910918,PAC 12,,False
 Oregon State,1049.3846293559734,PAC 12,,False
-San Diego State,979.1745391023237,PAC 12,,False
+San Diego State,970.0395193279852,PAC 12,,True
 Texas State,1049.9798825307612,PAC 12,,False
 Utah State,975.5942174020953,PAC 12,,False
 Washington State,954.2529760247432,PAC 12,,False
@@ -234,11 +234,11 @@ UT Rio Grande Valley,685.4273657239694,Southland,,False
 App State,962.8815668924964,Sun Belt,,False
 Arkansas State,957.2822637983088,Sun Belt,,False
 Coastal Carolina,936.2268783737123,Sun Belt,,False
-Georgia Southern,1110.3851735100993,Sun Belt,,False
+Georgia Southern,1128.8435058748323,Sun Belt,,True
 Georgia State,981.5949458093612,Sun Belt,,False
 James Madison,1077.5751416667174,Sun Belt,,False
 Louisiana,1062.111795349757,Sun Belt,,False
-Louisiana Tech,1064.9154049952747,Sun Belt,,False
+Louisiana Tech,1046.4570726305417,Sun Belt,,True
 Marshall,966.1381948801956,Sun Belt,,False
 Old Dominion,906.3944964538341,Sun Belt,,False
 South Alabama,1006.6099531582155,Sun Belt,,False
