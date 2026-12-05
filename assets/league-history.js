@@ -114,11 +114,10 @@
     }).join('')
 
     const leagues = [...new Set(data.teams.map(t => t.lg).filter(Boolean))]
-    const startNote = isCfb ? 'FBS teams start the season at 1000 and FCS teams at 700.' + (data.season < 2001 ? ' Before 2001 only FBS teams are ranked: games between two non-FBS teams aren\'t in the record, though their games against FBS teams count.' : '') : 'Every team starts the season at 1000.'
     const lgNote = leagues.length ? ` ${leagues.map(l => l === 'AFL' ? 'AFL teams (1960–69) are rated alongside NFL teams.' : 'AAFC teams (1946–49) are rated alongside NFL teams.').join(' ')}` : ''
     histCard.innerHTML = `
       <h2>${data.season} season · ${esc(w.l)}</h2>
-      <p>Ratings as they stood after games of ${fmtRange(w)}. ${startNote} Change is against the previous week.${lgNote}</p>
+      <p>Ratings as they stood after games of ${fmtRange(w)}.${isCfb ? '' : ' Every team starts the season at 1000. Change is against the previous week.'}${lgNote}</p>
       <table><thead><tr><th>#</th><th>Team</th><th>Elo</th><th>Change</th><th>Record</th>${isCfb ? '<th>Conference</th>' : ''}</tr></thead>
       <tbody>${body || `<tr><td colspan="${isCfb ? 6 : 5}" class="muted">No teams match.</td></tr>`}</tbody></table>
       <h3 class="h-games-title">Results this week</h3>
