@@ -3,22 +3,22 @@ Boston Celtics,1074.2668144088861,E Atlantic,,False
 New York Knicks,990.37095831205,E Atlantic,,False
 Toronto Raptors,965.6145258008164,E Atlantic,,False
 Brooklyn Nets,913.7843162397988,E Atlantic,,False
-Philadelphia 76ers,1084.3443287958123,E Atlantic,,False
-Cleveland Cavaliers,970.0293756423448,E Central,,True
+Philadelphia 76ers,1063.0525258139432,E Atlantic,,True
+Cleveland Cavaliers,970.0293756423448,E Central,,False
 Indiana Pacers,994.6420835630588,E Central,,False
 Milwaukee Bucks,934.3480793502284,E Central,,False
 Detroit Pistons,1062.7925951120594,E Central,,False
-Chicago Bulls,966.7949272526906,E Central,,True
+Chicago Bulls,966.7949272526906,E Central,,False
 Orlando Magic,1021.9082538405897,E Southeast,,False
-Miami Heat,1101.1352410508894,E Southeast,,True
-Atlanta Hawks,1048.263491705277,E Southeast,,False
+Miami Heat,1101.1352410508894,E Southeast,,False
+Atlanta Hawks,1069.555294687146,E Southeast,,True
 Charlotte Hornets,899.4067698284765,E Southeast,,False
-Washington Wizards,898.214675155871,E Southeast,,True
+Washington Wizards,898.214675155871,E Southeast,,False
 Oklahoma City Thunder,954.4893611523935,W Northwest,,False
 Denver Nuggets,985.988191751104,W Northwest,,False
 Minnesota Timberwolves,1104.7442199957031,W Northwest,,False
-Portland Trail Blazers,1134.6361919949109,W Northwest,,True
-Utah Jazz,939.8096901290406,W Northwest,,True
+Portland Trail Blazers,1134.6361919949109,W Northwest,,False
+Utah Jazz,939.8096901290406,W Northwest,,False
 Los Angeles Lakers,1098.7000062632742,W Pacific,,False
 Los Angeles Clippers,904.3991343287257,W Pacific,,False
 Golden State Warriors,951.8847908881803,W Pacific,,False
@@ -26,6 +26,6 @@ Sacramento Kings,812.1304163918124,W Pacific,,False
 Phoenix Suns,979.8069861958064,W Pacific,,False
 Houston Rockets,1127.703296333392,W Southwest,,False
 Memphis Grizzlies,1046.2904660435838,W Southwest,,False
-Dallas Mavericks,1008.6662882345636,W Southwest,,False
-San Antonio Spurs,1111.8206956043423,W Southwest,,False
+Dallas Mavericks,1000.9965457086055,W Southwest,,True
+San Antonio Spurs,1119.4904381303004,W Southwest,,True
 New Orleans Pelicans,913.0138286343158,W Southwest,,False
