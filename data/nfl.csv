@@ -1,33 +1,33 @@
 Team,Elo,Division,Notes,RatingUpdated
-Buffalo Bills,1105.652453240599,AFC East,,False
-Miami Dolphins,898.1336965509712,AFC East,,False
-New England Patriots,1006.9396037877672,AFC East,,False
+Buffalo Bills,1091.9617088735597,AFC East,,True
+Miami Dolphins,881.2352651786706,AFC East,,True
+New England Patriots,1020.6303481548065,AFC East,,True
 New York Jets,947.9264717565428,AFC East,,False
 Baltimore Ravens,935.1116794572067,AFC North,,False
-Cincinnati Bengals,1079.957244154435,AFC North,,False
-Cleveland Browns,985.7330624877136,AFC North,,False
-Pittsburgh Steelers,1048.257674507125,AFC North,,False
-Houston Texans,1008.9978958976616,AFC South,,False
+Cincinnati Bengals,1047.7748785400672,AFC North,,True
+Cleveland Browns,1017.9154281020815,AFC North,,True
+Pittsburgh Steelers,1052.7324920983872,AFC North,,True
+Houston Texans,1004.5230783063995,AFC South,,True
 Indianapolis Colts,909.6812889110095,AFC South,,False
-Jacksonville Jaguars,1070.6533013170178,AFC South,,False
-Tennessee Titans,895.5935471192555,AFC South,,False
-Denver Broncos,1034.3519572584587,AFC West,,False
+Jacksonville Jaguars,1052.7740133978857,AFC South,,True
+Tennessee Titans,919.2254210542121,AFC South,,True
+Denver Broncos,1051.2503886307593,AFC West,,True
 Kansas City Chiefs,1083.967730578292,AFC West,,False
 Las Vegas Raiders,961.9448059694128,AFC West,,False
-Los Angeles Chargers,887.5673287875352,AFC West,,False
+Los Angeles Chargers,879.1610972771053,AFC West,,True
 Dallas Cowboys,975.8506600748067,NFC East,,False
-New York Giants,1020.5531126172493,NFC East,,False
-Philadelphia Eagles,945.6690101150267,NFC East,,False
-Washington Commanders,1005.6492930409829,NFC East,,False
-Chicago Bears,1089.4989775633262,NFC North,,False
-Detroit Lions,1063.874395286647,NFC North,,False
-Green Bay Packers,1005.8063826345154,NFC North,,False
-Minnesota Vikings,1050.5602683522134,NFC North,,False
-Atlanta Falcons,943.6420412929581,NFC South,,False
-Carolina Panthers,1013.1128978875155,NFC South,,False
-New Orleans Saints,949.3435488431119,NFC South,,False
-Tampa Bay Buccaneers,980.9669086632193,NFC South,,False
-Arizona Cardinals,905.6051852344584,NFC West,,False
+New York Giants,1010.0394035794893,NFC East,,True
+Philadelphia Eagles,942.1854753061662,NFC East,,True
+Washington Commanders,982.0174191060263,NFC East,,True
+Chicago Bears,1107.3782654824583,NFC North,,True
+Detroit Lions,1071.8615270327832,NFC North,,True
+Green Bay Packers,1019.4922081051014,NFC North,,True
+Minnesota Vikings,1064.3221884497768,NFC North,,True
+Atlanta Falcons,935.654909546822,NFC South,,True
+Carolina Panthers,999.350977789952,NFC South,,True
+New Orleans Saints,935.6577233725259,NFC South,,True
+Tampa Bay Buccaneers,989.3731401736492,NFC South,,True
+Arizona Cardinals,909.088720043319,NFC West,,True
 Los Angeles Rams,1048.1723583961482,NFC West,,False
-San Francisco 49ers,1099.7731239449104,NFC West,,False
+San Francisco 49ers,1110.2868329826704,NFC West,,True
 Seattle Seahawks,1041.4520942719073,NFC West,,False
