@@ -1,7 +1,4 @@
 away team,home team,game date (Pacific)
-Stony Brook Seawolves,Florida Atlantic Owls,2026-12-08
-St. Bonaventure Bonnies,Cornell Big Red,2026-12-08
-Omaha Mavericks,Cal State Bakersfield Roadrunners,2026-12-08
 Fordham Rams,Delaware State Hornets,2026-12-08
 Merrimack Warriors,Bryant Bulldogs,2026-12-08
 Loyola Maryland Greyhounds,George Washington Revolutionaries,2026-12-08
@@ -521,6 +518,7 @@ San Jose State Spartans,San Diego Toreros,2026-12-21
 Montana State Bobcats,Santa Clara Broncos,2026-12-21
 Niagara Purple Eagles,Rider Broncs,2026-12-21
 Norfolk State Spartans,North Carolina Tar Heels,2026-12-21
+Northern Arizona Lumberjacks,Long Beach State Beach,2026-12-21
 Seattle U Redhawks,Idaho Vandals,2026-12-21
 Brown Bears,Bryant Bulldogs,2026-12-21
 Eastern Kentucky Colonels,Bellarmine Knights,2026-12-21
@@ -533,7 +531,6 @@ Northwestern State Lady Demons,Lamar Cardinals,2026-12-21
 Southeast Missouri State Redhawks,Central Arkansas Sugar Bears,2026-12-21
 Baylor Bears,Houston Cougars,2026-12-21
 Eastern Illinois Panthers,Northwestern Wildcats,2026-12-21
-Northern Arizona Lumberjacks,Long Beach State Beach,2026-12-21
 UMass Lowell River Hawks,Northeastern Huskies,2026-12-22
 Campbell Fighting Camels,Richmond Spiders,2026-12-22
 Old Dominion Monarchs,Illinois Fighting Illini,2026-12-22
@@ -3033,7 +3030,7 @@ Georgia Southern Eagles,Old Dominion Monarchs,2027-02-18
 West Florida Argonauts,Jacksonville Dolphins,2027-02-18
 Louisville Cardinals,Duke Blue Devils,2027-02-18
 UConn Huskies,Georgetown Hoyas,2027-02-18
-Arkansas-Pine Bluff Golden Lions,Prairie View A&M Lady Panthers,2027-02-18
+Mississippi Valley State Devilettes,Prairie View A&M Lady Panthers,2027-02-18
 Butler Bulldogs,St. John's Red Storm,2027-02-18
 East Texas A&M Lions,Houston Christian Huskies,2027-02-18
 Northwestern State Lady Demons,Incarnate Word Cardinals,2027-02-18
@@ -3195,7 +3192,7 @@ South Alabama Jaguars,Louisiana Tech Lady Techsters,2027-02-20
 App State Mountaineers,Old Dominion Monarchs,2027-02-20
 Miami (OH) RedHawks,Akron Zips,2027-02-20
 Boise State Broncos,Gonzaga Bulldogs,2027-02-20
-Mississippi Valley State Devilettes,Prairie View A&M Lady Panthers,2027-02-20
+Arkansas-Pine Bluff Golden Lions,Prairie View A&M Lady Panthers,2027-02-20
 Northwestern State Lady Demons,Houston Christian Huskies,2027-02-20
 Long Beach State Beach,Cal State Fullerton Titans,2027-02-20
 Cal State Northridge Matadors,Cal State Bakersfield Roadrunners,2027-02-20
@@ -3203,6 +3200,7 @@ Cal Poly Mustangs,UC Santa Barbara Gauchos,2027-02-20
 San Diego Toreros,Loyola Marymount Lions,2027-02-20
 Northern Arizona Lumberjacks,Eastern Washington Eagles,2027-02-20
 Wofford Terriers,Tennessee Tech Golden Eagles,2027-02-20
+Mississippi Valley State Devilettes,Texas Southern Tigers,2027-02-20
 Davidson Wildcats,Saint Louis Billikens,2027-02-20
 New Mexico Lobos,UC Davis Aggies,2027-02-20
 Denver Pioneers,Pacific Tigers,2027-02-20
@@ -3636,6 +3634,7 @@ Gonzaga Bulldogs,Texas State Bobcats,2027-03-03
 Boise State Broncos,Colorado State Rams,2027-03-03
 Utah State Aggies,Washington State Cougars,2027-03-03
 Oregon State Beavers,Fresno State Bulldogs,2027-03-03
+Texas Southern Tigers,Prairie View A&M Lady Panthers,2027-03-04
 North Carolina Central Eagles,South Carolina State Lady Bulldogs,2027-03-04
 Maryland Eastern Shore Hawks,Delaware State Hornets,2027-03-04
 Morgan State Lady Bears,Coppin State Eagles,2027-03-04
@@ -3704,4 +3703,3 @@ Cal Poly Mustangs,Sacramento State Hornets,2027-03-06
 Cal State Bakersfield Roadrunners,UC Irvine Anteaters,2027-03-06
 Cal State Northridge Matadors,UC San Diego Tritons,2027-03-06
 Washington State Cougars,Gonzaga Bulldogs,2027-03-06
-Mississippi Valley State Devilettes,Texas Southern Tigers,2027-03-20
