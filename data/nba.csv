@@ -1,31 +1,31 @@
 Team,Elo,Division,Notes,RatingUpdated
 Boston Celtics,1091.833317816376,E Atlantic,,False
-New York Knicks,971.0082213146088,E Atlantic,,True
-Toronto Raptors,965.6145258008164,E Atlantic,,False
-Brooklyn Nets,913.7843162397988,E Atlantic,,False
+New York Knicks,971.0082213146088,E Atlantic,,False
+Toronto Raptors,973.2118213636504,E Atlantic,,True
+Brooklyn Nets,948.4661858163576,E Atlantic,,True
 Philadelphia 76ers,1063.0525258139432,E Atlantic,,False
-Cleveland Cavaliers,956.1512727359305,E Central,,True
-Indiana Pacers,994.6420835630588,E Central,,False
-Milwaukee Bucks,910.0367044327418,E Central,,True
+Cleveland Cavaliers,956.1512727359305,E Central,,False
+Indiana Pacers,1034.9808611772817,E Central,,True
+Milwaukee Bucks,910.0367044327418,E Central,,False
 Detroit Pistons,1045.2260917045696,E Central,,False
-Chicago Bulls,966.7949272526906,E Central,,False
-Orlando Magic,1035.786356747004,E Southeast,,True
-Miami Heat,1101.1352410508894,E Southeast,,False
+Chicago Bulls,932.1130576761319,E Central,,True
+Orlando Magic,1035.786356747004,E Southeast,,False
+Miami Heat,1060.7964634366665,E Southeast,,True
 Atlanta Hawks,1069.555294687146,E Southeast,,False
-Charlotte Hornets,899.4067698284765,E Southeast,,False
-Washington Wizards,917.5774121533121,E Southeast,,True
-Oklahoma City Thunder,950.1124609232497,W Northwest,,True
-Denver Nuggets,995.5236258631315,W Northwest,,True
-Minnesota Timberwolves,1099.938142269963,W Northwest,,True
+Charlotte Hornets,891.8094742656425,E Southeast,,True
+Washington Wizards,917.5774121533121,E Southeast,,False
+Oklahoma City Thunder,950.1124609232497,W Northwest,,False
+Denver Nuggets,995.5236258631315,W Northwest,,False
+Minnesota Timberwolves,1099.938142269963,W Northwest,,False
 Portland Trail Blazers,1103.5866899861717,W Northwest,,False
-Utah Jazz,964.1210650465273,W Northwest,,True
-Los Angeles Lakers,1103.076906492418,W Pacific,,True
-Los Angeles Clippers,909.2052120544658,W Pacific,,True
-Golden State Warriors,951.8847908881803,W Pacific,,False
-Sacramento Kings,802.5949822797849,W Pacific,,True
-Phoenix Suns,971.5117045064013,W Pacific,,True
-Houston Rockets,1135.9985780227971,W Southwest,,True
+Utah Jazz,964.1210650465273,W Northwest,,False
+Los Angeles Lakers,1103.076906492418,W Pacific,,False
+Los Angeles Clippers,909.2052120544658,W Pacific,,False
+Golden State Warriors,956.538939346192,W Pacific,,True
+Sacramento Kings,802.5949822797849,W Pacific,,False
+Phoenix Suns,971.5117045064013,W Pacific,,False
+Houston Rockets,1135.9985780227971,W Southwest,,False
 Memphis Grizzlies,1077.339968052323,W Southwest,,False
 Dallas Mavericks,1000.9965457086055,W Southwest,,False
 San Antonio Spurs,1119.4904381303004,W Southwest,,False
-New Orleans Pelicans,913.0138286343158,W Southwest,,False
+New Orleans Pelicans,908.3596801763041,W Southwest,,True
