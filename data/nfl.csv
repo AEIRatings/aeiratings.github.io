@@ -15,7 +15,7 @@ Denver Broncos,1051.2503886307593,AFC West,,False
 Kansas City Chiefs,1083.967730578292,AFC West,,False
 Las Vegas Raiders,961.9448059694128,AFC West,,False
 Los Angeles Chargers,879.1610972771053,AFC West,,False
-Dallas Cowboys,957.5499621005423,NFC East,,True
+Dallas Cowboys,957.5499621005423,NFC East,,False
 New York Giants,1010.0394035794893,NFC East,,False
 Philadelphia Eagles,942.1854753061662,NFC East,,False
 Washington Commanders,982.0174191060263,NFC East,,False
@@ -30,4 +30,4 @@ Tampa Bay Buccaneers,989.3731401736492,NFC South,,False
 Arizona Cardinals,909.088720043319,NFC West,,False
 Los Angeles Rams,1048.1723583961482,NFC West,,False
 San Francisco 49ers,1110.2868329826704,NFC West,,False
-Seattle Seahawks,1059.7527922461718,NFC West,,True
+Seattle Seahawks,1059.7527922461718,NFC West,,False
