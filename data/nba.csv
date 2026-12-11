@@ -1,19 +1,19 @@
 Team,Elo,Division,Notes,RatingUpdated
-Boston Celtics,1108.126183512395,E Atlantic,,True
-New York Knicks,971.0082213146088,E Atlantic,,False
+Boston Celtics,1108.126183512395,E Atlantic,,False
+New York Knicks,982.654514983913,E Atlantic,,True
 Toronto Raptors,973.2118213636504,E Atlantic,,False
 Brooklyn Nets,948.4661858163576,E Atlantic,,False
-Philadelphia 76ers,1063.0525258139432,E Atlantic,,False
+Philadelphia 76ers,1036.5227538889426,E Atlantic,,True
 Cleveland Cavaliers,956.1512727359305,E Central,,False
-Indiana Pacers,1034.9808611772817,E Central,,False
+Indiana Pacers,1030.0602736588828,E Central,,True
 Milwaukee Bucks,910.0367044327418,E Central,,False
-Detroit Pistons,1045.2260917045696,E Central,,False
-Chicago Bulls,932.1130576761319,E Central,,False
-Orlando Magic,1035.786356747004,E Southeast,,False
+Detroit Pistons,1071.7558636295703,E Central,,True
+Chicago Bulls,955.1911616091827,E Central,,True
+Orlando Magic,1012.7082528139532,E Southeast,,True
 Miami Heat,1060.7964634366665,E Southeast,,False
-Atlanta Hawks,1053.2624289911269,E Southeast,,True
-Charlotte Hornets,891.8094742656425,E Southeast,,False
-Washington Wizards,917.5774121533121,E Southeast,,False
+Atlanta Hawks,1053.2624289911269,E Southeast,,False
+Charlotte Hornets,880.1631805963383,E Southeast,,True
+Washington Wizards,922.497999671711,E Southeast,,True
 Oklahoma City Thunder,950.1124609232497,W Northwest,,False
 Denver Nuggets,995.5236258631315,W Northwest,,False
 Minnesota Timberwolves,1099.938142269963,W Northwest,,False
@@ -25,7 +25,7 @@ Golden State Warriors,956.538939346192,W Pacific,,False
 Sacramento Kings,802.5949822797849,W Pacific,,False
 Phoenix Suns,971.5117045064013,W Pacific,,False
 Houston Rockets,1135.9985780227971,W Southwest,,False
-Memphis Grizzlies,1060.7364570313641,W Southwest,,True
+Memphis Grizzlies,1060.7364570313641,W Southwest,,False
 Dallas Mavericks,1000.9965457086055,W Southwest,,False
-San Antonio Spurs,1136.0939491512593,W Southwest,,True
+San Antonio Spurs,1136.0939491512593,W Southwest,,False
 New Orleans Pelicans,908.3596801763041,W Southwest,,False
