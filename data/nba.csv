@@ -1,19 +1,19 @@
 Team,Elo,Division,Notes,RatingUpdated
 Boston Celtics,1108.126183512395,E Atlantic,,False
-New York Knicks,982.654514983913,E Atlantic,,True
+New York Knicks,982.654514983913,E Atlantic,,False
 Toronto Raptors,973.2118213636504,E Atlantic,,False
 Brooklyn Nets,948.4661858163576,E Atlantic,,False
-Philadelphia 76ers,1036.5227538889426,E Atlantic,,True
+Philadelphia 76ers,1036.5227538889426,E Atlantic,,False
 Cleveland Cavaliers,956.1512727359305,E Central,,False
-Indiana Pacers,1030.0602736588828,E Central,,True
+Indiana Pacers,1030.0602736588828,E Central,,False
 Milwaukee Bucks,910.0367044327418,E Central,,False
-Detroit Pistons,1071.7558636295703,E Central,,True
-Chicago Bulls,955.1911616091827,E Central,,True
-Orlando Magic,1012.7082528139532,E Southeast,,True
+Detroit Pistons,1071.7558636295703,E Central,,False
+Chicago Bulls,955.1911616091827,E Central,,False
+Orlando Magic,1012.7082528139532,E Southeast,,False
 Miami Heat,1060.7964634366665,E Southeast,,False
 Atlanta Hawks,1053.2624289911269,E Southeast,,False
-Charlotte Hornets,880.1631805963383,E Southeast,,True
-Washington Wizards,922.497999671711,E Southeast,,True
+Charlotte Hornets,880.1631805963383,E Southeast,,False
+Washington Wizards,922.497999671711,E Southeast,,False
 Oklahoma City Thunder,950.1124609232497,W Northwest,,False
 Denver Nuggets,995.5236258631315,W Northwest,,False
 Minnesota Timberwolves,1099.938142269963,W Northwest,,False
