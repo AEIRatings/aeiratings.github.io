@@ -1,16 +1,4 @@
 away team,home team,game date (Pacific)
-Houston Cougars,Rice Owls,2026-12-11
-South Carolina State Lady Bulldogs,Mississippi Valley State Devilettes,2026-12-11
-Jackson State Lady Tigers,Northwestern State Lady Demons,2026-12-11
-Monmouth Hawks,Coppin State Eagles,2026-12-11
-Howard Bison,St. Bonaventure Bonnies,2026-12-11
-Michigan Wolverines,Maryland Terrapins,2026-12-11
-Mercyhurst Lakers,Cleveland State Vikings,2026-12-11
-New Orleans Privateers,Bethune-Cookman Wildcats,2026-12-11
-Sacramento State Hornets,Boise State Broncos,2026-12-11
-San Diego State Aztecs,Pacific Tigers,2026-12-11
-Southern Miss Lady Eagles,Fresno State Bulldogs,2026-12-11
-Cal State Bakersfield Roadrunners,UCLA Bruins,2026-12-11
 Wofford Terriers,South Carolina Gamecocks,2026-12-12
 Oklahoma State Cowgirls,Oklahoma Sooners,2026-12-12
 Texas A&M Aggies,Nebraska Cornhuskers,2026-12-12
@@ -138,13 +126,13 @@ Tarleton State Texans,Texas Southern Tigers,2026-12-13
 South Carolina State Lady Bulldogs,Georgia Lady Bulldogs,2026-12-14
 Ohio Bobcats,Southern Illinois Salukis,2026-12-14
 West Georgia Wolves,Alabama Crimson Tide,2026-12-14
-Mississippi Valley State Devilettes,Arkansas State Red Wolves,2026-12-14
 Cleveland State Vikings,Akron Zips,2026-12-14
 Bethune-Cookman Wildcats,Florida Gators,2026-12-14
 Alabama State Lady Hornets,SE Louisiana Lady Lions,2026-12-14
 Stetson Hatters,Abilene Christian Wildcats,2026-12-14
 Samford Bulldogs,Lipscomb Bisons,2026-12-14
 North Texas Mean Green,Oklahoma State Cowgirls,2026-12-14
+Mississippi Valley State Devilettes,Arkansas State Red Wolves,2026-12-14
 New Mexico State Aggies,UC Irvine Anteaters,2026-12-14
 Pacific Tigers,UC San Diego Tritons,2026-12-14
 UTEP Miners,Cal State Bakersfield Roadrunners,2026-12-14
@@ -219,7 +207,6 @@ Campbell Fighting Camels,East Carolina Pirates,2026-12-17
 Delaware State Hornets,Wisconsin Badgers,2026-12-17
 Eastern Illinois Panthers,DePaul Blue Demons,2026-12-17
 Sam Houston Bearkats,Texas A&M Aggies,2026-12-17
-Lamar Cardinals,UT Rio Grande Valley Vaqueros,2026-12-17
 Jacksonville Dolphins,Georgia Lady Bulldogs,2026-12-17
 Jackson State Lady Tigers,Auburn Tigers,2026-12-17
 Southern Jaguars,Oklahoma Sooners,2026-12-17
@@ -237,6 +224,7 @@ Rice Owls,Middle Tennessee Blue Raiders,2026-12-17
 Mercyhurst Lakers,Pittsburgh Panthers,2026-12-17
 Jacksonville State Gamecocks,Missouri Tigers,2026-12-17
 McNeese Cowgirls,East Texas A&M Lions,2026-12-17
+Lamar Cardinals,UT Rio Grande Valley Vaqueros,2026-12-17
 UC Davis Aggies,Utah Valley Wolverines,2026-12-17
 Stephen F. Austin Ladyjacks,Texas A&M-Corpus Christi Islanders,2026-12-17
 Denver Pioneers,Kansas City Roos,2026-12-17
@@ -550,6 +538,7 @@ Charlotte 49ers,Temple Owls,2026-12-30
 Navy Midshipmen,Lafayette Leopards,2026-12-30
 Creighton Bluejays,Seton Hall Pirates,2026-12-30
 Presbyterian Blue Hose,Longwood Lancers,2026-12-30
+Bucknell Bison,Colgate Raiders,2026-12-30
 American University Eagles,Lehigh Mountain Hawks,2026-12-30
 Minnesota Golden Gophers,Maryland Terrapins,2026-12-30
 New Haven Chargers,Yale Bulldogs,2026-12-30
@@ -559,7 +548,6 @@ Duquesne Dukes,Richmond Spiders,2026-12-30
 Rice Owls,East Carolina Pirates,2026-12-30
 High Point Panthers,Winthrop Eagles,2026-12-30
 St. John's Red Storm,Butler Bulldogs,2026-12-30
-Bucknell Bison,Colgate Raiders,2026-12-30
 Loyola Maryland Greyhounds,Boston University Terriers,2026-12-30
 Holy Cross Crusaders,Army Black Knights,2026-12-30
 Lindenwood Lions,SIU Edwardsville Cougars,2026-12-30
@@ -574,12 +562,12 @@ Loyola Chicago Ramblers,Davidson Wildcats,2026-12-30
 UTSA Roadrunners,Florida Atlantic Owls,2026-12-30
 Gardner-Webb Runnin' Bulldogs,Radford Highlanders,2026-12-30
 Georgetown Hoyas,Villanova Wildcats,2026-12-30
+Arizona Wildcats,Oklahoma State Cowgirls,2026-12-30
 Drake Bulldogs,Bradley Braves,2026-12-30
 Marshall Thundering Herd,Troy Trojans,2026-12-30
 TCU Horned Frogs,Iowa State Cyclones,2026-12-30
 Wichita State Shockers,Tulane Green Wave,2026-12-30
 South Florida Bulls,North Texas Mean Green,2026-12-30
-Arizona Wildcats,Oklahoma State Cowgirls,2026-12-30
 Saint Joseph's Hawks,Saint Louis Billikens,2026-12-30
 Arizona State Sun Devils,Colorado Buffaloes,2026-12-30
 James Madison Dukes,Arkansas State Red Wolves,2026-12-30
@@ -647,13 +635,13 @@ Portland Pilots,Pacific Tigers,2026-12-31
 Saint Mary's Gaels,San Diego Toreros,2026-12-31
 Montana State Bobcats,Portland State Vikings,2026-12-31
 Tennessee State Lady Tigers,Southern Indiana Screaming Eagles,2026-12-31
+Stanford Cardinal,Clemson Tigers,2026-12-31
 North Carolina Tar Heels,Syracuse Orange,2026-12-31
 West Florida Argonauts,Eastern Kentucky Colonels,2026-12-31
 Alabama Crimson Tide,South Carolina Gamecocks,2026-12-31
 LSU Tigers,Auburn Tigers,2026-12-31
 Illinois State Redbirds,Murray State Racers,2026-12-31
 UC Riverside Highlanders,Cal Poly Mustangs,2026-12-31
-Stanford Cardinal,Clemson Tigers,2026-12-31
 App State Mountaineers,Southern Miss Lady Eagles,2026-12-31
 Old Dominion Monarchs,UL Monroe Warhawks,2026-12-31
 Georgia State Panthers,South Alabama Jaguars,2026-12-31
