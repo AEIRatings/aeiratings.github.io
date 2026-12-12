@@ -2,8 +2,8 @@ Team,Elo,Division,Notes,RatingUpdated
 Florida Panthers,1017.1295889000666,E Atlantic,,False
 Boston Bruins,975.912757624504,E Atlantic,,False
 Montreal Canadiens,982.1787652935355,E Atlantic,,False
-Toronto Maple Leafs,975.328881446331,E Atlantic,,True
-Detroit Red Wings,958.9329737250264,E Atlantic,,True
+Toronto Maple Leafs,975.328881446331,E Atlantic,,False
+Detroit Red Wings,958.9329737250264,E Atlantic,,False
 Ottawa Senators,1038.250359264578,E Atlantic,,False
 Tampa Bay Lightning,999.0567322712393,E Atlantic,,False
 Buffalo Sabres,1009.4570336193829,E Atlantic,,False
@@ -12,11 +12,11 @@ Washington Capitals,1013.269167708805,E Metropolitan,,False
 Pittsburgh Penguins,982.3196099705966,E Metropolitan,,False
 New York Rangers,978.114187632519,E Metropolitan,,False
 Columbus Blue Jackets,1018.1390356363756,E Metropolitan,,False
-New Jersey Devils,1061.8559943209764,E Metropolitan,,True
+New Jersey Devils,1061.8559943209764,E Metropolitan,,False
 Philadelphia Flyers,987.9125227759573,E Metropolitan,,False
 New York Islanders,984.3729200797771,E Metropolitan,,False
 Colorado Avalanche,1050.969859758104,W Central,,False
-Dallas Stars,1022.0857230216394,W Central,,True
+Dallas Stars,1022.0857230216394,W Central,,False
 Winnipeg Jets,1001.9568425623497,W Central,,False
 Nashville Predators,1003.637361476924,W Central,,False
 Minnesota Wild,1019.7369095864577,W Central,,False
@@ -28,6 +28,6 @@ Vegas Golden Knights,1020.2764603866299,W Pacific,,False
 Edmonton Oilers,1032.386672628699,W Pacific,,False
 Vancouver Canucks,923.8545332392725,W Pacific,,False
 Anaheim Ducks,983.917575584636,W Pacific,,False
-San Jose Sharks,966.7822175017393,W Pacific,,True
-Los Angeles Kings,1010.6124309993448,W Pacific,,True
+San Jose Sharks,966.7822175017393,W Pacific,,False
+Los Angeles Kings,1010.6124309993448,W Pacific,,False
 Calgary Flames,979.0000716094784,W Pacific,,False
