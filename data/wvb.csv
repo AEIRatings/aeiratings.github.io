@@ -8,7 +8,7 @@ Alabama State Hornets,961.2847767319105,,,False
 Alcorn State Braves,697.2313526865389,,,False
 American University Eagles,1139.600337470545,,,False
 App State Mountaineers,1045.992219274238,,,False
-Arizona State Sun Devils,1230.3280172168502,,,True
+Arizona State Sun Devils,1230.3280172168502,,,False
 Arizona Wildcats,1001.5166554239422,,,False
 Arkansas Razorbacks,1041.5299815875549,,,False
 Arkansas State Red Wolves,1128.419099154282,,,False
@@ -116,7 +116,7 @@ Idaho Vandals,813.032466628413,,,False
 Illinois Fighting Illini,1177.3716716336405,,,False
 Illinois State Redbirds,977.54026559731,,,False
 Incarnate Word Cardinals,1054.000432918002,,,False
-Indiana Hoosiers,1207.0278211153118,,,False
+Indiana Hoosiers,1185.720116929881,,,True
 Indiana State Sycamores,911.2915264388587,,,False
 Iona Gaels,912.8612098687332,,,False
 Iowa Hawkeyes,962.4376548253802,,,False
@@ -126,11 +126,11 @@ Jacksonville Dolphins,1015.4285264715625,,,False
 Jacksonville State Gamecocks,704.0668427717147,,,False
 James Madison Dukes,979.001664112019,,,False
 Kansas City Kangaroos,1006.9443845673297,,,False
-Kansas Jayhawks,1203.7327034282596,,,True
+Kansas Jayhawks,1203.7327034282596,,,False
 Kansas State Wildcats,1065.5700943778102,,,False
 Kennesaw State Owls,1049.923236564464,,,False
 Kent State Golden Flashes,943.5659599282765,,,False
-Kentucky Wildcats,1303.8204406388727,,,False
+Kentucky Wildcats,1310.8744360411536,,,True
 LSU New Orleans Privateers,779.7709677180724,,,False
 LSU Tigers,1086.8256888554997,,,False
 Lafayette Leopards,880.9950035089139,,,False
@@ -145,7 +145,7 @@ Long Beach State 49ers,1146.0482608950472,,,False
 Long Island University Sharks,1081.3215447950668,,,False
 Louisiana Ragin' Cajuns,1091.9317335715612,,,False
 Louisiana Tech Bulldogs,840.1428014946899,,,False
-Louisville Cardinals,1241.7319857705215,,,True
+Louisville Cardinals,1241.7319857705215,,,False
 Loyola Chicago Ramblers,1022.5681807988591,,,False
 Loyola Maryland Greyhounds,976.4642100983801,,,False
 Loyola Marymount Lions,1162.2851799634202,,,False
@@ -211,20 +211,20 @@ Oklahoma Sooners,1098.6339451952092,,,False
 Ole Miss Rebels,836.0182122149413,,,False
 Omaha Mavericks,995.6586803581897,,,False
 Oral Roberts Golden Eagles,745.3220662219529,,,False
-Oregon Ducks,1224.3750445526487,,,False
+Oregon Ducks,1214.304655596153,,,True
 Oregon State Beavers,1025.2190268299723,,,False
 Pacific Tigers,826.4098826222178,,,False
-Penn State Nittany Lions,1256.2678718422376,,,False
+Penn State Nittany Lions,1266.3382607987332,,,True
 Pennsylvania Quakers,965.5404877038669,,,False
 Pepperdine Waves,1123.396732633172,,,False
-Pittsburgh Panthers,1362.3530131975576,,,True
+Pittsburgh Panthers,1362.3530131975576,,,False
 Portland Pilots,799.014959625253,,,False
 Portland State Vikings,963.5535842108933,,,False
 Prairie View A&M Panthers,952.7238380810993,,,False
 Presbyterian Blue Hose,964.8793341355422,,,False
 Princeton Tigers,1053.3042565920296,,,False
 Providence Friars,1033.137767798795,,,False
-Purdue Boilermakers,1255.9051002754202,,,False
+Purdue Boilermakers,1248.8511048731393,,,True
 Purdue Fort Wayne Mastodons,1064.750428264393,,,False
 Queens University Royals,978.2679908661241,,,False
 Quinnipiac Bobcats,995.7348728058254,,,False
@@ -236,7 +236,7 @@ Robert Morris Colonials,955.5813017125975,,,False
 Rutgers Scarlet Knights,976.7273844665399,,,False
 SE Louisiana Lions,1011.641533143757,,,False
 SIU Edwardsville Cougars,956.6267941001516,,,False
-SMU Mustangs,1240.9416161712022,,,True
+SMU Mustangs,1240.9416161712022,,,False
 Sacramento State Hornets,1016.127134465797,,,False
 Sacred Heart Pioneers,1016.3214263871968,,,False
 Saint Louis Billikens,1004.7714294517339,,,False
@@ -279,7 +279,7 @@ Tarleton State Texans,971.9959154961723,,,False
 Temple Owls,992.4289609645965,,,False
 Tennessee State Tigers,586.9275375621246,,,False
 Tennessee Tech Golden Eagles,1015.9814155413092,,,False
-Tennessee Volunteers,1220.0157911506194,,,True
+Tennessee Volunteers,1220.0157911506194,,,False
 Texas A&M Aggies,1170.5535303775948,,,False
 Texas A&M-Corpus Christi Islanders,925.6338931760706,,,False
 Texas Longhorns,1225.1523863259417,,,False
@@ -336,7 +336,7 @@ Western Michigan Broncos,1095.3364396486943,,,False
 Wichita State Shockers,1005.9337672372553,,,False
 William & Mary Tribe,1010.9850124481886,,,False
 Winthrop Eagles,1081.918541944558,,,False
-Wisconsin Badgers,1259.6550983177574,,,False
+Wisconsin Badgers,1280.9628025031882,,,True
 Wofford Terriers,1105.7302527261563,,,False
 Wright State Raiders,1130.5165243363444,,,False
 Wyoming Cowboys,1001.6533823864753,,,False
