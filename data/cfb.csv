@@ -16,12 +16,12 @@ Syracuse,970.8609520380245,ACC,,False
 Virginia,1046.0451015584292,ACC,,False
 Virginia Tech,973.9974342353457,ACC,,False
 Wake Forest,1196.2607660550602,ACC,,False
-Army,1012.4118382147984,American,,False
+Army,1017.9892004497791,American,,True
 Charlotte,862.724794922626,American,,False
 East Carolina,997.9586142800478,American,,False
 Florida Atlantic,1061.752747942766,American,,False
 Memphis,1038.7760604967352,American,,False
-Navy,992.6781679383748,American,,False
+Navy,987.1008057033941,American,,True
 North Texas,1044.022869150905,American,,False
 Rice,896.4720602629878,American,,False
 South Florida,1012.1859004995699,American,,False
@@ -130,7 +130,7 @@ Howard,633.2578233032627,MEAC,,False
 Morgan State,643.580644244124,MEAC,,False
 Norfolk State,672.5212984124423,MEAC,,False
 North Carolina Central,696.5439821688188,MEAC,,False
-South Carolina State,786.4340114635862,MEAC,,False
+South Carolina State,761.3297658696749,MEAC,,True
 Air Force,1063.2474458020772,Mountain West,,False
 Hawai'i,938.4028180488689,Mountain West,,False
 Nevada,967.8976637173969,Mountain West,,False
@@ -147,9 +147,9 @@ Murray State,639.7401316811815,MVC,,False
 North Dakota,783.0955986570582,MVC,,False
 Northern Iowa,654.4213344995959,MVC,,False
 South Dakota,820.1706594627752,MVC,,False
-South Dakota State,893.1412456599836,MVC,,False
+South Dakota State,904.0253689191815,MVC,,True
 Southern Illinois,681.7630977064384,MVC,,False
-Youngstown State,821.3296721065161,MVC,,False
+Youngstown State,810.4455488473183,MVC,,True
 Central Connecticut,707.3797193476881,NEC,,False
 Duquesne,706.3175051469544,NEC,,False
 Long Island University,645.4619069975176,NEC,,False
@@ -229,7 +229,7 @@ McNeese,660.5929087971983,Southland,,False
 Nicholls,585.7727370179884,Southland,,False
 Northwestern State,495.9177336952064,Southland,,False
 SE Louisiana,709.6150574945906,Southland,,False
-Stephen F. Austin,882.5194598058989,Southland,,False
+Stephen F. Austin,900.2719600678821,Southland,,True
 UT Rio Grande Valley,685.4273657239694,Southland,,False
 App State,962.8815668924964,Sun Belt,,False
 Arkansas State,957.2822637983088,Sun Belt,,False
@@ -254,11 +254,11 @@ Florida A&M,614.5212057469931,SWAC,,False
 Grambling,668.4071113708277,SWAC,,False
 Jackson State,734.4179482845692,SWAC,,False
 Mississippi Valley State,557.9040456676574,SWAC,,False
-Prairie View A&M,774.35243408724,SWAC,,False
+Prairie View A&M,799.4566796811513,SWAC,,True
 Southern,713.475642055199,SWAC,,False
 Texas Southern,604.5771978890997,SWAC,,False
 Abilene Christian,709.7915794990112,UAC,,False
-Austin Peay,807.9390155693902,UAC,,False
+Austin Peay,790.186515307407,UAC,,True
 Central Arkansas,673.6785169045593,UAC,,False
 Eastern Kentucky,665.0034539513285,UAC,,False
 North Alabama,730.03922456203,UAC,,False
