@@ -56,7 +56,14 @@
      * Adjusted win probability logic:
      * Shows the higher percentage (win probability of the favorite).
      */
-    function calculateWinProbability(roadElo, homeElo) {
+    function calculateWinProbability(roadElo, homeElo, modelRoadProb) {
+        // The prediction model (data/nfl_model.csv, from nfl_model.py) sets the
+        // pick and win % when it has the game; the ratings shown are unchanged.
+        if (modelRoadProb !== undefined && !isNaN(modelRoadProb)) {
+            const r = modelRoadProb, h = 1 - r;
+            return h >= r ? { percent: (h * 100).toFixed(1) + '%', favorite: 'home' }
+                          : { percent: (r * 100).toFixed(1) + '%', favorite: 'road' };
+        }
         if (roadElo === 'N/A' || homeElo === 'N/A') return { percent: 'N/A', favorite: 'none' };
         
         const rElo = parseFloat(roadElo);
@@ -129,6 +136,24 @@
                 eloMap[teamData.Team] = elo;
             });
 
+            const modelMap = {};
+            try {
+                const modelResponse = await fetch('../data/nfl_model.csv', { cache: 'no-cache' });
+                if (modelResponse.ok) {
+                    parseCSV(await modelResponse.text()).forEach(m => {
+                        modelMap[`${m['date']}|${m['away team']}|${m['home team']}`] = parseFloat(m['away prob']);
+                    });
+                }
+            } catch (e) { console.warn('Prediction model file not available; using ratings only.', e); }
+            // Schedule dates are Pacific and the model's are Eastern, so allow a day either way.
+            const shiftDay = (d, n) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd + n)).toISOString().slice(0, 10); };
+            const modelProb = (road, home, date) => {
+                for (const n of [0, -1, 1]) {
+                    const p = modelMap[`${shiftDay(date, n)}|${road}|${home}`];
+                    if (p !== undefined) return p;
+                }
+            };
+
             const gamesResponse = await fetch('../data/nfl_games.csv');
             const gamesCsvText = await gamesResponse.text();
             const allGames = parseCSV(gamesCsvText);
@@ -165,7 +190,7 @@
                     const homeElo = eloMap[homeTeam] || 'N/A';
                     const roadElo = eloMap[roadTeam] || 'N/A';
 
-                    const winInfo = calculateWinProbability(roadElo, homeElo);
+                    const winInfo = calculateWinProbability(roadElo, homeElo, modelProb(roadTeam, homeTeam, game['game date (Pacific)']));
                     
                     // Logic to display the favorite's logo and the high percentage
                     let displayLogo = '';
