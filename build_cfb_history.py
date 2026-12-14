@@ -157,6 +157,21 @@ def espn_season(season):
     div = {tid: ('FBS' if n80[tid] > n81[tid] else 'FCS') for tid in info if n80[tid] + n81[tid] >= 6}
     names = {tid: espn_name(info[tid]) for tid in div}
     games = [g for g in games if g['away']['id'] in div and g['home']['id'] in div]
+    # ESPN sometimes lists one game under two event ids, and keeps 0-0
+    # placeholders for games that weren't played. Keep each matchup once per
+    # week (a same-week rematch never happens) and drop 0-0 scores, which
+    # can't be a real result since overtime came in.
+    seen, kept = set(), []
+    for g in games:
+        if g['as'] == 0 and g['hs'] == 0:
+            continue
+        pair = tuple(sorted((g['away']['id'], g['home']['id'])))
+        wk = (g['stype'], g['week']) if g['stype'] in (2, 5) and g['week'] else (g['stype'], tue_week(local_day(g['date'])))
+        if (pair, wk) in seen:
+            continue
+        seen.add((pair, wk))
+        kept.append(g)
+    games = kept
     for g in games:
         if g['date'] >= '2021-02-01' and season == 2020:
             g['stype'] = 5 if g['date'] < '2021-04-22' else 6
@@ -172,7 +187,8 @@ def espn_season(season):
             k, label = (0, g['week']), f"Week {g['week']}"
         elif g['stype'] == 3:
             i = post.index(tue_week(d))
-            k, label = (1, i), ('Final' if i == len(post) - 1 else f'Postseason, week {i + 1}')
+            final = i == len(post) - 1 and (date.fromisoformat(post[-1]) + timedelta(days=6)).isoformat() >= f'{season + 1}-01-01'
+            k, label = (1, i), ('Final' if final else f'Postseason, week {i + 1}')
         elif g['stype'] == 5:
             i = spring.index(tue_week(d))
             k, label = (2, i), f'Spring week {i + 1}'
