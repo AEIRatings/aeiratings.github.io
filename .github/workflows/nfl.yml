@@ -92,11 +92,18 @@ jobs:
         continue-on-error: true
         run: python build_nfl_history.py --seasons current
 
+      - name: Update Prediction Model Win Probabilities
+        # Picks and win % for this season's games (data/nfl_model.csv). The
+        # ratings in data/nfl.csv are not touched. A failure here must not
+        # block the ratings commit.
+        continue-on-error: true
+        run: python nfl_model.py
+
       - name: Commit and Push Changes
         # Automatically commits and pushes the updated data files
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "🤖 Daily nfl ELO Update: New scores and ratings"
           # FIX: Only commit data/nfl.csv, resolving the 'pathspec did not match' error
-          file_pattern: data/nfl.csv data/nfl_history/*.json data/nfl_results.csv
+          file_pattern: data/nfl.csv data/nfl_history/*.json data/nfl_results.csv data/nfl_model.csv
           commit_author: 'GitHub Actions Bot <action@github.com>'

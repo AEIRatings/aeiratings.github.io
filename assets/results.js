@@ -27,13 +27,26 @@
     }).filter(g => g.date && g['away team'] && g['home team']);
   }
 
+  // NFL picks come from the prediction model (data/nfl_model.csv, written by
+  // nfl_model.py); the ratings shown stay the plain AEI ones.
+  let model = {};
+  const shiftDay = (d, n) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd + n)).toISOString().slice(0, 10); };
+  const modelProb = g => {
+    for (const n of [0, -1, 1]) {
+      const p = model[`${shiftDay(g.date, n)}|${g['away team']}|${g['home team']}`];
+      if (p !== undefined) return p;
+    }
+  };
+
   function enrich(g) {
     const ae = parseFloat(g['away elo']), he = parseFloat(g['home elo']);
     const as = parseInt(g['away score'], 10), hs = parseInt(g['home score'], 10);
-    const pr = roadWin(ae, he);
+    const mp = modelProb(g);
+    const pr = mp !== undefined ? mp : roadWin(ae, he);
     const pickAway = pr > 0.5;
-    // A team still at exactly 1000 (the starting rating) gets no pick.
-    const noPick = ae === 1000 || he === 1000 || ae === he;
+    // A team still at exactly 1000 (the starting rating) gets no pick,
+    // unless the prediction model gave one.
+    const noPick = mp !== undefined ? pr === 0.5 : (ae === 1000 || he === 1000 || ae === he);
     const decided = as !== hs && !noPick;
     return { ...g, ae, he, as, hs, pr, pickAway, noPick, pickProb: pickAway ? pr : 1 - pr,
              decided, right: decided && (as > hs) === pickAway };
@@ -115,7 +128,13 @@
     show();
   }
 
-  fetch(`../data/${league}_results.csv`, { cache: 'no-cache' })
+  const modelLoad = league !== 'nfl' ? Promise.resolve() :
+    fetch('../data/nfl_model.csv', { cache: 'no-cache' })
+      .then(r => (r.ok ? r.text() : ''))
+      .then(t => { if (t) parse(t).forEach(m => { model[`${m.date}|${m['away team']}|${m['home team']}`] = parseFloat(m['away prob']); }); })
+      .catch(() => {});
+  modelLoad
+    .then(() => fetch(`../data/${league}_results.csv`, { cache: 'no-cache' }))
     .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
     .then(t => render(parse(t).map(enrich)))
     .catch(() => { section.innerHTML = '<h2>Season results</h2><p>Results are not available yet.</p>'; });
