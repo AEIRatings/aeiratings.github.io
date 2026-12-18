@@ -1,8 +1,4 @@
 away team,home team,game date (Pacific)
-Charlotte 49ers,UIC Flames,2026-12-18
-Florida Atlantic Owls,Loyola Chicago Ramblers,2026-12-18
-Colorado State Rams,Nevada Wolf Pack,2026-12-18
-Southern Indiana Screaming Eagles,Vanderbilt Commodores,2026-12-18
 Missouri Tigers,Indiana Hoosiers,2026-12-18
 Grand Canyon Lopes,Florida Gators,2026-12-18
 New Haven Chargers,Stony Brook Seawolves,2026-12-18
@@ -414,6 +410,7 @@ Southeast Missouri State Redhawks,Eastern Illinois Panthers,2026-12-31
 Marquette Golden Eagles,Creighton Bluejays,2026-12-31
 UC San Diego Tritons,Cal State Fullerton Titans,2026-12-31
 Cal Poly Mustangs,UC Riverside Highlanders,2026-12-31
+Southern Utah Thunderbirds,Eastern Washington Eagles,2026-12-31
 Middle Tennessee Blue Raiders,Jacksonville State Gamecocks,2026-12-31
 Charlotte 49ers,Florida Atlantic Owls,2026-12-31
 Northern Colorado Bears,Montana Grizzlies,2026-12-31
@@ -426,8 +423,6 @@ UC Santa Barbara Gauchos,California Baptist Lancers,2026-12-31
 UC Irvine Anteaters,Long Beach State Beach,2026-12-31
 Portland State Vikings,Montana State Bobcats,2026-12-31
 Utah Tech Trailblazers,Idaho Vandals,2026-12-31
-Southern Utah Thunderbirds,Eastern Washington Eagles,2026-12-31
-Drake Bulldogs,Murray State Racers,2026-12-31
 Saint Peter's Peacocks,Quinnipiac Bobcats,2027-01-01
 Niagara Purple Eagles,Sacred Heart Pioneers,2027-01-01
 Merrimack Warriors,Manhattan Jaspers,2027-01-01
@@ -436,6 +431,7 @@ Gardner-Webb Runnin' Bulldogs,Winthrop Eagles,2027-01-01
 Canisius Golden Griffins,Marist Red Foxes,2027-01-01
 Iona Gaels,Siena Saints,2027-01-01
 Presbyterian Blue Hose,Radford Highlanders,2027-01-01
+Drake Bulldogs,Murray State Racers,2027-01-01
 Charleston Southern Buccaneers,Longwood Lancers,2027-01-01
 UIC Flames,Belmont Bruins,2027-01-01
 Fairfield Stags,Rider Broncs,2027-01-01
@@ -589,12 +585,12 @@ Winthrop Eagles,UNC Asheville Bulldogs,2027-01-03
 South Carolina Upstate Spartans,High Point Panthers,2027-01-03
 Manhattan Jaspers,Mount St. Mary's Mountaineers,2027-01-03
 Canisius Golden Griffins,Sacred Heart Pioneers,2027-01-03
-Youngstown State Penguins,IU Indianapolis Jaguars,2027-01-03
 Cleveland State Vikings,Northern Kentucky Norse,2027-01-03
 Purdue Fort Wayne Mastodons,Wright State Raiders,2027-01-03
 Northern Illinois Huskies,Robert Morris Colonials,2027-01-03
 Wichita State Shockers,Charlotte 49ers,2027-01-03
 Presbyterian Blue Hose,Longwood Lancers,2027-01-03
+Youngstown State Penguins,IU Indianapolis Jaguars,2027-01-03
 Milwaukee Panthers,Oakland Golden Grizzlies,2027-01-03
 Washington State Cougars,Fresno State Bulldogs,2027-01-03
 Charleston Southern Buccaneers,Radford Highlanders,2027-01-03
