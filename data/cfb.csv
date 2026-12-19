@@ -19,7 +19,7 @@ Wake Forest,1196.2607660550602,ACC,,False
 Army,1017.9892004497791,American,,False
 Charlotte,862.724794922626,American,,False
 East Carolina,997.9586142800478,American,,False
-Florida Atlantic,1061.752747942766,American,,False
+Florida Atlantic,1032.7661303829557,American,,True
 Memphis,1038.7760604967352,American,,False
 Navy,987.1008057033941,American,,False
 North Texas,1062.822756551722,American,,False
@@ -31,7 +31,7 @@ Tulsa,1068.3678070044866,American,,False
 UAB,993.0233451538443,American,,False
 UTSA,1074.934695277598,American,,False
 Illinois,1006.5556377227912,Big 10,,False
-Indiana,1137.540094619583,Big 10,,False
+Indiana,1116.9572956316388,Big 10,,True
 Iowa,1143.0028940792968,Big 10,,False
 Maryland,960.2160010123024,Big 10,,False
 Michigan,980.5524585366634,Big 10,,False
@@ -51,8 +51,8 @@ Wisconsin,1073.9121203492432,Big 10,,False
 Arizona,1096.8996064074981,Big 12,,False
 Arizona State,1008.9567295954995,Big 12,,False
 Baylor,1036.5997154069069,Big 12,,False
-BYU,1121.215969947943,Big 12,,False
-Cincinnati,978.6393516871321,Big 12,,False
+BYU,1141.7987689358872,Big 12,,True
+Cincinnati,970.6254983225556,Big 12,,True
 Colorado,992.3950618811984,Big 12,,False
 Houston,1065.01490413505,Big 12,,False
 Iowa State,1008.4705173539122,Big 12,,False
@@ -101,7 +101,7 @@ New Mexico State,899.1320204202948,CUSA,,False
 Sam Houston,848.8765139150582,CUSA,,False
 Western Kentucky,942.0413484611914,CUSA,,False
 Notre Dame,1188.688870184934,FBS Independent,,False
-UConn,1053.593456268022,FBS Independent,,False
+UConn,1082.5800738278324,FBS Independent,,True
 Chicago State,541.6119143600831,FCS Independent,,False
 Merrimack,634.1830345848002,FCS Independent,,False
 Brown,739.7791088700586,Ivy League,,False
@@ -195,7 +195,7 @@ San Diego,719.0448218155598,Pioneer,,False
 St. Thomas-Minnesota,742.1199747689304,Pioneer,,False
 Stetson,504.52781287875797,Pioneer,,False
 Valparaiso,668.7890697414338,Pioneer,,False
-Alabama,1115.771173050767,SEC,,False
+Alabama,1123.7850264153435,SEC,,True
 Arkansas,973.3694307020619,SEC,,False
 Auburn,1074.1018012703714,SEC,,False
 Florida,1044.265964695055,SEC,,False
