@@ -36,10 +36,10 @@ Bellarmine Knights,Austin Peay Governors,2026-12-19
 James Madison Dukes,Southern Miss Golden Eagles,2026-12-19
 Georgia Southern Eagles,Arkansas State Red Wolves,2026-12-19
 Butler Bulldogs,Georgia Tech Yellow Jackets,2026-12-19
-West Virginia Mountaineers,Wake Forest Demon Deacons,2026-12-19
 Alabama A&M Bulldogs,Tennessee State Tigers,2026-12-19
 Towson Tigers,George Mason Patriots,2026-12-19
 SMU Mustangs,UNLV Rebels,2026-12-19
+West Virginia Mountaineers,Wake Forest Demon Deacons,2026-12-19
 UAlbany Great Danes,Drexel Dragons,2026-12-19
 Queens University Royals,North Alabama Lions,2026-12-19
 Wisconsin Badgers,Auburn Tigers,2026-12-19
@@ -55,6 +55,7 @@ New Orleans Privateers,Houston Christian Huskies,2026-12-19
 Morehead State Eagles,UNC Asheville Bulldogs,2026-12-19
 Virginia Tech Hokies,UCF Knights,2026-12-19
 Sacramento State Hornets,Fresno State Bulldogs,2026-12-19
+Old Dominion Monarchs,South Alabama Jaguars,2026-12-19
 Coastal Carolina Chanticleers,Troy Trojans,2026-12-19
 Gonzaga Bulldogs,Michigan State Spartans,2026-12-19
 Nicholls Colonels,Incarnate Word Cardinals,2026-12-19
@@ -65,7 +66,6 @@ Stephen F. Austin Lumberjacks,UT Rio Grande Valley Vaqueros,2026-12-19
 Colorado Buffaloes,Purdue Boilermakers,2026-12-19
 North Florida Ospreys,UT Arlington Mavericks,2026-12-19
 SE Louisiana Lions,East Texas A&M Lions,2026-12-19
-Old Dominion Monarchs,South Alabama Jaguars,2026-12-19
 San Francisco Dons,George Washington Revolutionaries,2026-12-19
 Dayton Flyers,Liberty Flames,2026-12-19
 Arkansas Razorbacks,Arizona Wildcats,2026-12-19
@@ -438,6 +438,7 @@ Vanderbilt Commodores,Tennessee Volunteers,2027-01-02
 USC Trojans,Indiana Hoosiers,2027-01-02
 Miami Hurricanes,Pittsburgh Panthers,2027-01-02
 UTSA Roadrunners,Temple Owls,2027-01-02
+North Carolina Central Eagles,Norfolk State Spartans,2027-01-02
 Boston University Terriers,Lehigh Mountain Hawks,2027-01-02
 Evansville Purple Aces,Northern Iowa Panthers,2027-01-02
 UT Arlington Mavericks,Stetson Hatters,2027-01-02
@@ -483,6 +484,7 @@ Utah Utes,UCF Knights,2027-01-02
 Jackson State Tigers,Alcorn State Braves,2027-01-02
 North Carolina Tar Heels,Boston College Eagles,2027-01-02
 Cal State Northridge Matadors,Utah Valley Wolverines,2027-01-02
+UC Santa Barbara Gauchos,UC Riverside Highlanders,2027-01-02
 Portland State Vikings,Montana Grizzlies,2027-01-02
 Maine Black Bears,Bryant Bulldogs,2027-01-02
 Arkansas State Red Wolves,Marshall Thundering Herd,2027-01-02
@@ -491,7 +493,6 @@ Missouri State Bears,New Mexico State Aggies,2027-01-02
 North Carolina A&T Aggies,Charleston Cougars,2027-01-02
 Missouri Tigers,Arkansas Razorbacks,2027-01-02
 George Mason Patriots,Rhode Island Rams,2027-01-02
-North Carolina Central Eagles,Norfolk State Spartans,2027-01-02
 New Orleans Privateers,Northwestern State Demons,2027-01-02
 Incarnate Word Cardinals,Houston Christian Huskies,2027-01-02
 Southern Indiana Screaming Eagles,Southeast Missouri State Redhawks,2027-01-02
@@ -503,7 +504,6 @@ Indiana State Sycamores,Illinois State Redbirds,2027-01-02
 North Florida Ospreys,Tarleton State Texans,2027-01-02
 Army Black Knights,Loyola Maryland Greyhounds,2027-01-02
 North Alabama Lions,Lipscomb Bisons,2027-01-02
-UC Santa Barbara Gauchos,UC Riverside Highlanders,2027-01-02
 Southern Utah Thunderbirds,Idaho Vandals,2027-01-02
 Utah Tech Trailblazers,Eastern Washington Eagles,2027-01-02
 East Tennessee State Buccaneers,Samford Bulldogs,2027-01-02
@@ -624,12 +624,11 @@ Hawai'i Rainbow Warriors,UC Davis Aggies,2027-01-05
 Nevada Wolf Pack,New Mexico Lobos,2027-01-05
 UNLV Rebels,Grand Canyon Lopes,2027-01-05
 Iowa State Cyclones,Colorado Buffaloes,2027-01-05
-Texas State Bobcats,Colorado State Rams,2027-01-05
+Gardner-Webb Runnin' Bulldogs,Charleston Southern Buccaneers,2027-01-06
 Davidson Wildcats,VCU Rams,2027-01-06
 Lehigh Mountain Hawks,Army Black Knights,2027-01-06
 Bucknell Bison,Boston University Terriers,2027-01-06
 Creighton Bluejays,Seton Hall Pirates,2027-01-06
-Georgia State Panthers,Troy Trojans,2027-01-06
 Western Carolina Catamounts,Mercer Bears,2027-01-06
 DePaul Blue Demons,UConn Huskies,2027-01-06
 Radford Highlanders,South Carolina Upstate Spartans,2027-01-06
@@ -646,7 +645,6 @@ Loyola Chicago Ramblers,Dayton Flyers,2027-01-06
 George Washington Revolutionaries,La Salle Explorers,2027-01-06
 Fordham Rams,George Mason Patriots,2027-01-06
 High Point Panthers,Presbyterian Blue Hose,2027-01-06
-Gardner-Webb Runnin' Bulldogs,Charleston Southern Buccaneers,2027-01-06
 Loyola Maryland Greyhounds,Lafayette Leopards,2027-01-06
 Navy Midshipmen,Holy Cross Crusaders,2027-01-06
 American University Eagles,Colgate Raiders,2027-01-06
@@ -658,6 +656,7 @@ Pittsburgh Panthers,NC State Wolfpack,2027-01-06
 Wofford Terriers,The Citadel Bulldogs,2027-01-06
 North Alabama Lions,West Georgia Wolves,2027-01-06
 Baylor Bears,Texas Tech Red Raiders,2027-01-06
+Texas State Bobcats,Colorado State Rams,2027-01-06
 Rice Owls,Memphis Tigers,2027-01-06
 Florida Atlantic Owls,North Texas Mean Green,2027-01-06
 Saint Louis Billikens,Richmond Spiders,2027-01-06
@@ -719,6 +718,7 @@ Northern Colorado Bears,Southern Utah Thunderbirds,2027-01-07
 Western Illinois Leathernecks,Tennessee State Tigers,2027-01-07
 Lindenwood Lions,Southern Indiana Screaming Eagles,2027-01-07
 Cleveland State Vikings,Northern Illinois Huskies,2027-01-07
+Long Beach State Beach,Cal Poly Mustangs,2027-01-07
 Cal State Fullerton Titans,UC Santa Barbara Gauchos,2027-01-07
 Portland State Vikings,Utah Tech Trailblazers,2027-01-07
 Montana State Bobcats,Idaho State Bengals,2027-01-07
@@ -728,7 +728,6 @@ Liberty Flames,Florida International Panthers,2027-01-07
 UC Riverside Highlanders,Cal State Bakersfield Roadrunners,2027-01-07
 California Baptist Lancers,Cal State Northridge Matadors,2027-01-07
 Utah Valley Wolverines,UC San Diego Tritons,2027-01-07
-Long Beach State Beach,Cal Poly Mustangs,2027-01-07
 Sacramento State Hornets,UC Irvine Anteaters,2027-01-07
 San Francisco Dons,Santa Clara Broncos,2027-01-07
 Wagner Seahawks,New Haven Chargers,2027-01-08
@@ -889,9 +888,9 @@ Tennessee Volunteers,LSU Tigers,2027-01-09
 Portland State Vikings,Southern Utah Thunderbirds,2027-01-09
 Oregon State Beavers,Boise State Broncos,2027-01-09
 Loyola Marymount Lions,Pepperdine Waves,2027-01-09
+Sacramento State Hornets,UC San Diego Tritons,2027-01-09
 Long Beach State Beach,UC Santa Barbara Gauchos,2027-01-09
 Northern Colorado Bears,Utah Tech Trailblazers,2027-01-09
-Sacramento State Hornets,UC San Diego Tritons,2027-01-09
 Utah Valley Wolverines,UC Irvine Anteaters,2027-01-09
 Fresno State Bulldogs,San Diego State Aztecs,2027-01-09
 Northwestern Wildcats,Penn State Nittany Lions,2027-01-10
@@ -1091,7 +1090,6 @@ Arkansas-Pine Bluff Golden Lions,Florida A&M Rattlers,2027-01-15
 Mississippi Valley State Delta Devils,Bethune-Cookman Wildcats,2027-01-15
 Drake Bulldogs,Bradley Braves,2027-01-15
 Jackson State Tigers,Prairie View A&M Panthers,2027-01-15
-Denver Pioneers,San Diego Toreros,2027-01-15
 The Citadel Bulldogs,VMI Keydets,2027-01-16
 Louisville Cardinals,Syracuse Orange,2027-01-16
 Oklahoma Sooners,Texas Longhorns,2027-01-16
@@ -1164,6 +1162,7 @@ Alabama State Hornets,Alabama A&M Bulldogs,2027-01-16
 UIC Flames,Evansville Purple Aces,2027-01-16
 Fairfield Stags,Mount St. Mary's Mountaineers,2027-01-16
 Clemson Tigers,Pittsburgh Panthers,2027-01-16
+Denver Pioneers,San Diego Toreros,2027-01-16
 Cal Poly Mustangs,Utah Valley Wolverines,2027-01-16
 Idaho Vandals,Montana State Bobcats,2027-01-16
 Louisiana Tech Bulldogs,South Alabama Jaguars,2027-01-16
@@ -1324,7 +1323,6 @@ Baylor Bears,TCU Horned Frogs,2027-01-19
 Loyola Marymount Lions,San Francisco Dons,2027-01-19
 Air Force Falcons,Nevada Wolf Pack,2027-01-19
 Wisconsin Badgers,UCLA Bruins,2027-01-19
-Portland Pilots,Denver Pioneers,2027-01-19
 Wagner Seahawks,Chicago State Cougars,2027-01-20
 Tulsa Golden Hurricane,Florida Atlantic Owls,2027-01-20
 VMI Keydets,Mercer Bears,2027-01-20
@@ -1335,6 +1333,7 @@ IU Indianapolis Jaguars,Youngstown State Penguins,2027-01-20
 Coastal Carolina Chanticleers,App State Mountaineers,2027-01-20
 Texas A&M Aggies,Florida Gators,2027-01-20
 UConn Huskies,Providence Friars,2027-01-20
+Wichita State Shockers,North Texas Mean Green,2027-01-20
 Saint Louis Billikens,La Salle Explorers,2027-01-20
 Fordham Rams,Davidson Wildcats,2027-01-20
 Duquesne Dukes,Richmond Spiders,2027-01-20
@@ -1355,7 +1354,6 @@ Georgia Southern Eagles,Georgia State Panthers,2027-01-20
 Temple Owls,Tulane Green Wave,2027-01-20
 UT Arlington Mavericks,West Georgia Wolves,2027-01-20
 UTSA Roadrunners,Rice Owls,2027-01-20
-Wichita State Shockers,North Texas Mean Green,2027-01-20
 Oakland Golden Grizzlies,Milwaukee Panthers,2027-01-20
 UL Monroe Warhawks,Southern Miss Golden Eagles,2027-01-20
 Hawai'i Rainbow Warriors,Grand Canyon Lopes,2027-01-20
@@ -1369,6 +1367,7 @@ West Virginia Mountaineers,Utah Utes,2027-01-20
 BYU Cougars,Iowa State Cyclones,2027-01-20
 Boise State Broncos,Fresno State Bulldogs,2027-01-20
 Memphis Tigers,Charlotte 49ers,2027-01-20
+Portland Pilots,Denver Pioneers,2027-01-20
 Texas State Bobcats,San Diego State Aztecs,2027-01-20
 San Diego Toreros,Seattle U Redhawks,2027-01-20
 Pepperdine Waves,Santa Clara Broncos,2027-01-20
@@ -1561,7 +1560,6 @@ Northwestern Wildcats,Oregon Ducks,2027-01-23
 Boston College Eagles,Pittsburgh Panthers,2027-01-23
 Pacific Tigers,Santa Clara Broncos,2027-01-23
 Pepperdine Waves,San Francisco Dons,2027-01-23
-Cal State Northridge Matadors,Cal Poly Mustangs,2027-01-23
 Arkansas State Red Wolves,Old Dominion Monarchs,2027-01-23
 Florida International Panthers,Western Kentucky Hilltoppers,2027-01-23
 Houston Cougars,Arizona State Sun Devils,2027-01-23
@@ -1583,6 +1581,7 @@ UC Davis Aggies,UTEP Miners,2027-01-23
 San Diego State Aztecs,Boise State Broncos,2027-01-23
 Loyola Marymount Lions,Saint Mary's Gaels,2027-01-23
 Portland Pilots,Seattle U Redhawks,2027-01-23
+Cal State Northridge Matadors,Cal Poly Mustangs,2027-01-23
 California Baptist Lancers,Sacramento State Hornets,2027-01-23
 Long Beach State Beach,UC Irvine Anteaters,2027-01-23
 Hawai'i Rainbow Warriors,UNLV Rebels,2027-01-23
@@ -1738,6 +1737,7 @@ Monmouth Hawks,North Carolina A&T Aggies,2027-01-28
 Hofstra Pride,Campbell Fighting Camels,2027-01-28
 Northeastern Huskies,Elon Phoenix,2027-01-28
 Cleveland State Vikings,Wright State Raiders,2027-01-28
+North Texas Mean Green,UTSA Roadrunners,2027-01-28
 Southern Utah Thunderbirds,Weber State Wildcats,2027-01-28
 South Dakota State Jackrabbits,St. Thomas-Minnesota Tommies,2027-01-28
 South Dakota Coyotes,Omaha Mavericks,2027-01-28
@@ -1749,7 +1749,7 @@ Southern Indiana Screaming Eagles,Tennessee State Tigers,2027-01-28
 Southeast Missouri State Redhawks,Western Illinois Leathernecks,2027-01-28
 Morehead State Eagles,Lindenwood Lions,2027-01-28
 Sam Houston Bearkats,Liberty Flames,2027-01-28
-North Texas Mean Green,UTSA Roadrunners,2027-01-28
+UC Irvine Anteaters,Cal Poly Mustangs,2027-01-28
 UC San Diego Tritons,UC Santa Barbara Gauchos,2027-01-28
 Northern Arizona Lumberjacks,Montana State Bobcats,2027-01-28
 Utah Tech Trailblazers,Idaho State Bengals,2027-01-28
@@ -1757,7 +1757,6 @@ Portland State Vikings,Idaho Vandals,2027-01-28
 Northern Colorado Bears,Eastern Washington Eagles,2027-01-28
 SIU Edwardsville Cougars,UT Martin Skyhawks,2027-01-28
 Utah Valley Wolverines,Cal State Northridge Matadors,2027-01-28
-UC Irvine Anteaters,Cal Poly Mustangs,2027-01-28
 Long Beach State Beach,California Baptist Lancers,2027-01-28
 Cal State Fullerton Titans,UC Riverside Highlanders,2027-01-28
 Sacramento State Hornets,Cal State Bakersfield Roadrunners,2027-01-28
