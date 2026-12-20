@@ -1,5 +1,5 @@
 Team,Elo,Division,Notes,RatingUpdated
-Buffalo Bills,1091.9617088735597,AFC East,,False
+Buffalo Bills,1108.9749860259403,AFC East,,True
 Miami Dolphins,877.0563807873704,AFC East,,False
 New England Patriots,1020.6303481548065,AFC East,,False
 New York Jets,944.3068620942885,AFC East,,False
@@ -17,9 +17,9 @@ Las Vegas Raiders,926.4558057628163,AFC West,,False
 Los Angeles Chargers,908.1030147317106,AFC West,,False
 Dallas Cowboys,957.5499621005423,NFC East,,False
 New York Giants,990.105230477823,NFC East,,False
-Philadelphia Eagles,909.6113803519214,NFC East,,False
+Philadelphia Eagles,903.0325463281632,NFC East,,True
 Washington Commanders,994.538813563167,NFC East,,False
-Chicago Bears,1111.5571498737586,NFC North,,False
+Chicago Bears,1094.543872721378,NFC North,,True
 Detroit Lions,1077.8068734815326,NFC North,,False
 Green Bay Packers,1019.4922081051014,NFC North,,False
 Minnesota Vikings,1064.3221884497768,NFC North,,False
@@ -30,4 +30,4 @@ Tampa Bay Buccaneers,993.2978332464313,NFC South,,False
 Arizona Cardinals,909.088720043319,NFC West,,False
 Los Angeles Rams,1034.834374289008,NFC West,,False
 San Francisco 49ers,1130.1718998418016,NFC West,,False
-Seattle Seahawks,1079.686965347838,NFC West,,False
+Seattle Seahawks,1086.2657993715961,NFC West,,True
