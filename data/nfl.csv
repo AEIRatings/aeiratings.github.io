@@ -1,7 +1,7 @@
 Team,Elo,Division,Notes,RatingUpdated
 Buffalo Bills,1108.9749860259403,AFC East,,False
 Miami Dolphins,863.6047257670274,AFC East,,False
-New England Patriots,1037.7146843572618,AFC East,,True
+New England Patriots,1037.7146843572618,AFC East,,False
 New York Jets,963.3924200982743,AFC East,,False
 Baltimore Ravens,935.4504690420735,AFC North,,False
 Cincinnati Bengals,1036.5702669718798,AFC North,,False
@@ -12,7 +12,7 @@ Indianapolis Colts,925.0533627513375,AFC South,,False
 Jacksonville Jaguars,1085.6708446797961,AFC South,,False
 Tennessee Titans,930.4820957193793,AFC South,,False
 Denver Broncos,1056.61659837683,AFC West,,False
-Kansas City Chiefs,1044.701385528439,AFC West,,True
+Kansas City Chiefs,1044.701385528439,AFC West,,False
 Las Vegas Raiders,924.7092056789999,AFC West,,False
 Los Angeles Chargers,908.1030147317106,AFC West,,False
 Dallas Cowboys,949.7030099518882,NFC East,,False
