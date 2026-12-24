@@ -1,54 +1,54 @@
 Team,Elo,Conference,RatingUpdated
-Davidson Wildcats,1113.1880149741664,A10,True
-Dayton Flyers,1030.5560736286527,A10,False
+Davidson Wildcats,1113.1880149741664,A10,False
+Dayton Flyers,1044.850488758842,A10,True
 Duquesne Dukes,975.1752828655142,A10,False
 Fordham Rams,1062.4458903238728,A10,False
-George Mason Patriots,1132.506498334336,A10,True
+George Mason Patriots,1132.506498334336,A10,False
 George Washington Revolutionaries,1131.9200897605765,A10,False
-La Salle Explorers,968.3850695295072,A10,True
+La Salle Explorers,968.3850695295072,A10,False
 Loyola Chicago Ramblers,1032.126723155374,A10,False
-Rhode Island Rams,1082.1906962009398,A10,True
+Rhode Island Rams,1082.1906962009398,A10,False
 Richmond Spiders,1014.8155459201963,A10,False
 Saint Louis Billikens,1088.1884649636581,A10,False
 St. Bonaventure Bonnies,1058.0568635148652,A10,False
-Saint Joseph's Hawks,1087.1914546712874,A10,True
-VCU Rams,1117.2874350583795,A10,True
-Boston College Eagles,1083.5162755583958,ACC,True
-California Golden Bears,1106.649933107401,ACC,True
-Clemson Tigers,1052.5654850274855,ACC,True
+Saint Joseph's Hawks,1087.1914546712874,A10,False
+VCU Rams,1117.2874350583795,A10,False
+Boston College Eagles,1083.5162755583958,ACC,False
+California Golden Bears,1106.649933107401,ACC,False
+Clemson Tigers,1052.5654850274855,ACC,False
 Duke Blue Devils,1167.5021792064222,ACC,False
-Florida State Seminoles,1093.1952734825245,ACC,True
-Georgia Tech Yellow Jackets,1002.9688380942566,ACC,True
+Florida State Seminoles,1093.1952734825245,ACC,False
+Georgia Tech Yellow Jackets,1002.9688380942566,ACC,False
 Louisville Cardinals,1099.7880298858026,ACC,False
 Miami Hurricanes,1178.1388074628826,ACC,False
-NC State Wolfpack,1106.4122730209,ACC,True
+NC State Wolfpack,1106.4122730209,ACC,False
 North Carolina Tar Heels,1075.4117399297074,ACC,False
 Notre Dame Fighting Irish,1114.2803619561605,ACC,False
 Pittsburgh Panthers,1193.0266764619716,ACC,False
-SMU Mustangs,1138.4211883646499,ACC,True
-Stanford Cardinal,1084.819972712284,ACC,True
-Syracuse Orange,1147.0629898942989,ACC,True
+SMU Mustangs,1138.4211883646499,ACC,False
+Stanford Cardinal,1084.819972712284,ACC,False
+Syracuse Orange,1147.0629898942989,ACC,False
 Virginia Cavaliers,1166.5218223038644,ACC,False
 Virginia Tech Hokies,1105.7257848550353,ACC,False
-Wake Forest Demon Deacons,1113.0920772106533,ACC,True
-Binghamton Bearcats,953.5901822342904,America East,True
-Bryant Bulldogs,948.243688635821,America East,True
+Wake Forest Demon Deacons,1113.0920772106533,ACC,False
+Binghamton Bearcats,953.5901822342904,America East,False
+Bryant Bulldogs,948.243688635821,America East,False
 Maine Black Bears,894.0250330983021,America East,False
-New Hampshire Wildcats,935.2083715793319,America East,True
-NJIT Highlanders,881.2608386828957,America East,False
+New Hampshire Wildcats,935.2083715793319,America East,False
+NJIT Highlanders,872.7743061566367,America East,True
 UAlbany Great Danes,868.0164748509633,America East,False
 UMass Lowell River Hawks,945.5113425188597,America East,False
-UMBC Retrievers,894.8910724699329,America East,True
+UMBC Retrievers,894.8910724699329,America East,False
 Vermont Catamounts,936.2412269022824,America East,False
-Charlotte 49ers,1106.5625754325165,American,True
+Charlotte 49ers,1106.5625754325165,American,False
 East Carolina Pirates,943.2285276795254,American,False
 Florida Atlantic Owls,975.1277711481802,American,False
-Memphis Tigers,1061.3423274752786,American,True
+Memphis Tigers,1061.3423274752786,American,False
 North Texas Mean Green,1018.2961961957003,American,False
-Rice Owls,994.4181760412944,American,True
-South Florida Bulls,1040.6502888753491,American,True
-Temple Owls,1046.1176133752683,American,True
-Tulane Green Wave,996.363227041373,American,True
+Rice Owls,994.4181760412944,American,False
+South Florida Bulls,1040.6502888753491,American,False
+Temple Owls,1046.1176133752683,American,False
+Tulane Green Wave,996.363227041373,American,False
 Tulsa Golden Hurricane,1073.4708429698126,American,False
 UAB Blazers,992.8964289725611,American,False
 UTSA Roadrunners,919.2416664660972,American,False
@@ -66,301 +66,301 @@ Queens University Royals,992.379303106277,ASUN,False
 Stetson Hatters,862.6683292215557,ASUN,False
 West Georgia Wolves,921.9852367752611,UAC,False
 Illinois Fighting Illini,1210.5973766801756,Big 10,False
-Indiana Hoosiers,1205.3457341715834,Big 10,True
+Indiana Hoosiers,1205.3457341715834,Big 10,False
 Iowa Hawkeyes,1103.098460088689,Big 10,False
 Maryland Terrapins,1045.0408356238158,Big 10,False
 Michigan Wolverines,1084.6740418372317,Big 10,False
-Michigan State Spartans,1147.238612179793,Big 10,True
+Michigan State Spartans,1147.238612179793,Big 10,False
 Minnesota Golden Gophers,1089.0896228772644,Big 10,False
 Nebraska Cornhuskers,1167.7664144254902,Big 10,False
 Northwestern Wildcats,988.5910539010126,Big 10,False
-Ohio State Buckeyes,1088.5392666579542,Big 10,True
+Ohio State Buckeyes,1088.5392666579542,Big 10,False
 Oregon Ducks,1049.4089392263504,Big 10,False
-Penn State Nittany Lions,1048.8153168369606,Big 10,True
+Penn State Nittany Lions,1048.8153168369606,Big 10,False
 Purdue Boilermakers,1101.5162709093127,Big 10,False
 Rutgers Scarlet Knights,1085.6266587561706,Big 10,False
-UCLA Bruins,1170.0811330474853,Big 10,True
-USC Trojans,1175.9575658713452,Big 10,True
+UCLA Bruins,1170.0811330474853,Big 10,False
+USC Trojans,1175.9575658713452,Big 10,False
 Washington Huskies,1017.2085693288075,Big 10,False
-Wisconsin Badgers,1060.90402437914,Big 10,True
+Wisconsin Badgers,1060.90402437914,Big 10,False
 Arizona Wildcats,1179.2828701118133,Big 12,False
-Arizona State Sun Devils,1111.4480360456014,Big 12,False
+Arizona State Sun Devils,1120.2282696044404,Big 12,True
 Baylor Bears,1091.0650022057685,Big 12,False
-BYU Cougars,1144.4940320571418,Big 12,True
-Cincinnati Bearcats,1172.6334762020545,Big 12,True
-Colorado Buffaloes,1081.7554977910402,Big 12,True
+BYU Cougars,1144.4940320571418,Big 12,False
+Cincinnati Bearcats,1172.6334762020545,Big 12,False
+Colorado Buffaloes,1081.7554977910402,Big 12,False
 Houston Cougars,1206.5330581205912,Big 12,False
 Iowa State Cyclones,1117.2427047056178,Big 12,False
-Kansas Jayhawks,1175.497336570637,Big 12,True
+Kansas Jayhawks,1175.497336570637,Big 12,False
 Kansas State Wildcats,1007.9821181014338,Big 12,False
 Oklahoma State Cowboys,1155.8050311330776,Big 12,False
-TCU Horned Frogs,1150.6713385903054,Big 12,True
+TCU Horned Frogs,1150.6713385903054,Big 12,False
 Texas Tech Red Raiders,1102.5639623568152,Big 12,False
-UCF Knights,1076.5462436371329,Big 12,True
-Utah Utes,1002.4591373457789,Big 12,True
+UCF Knights,1076.5462436371329,Big 12,False
+Utah Utes,1002.4591373457789,Big 12,False
 West Virginia Mountaineers,1159.4315412689275,Big 12,False
-Butler Bulldogs,1054.3992767113732,Big East,False
-Creighton Bluejays,1078.597593102429,Big East,True
-DePaul Blue Demons,1112.9899840125609,Big East,True
-Georgetown Hoyas,1066.899317317204,Big East,False
-Marquette Golden Eagles,1113.760313288143,Big East,False
-Providence Friars,1057.9840104896882,Big East,True
-Seton Hall Pirates,1144.2802896694643,Big East,False
-St. John's Red Storm,1144.377832642236,Big East,False
-UConn Huskies,1075.7496829051508,Big East,False
-Villanova Wildcats,1083.2878912690164,Big East,True
-Xavier Musketeers,1074.0557720355905,Big East,True
-Eastern Washington Eagles,886.3841539448615,Big Sky,True
-Idaho Vandals,957.2799237137389,Big Sky,False
+Butler Bulldogs,1048.5219526889148,Big East,True
+Creighton Bluejays,1078.597593102429,Big East,False
+DePaul Blue Demons,1112.9899840125609,Big East,False
+Georgetown Hoyas,1044.8129619580614,Big East,True
+Marquette Golden Eagles,1119.6376373106013,Big East,True
+Providence Friars,1057.9840104896882,Big East,False
+Seton Hall Pirates,1125.6138476155113,Big East,True
+St. John's Red Storm,1163.044274696189,Big East,True
+UConn Huskies,1097.8360382642934,Big East,True
+Villanova Wildcats,1083.2878912690164,Big East,False
+Xavier Musketeers,1074.0557720355905,Big East,False
+Eastern Washington Eagles,886.3841539448615,Big Sky,False
+Idaho Vandals,948.4996901549,Big Sky,True
 Idaho State Bengals,895.3628679251196,Big Sky,False
 Montana Grizzlies,927.151363864874,Big Sky,False
 Montana State Bobcats,1005.4398669123889,Big Sky,False
 Northern Arizona Lumberjacks,946.32943167439,Big Sky,False
 Northern Colorado Bears,924.6186092544779,Big Sky,False
 Portland State Vikings,1005.5326822465142,Big Sky,False
-Sacramento State Hornets,942.7114285033775,Big West,True
+Sacramento State Hornets,942.7114285033775,Big West,False
 Weber State Wildcats,874.7321468709389,Big Sky,False
-Charleston Southern Buccaneers,927.2205187896611,Big South,True
+Charleston Southern Buccaneers,927.2205187896611,Big South,False
 Gardner-Webb Runnin' Bulldogs,874.7706776768824,Big South,False
 High Point Panthers,1150.7679007926222,Big South,False
-Longwood Lancers,971.2784518822426,Big South,True
-Presbyterian Blue Hose,926.3880266146776,Big South,True
-Radford Highlanders,961.0127595773126,Big South,True
+Longwood Lancers,971.2784518822426,Big South,False
+Presbyterian Blue Hose,926.3880266146776,Big South,False
+Radford Highlanders,961.0127595773126,Big South,False
 South Carolina Upstate Spartans,897.849741870562,Big South,False
 UNC Asheville Bulldogs,904.2462216609355,Big South,False
 Winthrop Eagles,891.3433902259667,Big South,False
-Cal Poly Mustangs,916.2263580054794,Big West,True
-Cal State Bakersfield Roadrunners,1002.3828823244181,Big West,True
+Cal Poly Mustangs,916.2263580054794,Big West,False
+Cal State Bakersfield Roadrunners,1002.3828823244181,Big West,False
 Cal State Fullerton Titans,1021.2217104247164,Big West,False
-Cal State Northridge Matadors,1004.8179444670848,Big West,True
-Hawai'i Rainbow Warriors,1002.5456876069666,Mountain West,True
-Long Beach State Beach,956.6783169537543,Big West,True
-UC Davis Aggies,1009.0585626774368,Mountain West,True
+Cal State Northridge Matadors,1004.8179444670848,Big West,False
+Hawai'i Rainbow Warriors,1002.5456876069666,Mountain West,False
+Long Beach State Beach,956.6783169537543,Big West,False
+UC Davis Aggies,1009.0585626774368,Mountain West,False
 UC Irvine Anteaters,1065.4035855249867,Big West,False
-UC Riverside Highlanders,904.2529776156949,Big West,True
-UC San Diego Tritons,923.0841569298262,Big West,True
-UC Santa Barbara Gauchos,1061.8911131826317,Big West,True
+UC Riverside Highlanders,904.2529776156949,Big West,False
+UC San Diego Tritons,923.0841569298262,Big West,False
+UC Santa Barbara Gauchos,1061.8911131826317,Big West,False
 Campbell Fighting Camels,1001.6173462601116,CAA,False
-Charleston Cougars,990.2514362872142,CAA,True
-Drexel Dragons,961.1165130945853,CAA,True
-Elon Phoenix,985.2515572241516,CAA,True
+Charleston Cougars,990.2514362872142,CAA,False
+Drexel Dragons,961.1165130945853,CAA,False
+Elon Phoenix,985.2515572241516,CAA,False
 Hampton Pirates,889.4956032297899,CAA,False
 Hofstra Pride,932.431006960739,CAA,False
 Monmouth Hawks,888.9379238613137,CAA,False
-North Carolina A&T Aggies,984.8041763750974,CAA,True
-Northeastern Huskies,953.678808622718,CAA,True
-Stony Brook Seawolves,1023.1928244705687,CAA,True
-Towson Tigers,1003.2640659612337,CAA,True
+North Carolina A&T Aggies,984.8041763750974,CAA,False
+Northeastern Huskies,953.678808622718,CAA,False
+Stony Brook Seawolves,1023.1928244705687,CAA,False
+Towson Tigers,1003.2640659612337,CAA,False
 UNC Wilmington Seahawks,1095.0733577074416,CAA,False
-William & Mary Tribe,1034.4261298343608,CAA,True
+William & Mary Tribe,1034.4261298343608,CAA,False
 Delaware Blue Hens,996.6676493126465,CUSA,False
 Florida International Panthers,1040.6009276036746,CUSA,False
 Jacksonville State Gamecocks,979.3625644549481,CUSA,False
 Kennesaw State Owls,1037.5111117834997,CUSA,False
-Liberty Flames,1052.6103746949614,CUSA,True
-Louisiana Tech Bulldogs,1023.0264487048249,Sun Belt,True
+Liberty Flames,1052.6103746949614,CUSA,False
+Louisiana Tech Bulldogs,1023.0264487048249,Sun Belt,False
 Missouri State Bears,899.5397091768824,CUSA,False
 Middle Tennessee Blue Raiders,1000.5263849504385,CUSA,False
 New Mexico State Aggies,952.6084166771075,CUSA,False
 Sam Houston Bearkats,1023.1056947297596,CUSA,False
 UTEP Miners,1020.3888918580064,Mountain West,False
-Western Kentucky Hilltoppers,1036.2647689993184,CUSA,True
+Western Kentucky Hilltoppers,1036.2647689993184,CUSA,False
 Cleveland State Vikings,912.0752146463049,Horizon,False
 Detroit Mercy Titans,872.298086994506,Horizon,False
 Green Bay Phoenix,971.8191048866265,Horizon,False
-IU Indianapolis Jaguars,970.2490425680065,Horizon,True
+IU Indianapolis Jaguars,970.2490425680065,Horizon,False
 Milwaukee Panthers,862.238129494522,Horizon,False
 Northern Kentucky Norse,956.7850275038263,Horizon,False
-Oakland Golden Grizzlies,842.7313498436208,Horizon,True
-Purdue Fort Wayne Mastodons,925.964540274288,Horizon,True
-Robert Morris Colonials,886.6549216201947,Horizon,False
-Wright State Raiders,1019.5566902677486,Horizon,True
+Oakland Golden Grizzlies,842.7313498436208,Horizon,False
+Purdue Fort Wayne Mastodons,925.964540274288,Horizon,False
+Robert Morris Colonials,874.1984632196188,Horizon,True
+Wright State Raiders,1019.5566902677486,Horizon,False
 Youngstown State Penguins,966.1030952320607,Horizon,False
-Brown Bears,967.0130296879794,Ivy League,True
+Brown Bears,967.0130296879794,Ivy League,False
 Columbia Lions,1030.074861923842,Ivy League,False
 Cornell Big Red,986.6626454295175,Ivy League,False
 Dartmouth Big Green,988.0143145523183,Ivy League,False
-Harvard Crimson,899.6222133310849,Ivy League,True
-Pennsylvania Quakers,1050.2486499082547,Ivy League,True
-Princeton Tigers,986.9307902861634,Ivy League,True
+Harvard Crimson,899.6222133310849,Ivy League,False
+Pennsylvania Quakers,1050.2486499082547,Ivy League,False
+Princeton Tigers,986.9307902861634,Ivy League,False
 Yale Bulldogs,981.6074025035055,Ivy League,False
-Canisius Golden Griffins,853.2870866629522,MAAC,True
-Fairfield Stags,1000.8037107015588,MAAC,True
+Canisius Golden Griffins,853.2870866629522,MAAC,False
+Fairfield Stags,1000.8037107015588,MAAC,False
 Iona Gaels,935.3678582485985,MAAC,False
 Manhattan Jaspers,973.7179536391801,MAAC,False
-Marist Red Foxes,914.0155145790411,MAAC,True
+Marist Red Foxes,914.0155145790411,MAAC,False
 Merrimack Warriors,1000.9717032799257,MAAC,False
 Mount St. Mary's Mountaineers,890.9087118656705,MAAC,False
 Niagara Purple Eagles,955.6048872028637,MAAC,False
 Quinnipiac Bobcats,900.2124140353138,MAAC,False
 Rider Broncs,891.7860307874193,MAAC,False
-Sacred Heart Pioneers,890.9390550825456,MAAC,True
+Sacred Heart Pioneers,890.9390550825456,MAAC,False
 Siena Saints,1019.708693222775,MAAC,False
 Saint Peter's Peacocks,907.0853775072452,MAAC,False
 Akron Zips,1056.0924398326626,MAC,False
 Ball State Cardinals,915.0466303007979,MAC,False
 Bowling Green Falcons,986.5731064178623,MAC,False
-Buffalo Bulls,967.4590004616656,MAC,True
-Central Michigan Chippewas,916.7258302275242,MAC,True
+Buffalo Bulls,967.4590004616656,MAC,False
+Central Michigan Chippewas,916.7258302275242,MAC,False
 Eastern Michigan Eagles,1019.0782475599673,MAC,False
 Kent State Golden Flashes,1047.7100729661104,MAC,False
-Miami (OH) RedHawks,1077.5383392127674,MAC,True
+Miami (OH) RedHawks,1077.5383392127674,MAC,False
 Northern Illinois Huskies,1018.5750569841831,Horizon,False
-Ohio Bobcats,1021.8217124279852,MAC,False
+Ohio Bobcats,1034.278170828561,MAC,True
 Toledo Rockets,967.849045594229,MAC,False
 Massachusetts Minutemen,1010.4127344444693,MAC,False
-Western Michigan Broncos,1022.8706372517096,MAC,True
-Coppin State Eagles,818.4013787359387,MEAC,True
+Western Michigan Broncos,1022.8706372517096,MAC,False
+Coppin State Eagles,818.4013787359387,MEAC,False
 Delaware State Hornets,953.7308442818643,MEAC,False
 Howard Bison,1003.0298664800922,MEAC,False
-Maryland Eastern Shore Hawks,784.0199038519521,MEAC,True
-Morgan State Bears,835.8659412305657,MEAC,True
-North Carolina Central Eagles,836.6638953625621,MEAC,True
-Norfolk State Spartans,861.1485837971331,MEAC,True
+Maryland Eastern Shore Hawks,784.0199038519521,MEAC,False
+Morgan State Bears,835.8659412305657,MEAC,False
+North Carolina Central Eagles,836.6638953625621,MEAC,False
+Norfolk State Spartans,861.1485837971331,MEAC,False
 South Carolina State Bulldogs,890.3829289071658,MEAC,False
 Air Force Falcons,1012.2513848396666,Mountain West,False
-Boise State Broncos,1069.324736798224,Pac 12,False
+Boise State Broncos,1053.0678488711735,Pac 12,True
 Colorado State Rams,1032.1235121525842,Pac 12,False
-Fresno State Bulldogs,1018.7837309653612,Pac 12,True
-Grand Canyon Lopes,1111.0528362537439,Mountain West,True
+Fresno State Bulldogs,1018.7837309653612,Pac 12,False
+Grand Canyon Lopes,1111.0528362537439,Mountain West,False
 Nevada Wolf Pack,1096.9847441656227,Mountain West,False
-New Mexico Lobos,1081.635402275981,Mountain West,False
-San Diego State Aztecs,1105.88239092512,Pac 12t,True
-San Jose State Spartans,1041.3276943040933,Mountain West,True
-UNLV Rebels,1020.5500001157186,Mountain West,True
+New Mexico Lobos,1097.8922902030315,Mountain West,True
+San Diego State Aztecs,1105.88239092512,Pac 12t,False
+San Jose State Spartans,1041.3276943040933,Mountain West,False
+UNLV Rebels,1020.5500001157186,Mountain West,False
 Utah State Aggies,1126.8160429255986,Pac 12,False
-Wyoming Cowboys,1074.6544569464413,Mountain West,True
+Wyoming Cowboys,1074.6544569464413,Mountain West,False
 Belmont Bruins,1014.36192969295,MVC,False
 Bradley Braves,900.153891041075,MVC,False
-Drake Bulldogs,1015.4934001612085,MVC,True
-Evansville Purple Aces,984.1181282080072,MVC,True
+Drake Bulldogs,1015.4934001612085,MVC,False
+Evansville Purple Aces,984.1181282080072,MVC,False
 Illinois State Redbirds,992.6505368402326,MVC,False
-Indiana State Sycamores,924.2803921005628,MVC,True
+Indiana State Sycamores,924.2803921005628,MVC,False
 Murray State Racers,1148.3246374788287,MVC,False
 Northern Iowa Panthers,944.9158494056445,MVC,False
-Southern Illinois Salukis,990.7756202568949,MVC,True
+Southern Illinois Salukis,990.7756202568949,MVC,False
 UIC Flames,1059.5063903106436,MVC,False
-Valparaiso Beacons,1027.0104333625213,MVC,True
+Valparaiso Beacons,1027.0104333625213,MVC,False
 Central Connecticut Blue Devils,956.0868242795685,NEC,False
-Chicago State Cougars,882.3996464011695,NEC,True
-Fairleigh Dickinson Knights,974.9235917322666,NEC,True
+Chicago State Cougars,882.3996464011695,NEC,False
+Fairleigh Dickinson Knights,974.9235917322666,NEC,False
 Le Moyne Dolphins,919.94879161367,NEC,False
-Long Island University Sharks,843.6374038586191,NEC,True
+Long Island University Sharks,843.6374038586191,NEC,False
 Mercyhurst Lakers,949.4103803029479,NEC,False
 New Haven Chargers,907.3188980065436,NEC,False
-Stonehill Skyhawks,931.0504004498708,NEC,True
-Wagner Seahawks,874.2179903177125,NEC,False
+Stonehill Skyhawks,931.0504004498708,NEC,False
+Wagner Seahawks,882.7045228439715,NEC,True
 Eastern Illinois Panthers,853.2769626646196,OVC,False
 Lindenwood Lions,921.9520086099526,OVC,False
-Little Rock Trojans,903.9518999435746,UAC,True
+Little Rock Trojans,903.9518999435746,UAC,False
 Morehead State Eagles,963.1893744843502,OVC,False
 Southeast Missouri State Redhawks,912.6805861294613,OVC,False
 SIU Edwardsville Cougars,938.0344827941913,OVC,False
 Southern Indiana Screaming Eagles,917.4381223984803,OVC,False
 Tennessee State Tigers,1007.6995435334029,OVC,False
-Tennessee Tech Golden Eagles,1090.7863513344282,Southern,True
-UT Martin Skyhawks,977.2451319921238,OVC,True
+Tennessee Tech Golden Eagles,1090.7863513344282,Southern,False
+UT Martin Skyhawks,977.2451319921238,OVC,False
 Western Illinois Leathernecks,896.1212371103727,OVC,False
-American University Eagles,980.5950211436644,Patriot,True
+American University Eagles,980.5950211436644,Patriot,False
 Army Black Knights,914.3914061870792,Patriot,False
 Boston University Terriers,1042.6496862048962,Patriot,False
 Bucknell Bison,936.1981781359157,Patriot,False
-Colgate Raiders,1014.7823030073168,Patriot,True
+Colgate Raiders,1014.7823030073168,Patriot,False
 Holy Cross Crusaders,859.1853813997714,Patriot,False
 Lafayette Leopards,925.2817906021531,Patriot,False
-Lehigh Mountain Hawks,933.831109315894,Patriot,True
+Lehigh Mountain Hawks,933.831109315894,Patriot,False
 Loyola Maryland Greyhounds,876.5506444442833,Patriot,False
 Navy Midshipmen,900.7244368454022,Patriot,False
 Alabama Crimson Tide,1075.274086103871,SEC,False
-Arkansas Razorbacks,1093.177223625834,SEC,True
-Auburn Tigers,1092.901445679403,SEC,True
+Arkansas Razorbacks,1093.177223625834,SEC,False
+Auburn Tigers,1092.901445679403,SEC,False
 Florida Gators,1133.8459546170452,SEC,False
 Georgia Bulldogs,1110.4366068631434,SEC,False
-Kentucky Wildcats,1117.9646516438477,SEC,True
-LSU Tigers,1192.4544014377766,SEC,True
+Kentucky Wildcats,1117.9646516438477,SEC,False
+LSU Tigers,1192.4544014377766,SEC,False
 Mississippi State Bulldogs,1106.517438723469,SEC,False
-Missouri Tigers,1062.6944702109813,SEC,True
-Oklahoma Sooners,1074.9005311484377,SEC,True
-Ole Miss Rebels,1188.9038262611239,SEC,True
-South Carolina Gamecocks,1113.6206470236348,SEC,True
+Missouri Tigers,1062.6944702109813,SEC,False
+Oklahoma Sooners,1074.9005311484377,SEC,False
+Ole Miss Rebels,1188.9038262611239,SEC,False
+South Carolina Gamecocks,1113.6206470236348,SEC,False
 Tennessee Volunteers,1098.6168860011867,SEC,False
 Texas Longhorns,1201.1002177231471,SEC,False
 Texas A&M Aggies,1161.9268524497106,SEC,False
 Vanderbilt Commodores,1216.029960484545,SEC,False
-Chattanooga Mocs,973.0475297657756,Southern,True
-East Tennessee State Buccaneers,1024.1495138398532,Southern,True
-Furman Paladins,1043.5121164165205,Southern,True
-Mercer Bears,964.5049988085007,Southern,True
-Samford Bulldogs,1011.6920544872896,Southern,True
+Chattanooga Mocs,973.0475297657756,Southern,False
+East Tennessee State Buccaneers,1024.1495138398532,Southern,False
+Furman Paladins,1043.5121164165205,Southern,False
+Mercer Bears,964.5049988085007,Southern,False
+Samford Bulldogs,1011.6920544872896,Southern,False
 The Citadel Bulldogs,904.9131448366637,Southern,False
 UNC Greensboro Spartans,908.8103046945942,Southern,False
 VMI Keydets,959.0466254916535,Southern,False
-Western Carolina Catamounts,958.514003579013,Southern,True
-Wofford Terriers,937.5276668174776,Southern,True
+Western Carolina Catamounts,958.514003579013,Southern,False
+Wofford Terriers,937.5276668174776,Southern,False
 East Texas A&M Lions,890.4689000285651,Southland,False
-Houston Christian Huskies,1008.030331111366,Southland,True
+Houston Christian Huskies,1008.030331111366,Southland,False
 Incarnate Word Cardinals,869.9111387338628,Southland,False
 Lamar Cardinals,995.7067907756516,Southland,False
 McNeese Cowboys,1054.113122465186,Southland,False
 New Orleans Privateers,866.9204303771805,Southland,False
 Nicholls Colonels,887.3552925526782,Southland,False
 Northwestern State Demons,1004.5827569922716,Southland,False
-SE Louisiana Lions,960.1176036242163,Southland,False
+SE Louisiana Lions,945.8231884940271,Southland,True
 Stephen F. Austin Lumberjacks,1003.6533743323375,Southland,False
 Texas A&M-Corpus Christi Islanders,987.1201567028578,Southland,False
 UT Rio Grande Valley Vaqueros,976.690841492683,Southland,False
 Denver Pioneers,948.7764978060746,WCC,False
 Kansas City Roos,988.8700349256858,Summit,False
-North Dakota Fighting Hawks,953.4886412011805,Summit,True
-North Dakota State Bison,916.477110576426,Summit,True
+North Dakota Fighting Hawks,953.4886412011805,Summit,False
+North Dakota State Bison,916.477110576426,Summit,False
 Omaha Mavericks,928.8624126919955,Summit,False
 Oral Roberts Golden Eagles,975.884293470658,Summit,False
 South Dakota Coyotes,964.3758335883414,Summit,False
 South Dakota State Jackrabbits,1014.9669436066893,Summit,False
-St. Thomas-Minnesota Tommies,1001.3705881753607,Summit,True
+St. Thomas-Minnesota Tommies,1001.3705881753607,Summit,False
 App State Mountaineers,1016.0892863696992,Sun Belt,False
 Arkansas State Red Wolves,1071.1332859810327,Sun Belt,False
-Coastal Carolina Chanticleers,968.1968791063914,Sun Belt,True
+Coastal Carolina Chanticleers,968.1968791063914,Sun Belt,False
 Georgia Southern Eagles,894.0737898888057,Sun Belt,False
 Georgia State Panthers,966.0586915494098,Sun Belt,False
-James Madison Dukes,1050.9365396381977,Sun Belt,True
-Louisiana Ragin' Cajuns,940.4593530617518,Sun Belt,True
+James Madison Dukes,1050.9365396381977,Sun Belt,False
+Louisiana Ragin' Cajuns,940.4593530617518,Sun Belt,False
 Marshall Thundering Herd,1014.5227991465597,Sun Belt,False
 Old Dominion Monarchs,1046.6475781038614,Sun Belt,False
 South Alabama Jaguars,974.3684986994296,Sun Belt,False
-Southern Miss Golden Eagles,917.5217855024276,Sun Belt,True
+Southern Miss Golden Eagles,917.5217855024276,Sun Belt,False
 Texas State Bobcats,1120.4485762055401,Pac 12,False
 Troy Trojans,937.3642352717238,Sun Belt,False
 UL Monroe Warhawks,862.6309760717071,Sun Belt,False
-Alabama A&M Bulldogs,927.3513622098035,SWAC,True
-Alabama State Hornets,878.6727933363774,SWAC,True
+Alabama A&M Bulldogs,927.3513622098035,SWAC,False
+Alabama State Hornets,878.6727933363774,SWAC,False
 Alcorn State Braves,767.0961804875367,SWAC,False
 Arkansas-Pine Bluff Golden Lions,760.5126183056593,SWAC,False
-Bethune-Cookman Wildcats,912.2364785182268,SWAC,True
+Bethune-Cookman Wildcats,912.2364785182268,SWAC,False
 Florida A&M Rattlers,779.4678755376001,SWAC,False
 Grambling Tigers,952.7677678766245,SWAC,False
-Jackson State Tigers,846.8108500679704,SWAC,True
-Mississippi Valley State Delta Devils,817.9622239522768,SWAC,True
+Jackson State Tigers,846.8108500679704,SWAC,False
+Mississippi Valley State Delta Devils,817.9622239522768,SWAC,False
 Prairie View A&M Panthers,884.4593888645668,SWAC,False
 Southern Jaguars,828.0911694824473,SWAC,False
-Texas Southern Tigers,862.6431922003651,SWAC,True
+Texas Southern Tigers,862.6431922003651,SWAC,False
 Abilene Christian Wildcats,974.1059115094333,UAC,False
 California Baptist Lancers,941.1429755705199,Big West,False
-Southern Utah Thunderbirds,872.3390572730477,Big Sky,True
+Southern Utah Thunderbirds,872.3390572730477,Big Sky,False
 Tarleton State Texans,966.0269633384835,UAC,False
 UT Arlington Mavericks,963.7102412611052,UAC,False
 Utah Tech Trailblazers,949.4548089122687,Big Sky,False
 Utah Valley Wolverines,976.7091038287055,Big West,False
 Gonzaga Bulldogs,1067.1872550021421,Pac 12,False
-Loyola Marymount Lions,993.2749372780924,WCC,True
-Oregon State Beavers,1133.545811029884,Pac 12,False
-Pacific Tigers,1009.2071167057504,WCC,True
+Loyola Marymount Lions,993.2749372780924,WCC,False
+Oregon State Beavers,1103.9154337931423,Pac 12,True
+Pacific Tigers,1009.2071167057504,WCC,False
 Pepperdine Waves,1038.0664617388193,WCC,False
-Portland Pilots,991.2038036224213,WCC,True
-San Diego Toreros,1044.6507108637127,WCC,True
+Portland Pilots,991.2038036224213,WCC,False
+San Diego Toreros,1044.6507108637127,WCC,False
 San Francisco Dons,1003.1833217186933,WCC,False
-Santa Clara Broncos,1070.966175546242,WCC,False
-Seattle U Redhawks,1108.201833391342,WCC,True
-Saint Mary's Gaels,1111.332571552591,WCC,True
-Washington State Cougars,950.9796363324502,Pac 12,True
+Santa Clara Broncos,1100.5965527829837,WCC,True
+Seattle U Redhawks,1108.201833391342,WCC,False
+Saint Mary's Gaels,1111.332571552591,WCC,False
+Washington State Cougars,950.9796363324502,Pac 12,False
 West Florida Argonauts,861.9086451117367,ASUN,False
