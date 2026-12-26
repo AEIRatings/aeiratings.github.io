@@ -26,7 +26,7 @@ North Texas,1062.822756551722,American,,False
 Rice,896.4720602629878,American,,False
 South Florida,1012.1859004995699,American,,False
 Temple,923.102908390679,American,,False
-Tulane,961.1236271984362,American,,True
+Tulane,961.1236271984362,American,,False
 Tulsa,1068.3678070044866,American,,False
 UAB,993.0233451538443,American,,False
 UTSA,1046.7617301001856,American,,False
@@ -138,9 +138,9 @@ New Mexico,1145.0621419719296,Mountain West,,False
 North Dakota State,1091.9206088460585,Mountain West,,False
 Northern Illinois,836.0082116135102,Mountain West,,False
 San Jose State,944.3927886422292,Mountain West,,False
-UNLV,1065.8005429347813,Mountain West,,True
+UNLV,1065.8005429347813,Mountain West,,False
 UTEP,819.7777325481499,Mountain West,,False
-Wyoming,1032.1478434046687,Mountain West,,True
+Wyoming,1032.1478434046687,Mountain West,,False
 Illinois State,744.5046488531136,MVC,,False
 Indiana State,566.3793612908213,MVC,,False
 Murray State,639.7401316811815,MVC,,False
@@ -170,7 +170,7 @@ Boise State,1084.8167423457762,PAC 12,,False
 Colorado State,860.6244386150968,PAC 12,,False
 Fresno State,1033.3257469856674,PAC 12,,False
 Oregon State,1020.7009602791685,PAC 12,,False
-San Diego State,954.0522201501167,PAC 12,,True
+San Diego State,954.0522201501167,PAC 12,,False
 Texas State,1079.9543415542498,PAC 12,,False
 Utah State,975.5942174020953,PAC 12,,False
 Washington State,954.2529760247432,PAC 12,,False
