@@ -8,12 +8,12 @@ Georgia Tech,923.723544328944,ACC,,False
 Louisville,1089.8793251242575,ACC,,False
 Miami,1158.593997004301,ACC,,False
 NC State,978.7465131151837,ACC,,False
-North Carolina,1033.3684439108647,ACC,,False
-Pittsburgh,962.5355791087699,ACC,,False
+North Carolina,1003.8728896037757,ACC,,True
+Pittsburgh,951.2957476674054,ACC,,True
 SMU,1039.6994349360693,ACC,,False
 Stanford,1022.8843088055957,ACC,,False
 Syracuse,970.8609520380245,ACC,,False
-Virginia,1046.0451015584292,ACC,,False
+Virginia,1033.1410259972606,ACC,,True
 Virginia Tech,973.9974342353457,ACC,,False
 Wake Forest,1196.2607660550602,ACC,,False
 Army,1017.9892004497791,American,,False
@@ -30,15 +30,15 @@ Tulane,961.1236271984362,American,,False
 Tulsa,1068.3678070044866,American,,False
 UAB,993.0233451538443,American,,False
 UTSA,1046.7617301001856,American,,False
-Illinois,1006.5556377227912,Big 10,,False
+Illinois,1036.0511920298802,Big 10,,True
 Indiana,1116.9572956316388,Big 10,,False
 Iowa,1150.470813429198,Big 10,,False
 Maryland,960.2160010123024,Big 10,,False
 Michigan,980.5524585366634,Big 10,,False
 Michigan State,962.8732606843456,Big 10,,False
-Minnesota,985.74993901657,Big 10,,False
+Minnesota,965.1516149092421,Big 10,,True
 Nebraska,1042.0426487006812,Big 10,,False
-Northwestern,1047.2186445723219,Big 10,,False
+Northwestern,1060.1227201334905,Big 10,,True
 Ohio State,1095.1804977286438,Big 10,,False
 Oregon,1092.2201703794206,Big 10,,False
 Penn State,1047.0304622562858,Big 10,,False
@@ -61,7 +61,7 @@ Kansas State,938.2047533974327,Big 12,,False
 Oklahoma State,1071.3935373548165,Big 12,,False
 TCU,1010.1740708481483,Big 12,,False
 Texas Tech,1141.2126077204791,Big 12,,False
-UCF,996.384571494908,Big 12,,False
+UCF,1016.9828956022359,Big 12,,True
 Utah,1163.4183072963635,Big 12,,False
 West Virginia,969.1186966003107,Big 12,,False
 Cal Poly,606.1103688594252,Big Sky,,False
@@ -116,7 +116,7 @@ Akron,868.6983515905748,MAC,,False
 Ball State,902.4365097709915,MAC,,False
 Bowling Green,906.1546620848055,MAC,,False
 Buffalo,1035.602592931384,MAC,,False
-Central Michigan,995.3581729515649,MAC,,False
+Central Michigan,967.8779747790982,MAC,,True
 Eastern Michigan,941.631976638286,MAC,,False
 Kent State,875.2188421486504,MAC,,False
 Massachusetts,945.8783273865424,MAC,,False
@@ -236,10 +236,10 @@ Arkansas State,957.2822637983088,Sun Belt,,False
 Coastal Carolina,936.2268783737123,Sun Belt,,False
 Georgia Southern,1138.6143348761723,Sun Belt,,False
 Georgia State,981.5949458093612,Sun Belt,,False
-James Madison,1077.5751416667174,Sun Belt,,False
+James Madison,1088.8149731080819,Sun Belt,,True
 Louisiana,1080.474989345739,Sun Belt,,False
 Louisiana Tech,1046.4570726305417,Sun Belt,,False
-Marshall,966.1381948801956,Sun Belt,,False
+Marshall,993.6183930526623,Sun Belt,,True
 Old Dominion,906.3944964538341,Sun Belt,,False
 South Alabama,978.1039044636399,Sun Belt,,False
 Southern Miss,939.870734728517,Sun Belt,,False
