@@ -161,12 +161,7 @@ Drake Bulldogs,Murray State Racers,2027-01-01
 Charleston Southern Buccaneers,Longwood Lancers,2027-01-01
 UIC Flames,Belmont Bruins,2027-01-01
 Fairfield Stags,Rider Broncs,2027-01-01
-Southern Jaguars,Texas Southern Tigers,2027-01-01
-Grambling Tigers,Prairie View A&M Panthers,2027-01-01
-South Carolina State Bulldogs,Howard Bison,2027-01-01
 Maryland Eastern Shore Hawks,Morgan State Bears,2027-01-01
-Bethune-Cookman Wildcats,Florida A&M Rattlers,2027-01-01
-Hawai'i Rainbow Warriors,San Jose State Spartans,2027-01-01
 Arizona Wildcats,Iowa State Cyclones,2027-01-02
 Texas Tech Red Raiders,Cincinnati Bearcats,2027-01-02
 Kentucky Wildcats,Oklahoma Sooners,2027-01-02
@@ -228,6 +223,7 @@ Southern Illinois Salukis,Valparaiso Beacons,2027-01-02
 Southern Miss Golden Eagles,Georgia Southern Eagles,2027-01-02
 Toledo Rockets,Central Michigan Chippewas,2027-01-02
 South Carolina Gamecocks,LSU Tigers,2027-01-02
+Bethune-Cookman Wildcats,Florida A&M Rattlers,2027-01-02
 Virginia Tech Hokies,Wake Forest Demon Deacons,2027-01-02
 Florida International Panthers,Sam Houston Bearkats,2027-01-02
 Michigan State Spartans,Nebraska Cornhuskers,2027-01-02
@@ -249,12 +245,14 @@ Missouri State Bears,New Mexico State Aggies,2027-01-02
 North Carolina A&T Aggies,Charleston Cougars,2027-01-02
 Missouri Tigers,Arkansas Razorbacks,2027-01-02
 George Mason Patriots,Rhode Island Rams,2027-01-02
+South Carolina State Bulldogs,Howard Bison,2027-01-02
 New Orleans Privateers,Northwestern State Demons,2027-01-02
 Incarnate Word Cardinals,Houston Christian Huskies,2027-01-02
 Southern Indiana Screaming Eagles,Southeast Missouri State Redhawks,2027-01-02
 SIU Edwardsville Cougars,Western Illinois Leathernecks,2027-01-02
 UT Martin Skyhawks,Lindenwood Lions,2027-01-02
 Tennessee State Tigers,Eastern Illinois Panthers,2027-01-02
+Southern Jaguars,Texas Southern Tigers,2027-01-02
 Delaware State Hornets,Coppin State Eagles,2027-01-02
 Indiana State Sycamores,Illinois State Redbirds,2027-01-02
 North Florida Ospreys,Tarleton State Texans,2027-01-02
@@ -263,7 +261,9 @@ North Alabama Lions,Lipscomb Bisons,2027-01-02
 Southern Utah Thunderbirds,Idaho Vandals,2027-01-02
 Utah Tech Trailblazers,Eastern Washington Eagles,2027-01-02
 East Tennessee State Buccaneers,Samford Bulldogs,2027-01-02
+Hawai'i Rainbow Warriors,San Jose State Spartans,2027-01-02
 Western Kentucky Hilltoppers,Jacksonville State Gamecocks,2027-01-02
+Grambling Tigers,Prairie View A&M Panthers,2027-01-02
 Texas A&M-Corpus Christi Islanders,UT Rio Grande Valley Vaqueros,2027-01-02
 SE Louisiana Lions,Stephen F. Austin Lumberjacks,2027-01-02
 Florida Gators,Texas Longhorns,2027-01-02
