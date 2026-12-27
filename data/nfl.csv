@@ -1,33 +1,33 @@
 Team,Elo,Division,Notes,RatingUpdated
-Buffalo Bills,1116.2018374816246,AFC East,,True
+Buffalo Bills,1116.2018374816246,AFC East,,False
 Miami Dolphins,863.6047257670274,AFC East,,False
 New England Patriots,1037.7146843572618,AFC East,,False
 New York Jets,963.3924200982743,AFC East,,False
 Baltimore Ravens,935.4504690420735,AFC North,,False
-Cincinnati Bengals,1036.5702669718798,AFC North,,False
+Cincinnati Bengals,1049.8516648041082,AFC North,,True
 Cleveland Browns,1009.8216606259139,AFC North,,False
 Pittsburgh Steelers,1023.2840225909736,AFC North,,False
 Houston Texans,990.9230081452356,AFC South,,False
-Indianapolis Colts,925.0533627513375,AFC South,,False
+Indianapolis Colts,911.7719649191092,AFC South,,True
 Jacksonville Jaguars,1085.6708446797961,AFC South,,False
 Tennessee Titans,930.4820957193793,AFC South,,False
-Denver Broncos,1049.3897469211458,AFC West,,True
+Denver Broncos,1049.3897469211458,AFC West,,False
 Kansas City Chiefs,1044.701385528439,AFC West,,False
 Las Vegas Raiders,924.7092056789999,AFC West,,False
 Los Angeles Chargers,908.1030147317106,AFC West,,False
 Dallas Cowboys,949.7030099518882,NFC East,,False
 New York Giants,1010.5372418142414,NFC East,,False
 Philadelphia Eagles,896.3993776000408,NFC East,,False
-Washington Commanders,979.8191617338098,NFC East,,False
-Chicago Bears,1096.1189122375833,NFC North,,True
+Washington Commanders,1003.598609336952,NFC East,,True
+Chicago Bears,1096.1189122375833,NFC North,,False
 Detroit Lions,1086.5364763921084,NFC North,,False
-Green Bay Packers,1031.368823609239,NFC North,,True
-Minnesota Vikings,1055.592585539201,NFC North,,False
+Green Bay Packers,1031.368823609239,NFC North,,False
+Minnesota Vikings,1031.8131379360589,NFC North,,True
 Atlanta Falcons,938.0363175159285,NFC South,,False
 Carolina Panthers,1047.478055537347,NFC South,,False
 New Orleans Saints,948.5905413549013,NFC South,,False
 Tampa Bay Buccaneers,965.624557932246,NFC South,,False
 Arizona Cardinals,890.0031620393331,NFC West,,False
-Los Angeles Rams,1033.7597144702413,NFC West,,True
+Los Angeles Rams,1033.7597144702413,NFC West,,False
 San Francisco 49ers,1130.1718998418016,NFC West,,False
-Seattle Seahawks,1095.187411339017,NFC West,,True
+Seattle Seahawks,1095.187411339017,NFC West,,False
