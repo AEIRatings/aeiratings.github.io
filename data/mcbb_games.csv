@@ -1,18 +1,4 @@
 away team,home team,game date (Pacific)
-Virginia Cavaliers,Clemson Tigers,2026-12-29
-Texas A&M-Corpus Christi Islanders,Houston Cougars,2026-12-29
-Harvard Crimson,Bryant Bulldogs,2026-12-29
-Stonehill Skyhawks,Dartmouth Big Green,2026-12-29
-Houston Christian Huskies,Oklahoma State Cowboys,2026-12-29
-Bethune-Cookman Wildcats,Cincinnati Bearcats,2026-12-29
-Long Island University Sharks,Florida Gators,2026-12-29
-Delaware State Hornets,Rutgers Scarlet Knights,2026-12-29
-South Carolina State Bulldogs,South Carolina Gamecocks,2026-12-29
-Coppin State Eagles,UMBC Retrievers,2026-12-29
-Syracuse Orange,Florida State Seminoles,2026-12-29
-Maine Black Bears,Brown Bears,2026-12-29
-Columbia Lions,UAlbany Great Danes,2026-12-29
-Radford Highlanders,Maryland Terrapins,2026-12-29
 Seattle U Redhawks,Illinois Fighting Illini,2026-12-29
 Norfolk State Spartans,Tennessee Volunteers,2026-12-29
 Fairleigh Dickinson Knights,Villanova Wildcats,2026-12-29
@@ -20,11 +6,11 @@ Quinnipiac Bobcats,Rider Broncs,2026-12-29
 Siena Saints,Fairfield Stags,2026-12-29
 Northern Iowa Panthers,Belmont Bruins,2026-12-29
 Drake Bulldogs,Indiana State Sycamores,2026-12-29
-Iona Gaels,Merrimack Warriors,2026-12-29
 Marist Red Foxes,Mount St. Mary's Mountaineers,2026-12-29
 Mississippi Valley State Delta Devils,Baylor Bears,2026-12-29
 North Florida Ospreys,Georgia Bulldogs,2026-12-29
 Northwestern State Demons,Stephen F. Austin Lumberjacks,2026-12-29
+Iona Gaels,Merrimack Warriors,2026-12-29
 East Texas A&M Lions,Texas Longhorns,2026-12-29
 Pennsylvania Quakers,Michigan State Spartans,2026-12-29
 Alcorn State Braves,Vanderbilt Commodores,2026-12-29
@@ -153,7 +139,6 @@ Fairfield Stags,Rider Broncs,2027-01-01
 Maryland Eastern Shore Hawks,Morgan State Bears,2027-01-01
 Arizona Wildcats,Iowa State Cyclones,2027-01-02
 Texas Tech Red Raiders,Cincinnati Bearcats,2027-01-02
-Kentucky Wildcats,Oklahoma Sooners,2027-01-02
 Kansas State Wildcats,Baylor Bears,2027-01-02
 Rutgers Scarlet Knights,Purdue Boilermakers,2027-01-02
 Ohio State Buckeyes,Iowa Hawkeyes,2027-01-02
@@ -215,6 +200,7 @@ Bethune-Cookman Wildcats,Florida A&M Rattlers,2027-01-02
 Virginia Tech Hokies,Wake Forest Demon Deacons,2027-01-02
 Florida International Panthers,Sam Houston Bearkats,2027-01-02
 Michigan State Spartans,Nebraska Cornhuskers,2027-01-02
+Kentucky Wildcats,Oklahoma Sooners,2027-01-02
 East Carolina Pirates,UAB Blazers,2027-01-02
 St. Bonaventure Bonnies,Saint Louis Billikens,2027-01-02
 Saint Joseph's Hawks,George Washington Revolutionaries,2027-01-02
