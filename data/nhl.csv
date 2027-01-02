@@ -1,33 +1,33 @@
 Team,Elo,Division,Notes,RatingUpdated
-Florida Panthers,1012.6027816496917,E Atlantic,,False
-Boston Bruins,975.3119093652994,E Atlantic,,False
-Montreal Canadiens,1012.9970858715719,E Atlantic,,True
+Florida Panthers,1012.1906692244382,E Atlantic,,True
+Boston Bruins,977.0228190264007,E Atlantic,,True
+Montreal Canadiens,1012.9970858715719,E Atlantic,,False
 Toronto Maple Leafs,980.5027142273161,E Atlantic,,False
-Detroit Red Wings,1004.3446186859128,E Atlantic,,True
-Ottawa Senators,1026.8844754336299,E Atlantic,,True
-Tampa Bay Lightning,957.7000894239709,E Atlantic,,True
+Detroit Red Wings,1004.3446186859128,E Atlantic,,False
+Ottawa Senators,1026.8844754336299,E Atlantic,,False
+Tampa Bay Lightning,957.7000894239709,E Atlantic,,False
 Buffalo Sabres,1018.6273928114467,E Atlantic,,False
-Carolina Hurricanes,1075.167514890149,E Metropolitan,,True
-Washington Capitals,1033.594448885942,E Metropolitan,,True
-Pittsburgh Penguins,971.4856756287165,E Metropolitan,,True
-New York Rangers,1010.0244528825036,E Metropolitan,,True
-Columbus Blue Jackets,997.992607337618,E Metropolitan,,True
-New Jersey Devils,988.9730654219647,E Metropolitan,,False
-Philadelphia Flyers,981.7846252395677,E Metropolitan,,False
+Carolina Hurricanes,1075.167514890149,E Metropolitan,,False
+Washington Capitals,1033.594448885942,E Metropolitan,,False
+Pittsburgh Penguins,962.6839895158647,E Metropolitan,,True
+New York Rangers,1010.0244528825036,E Metropolitan,,False
+Columbus Blue Jackets,997.992607337618,E Metropolitan,,False
+New Jersey Devils,984.8004961754325,E Metropolitan,,True
+Philadelphia Flyers,994.2600511627836,E Metropolitan,,True
 New York Islanders,980.0542914028953,E Metropolitan,,False
-Colorado Avalanche,1026.7339615700885,W Central,,True
-Dallas Stars,997.096492389781,W Central,,True
-Winnipeg Jets,990.5784040847036,W Central,,True
-Nashville Predators,1013.2683818132625,W Central,,False
-Minnesota Wild,986.6832129566259,W Central,,False
-St. Louis Blues,1022.1523521523542,W Central,,True
-Utah Mammoth,994.4832014518174,W Central,,True
-Chicago Blackhawks,981.0819614635893,W Central,,False
+Colorado Avalanche,1026.7339615700885,W Central,,False
+Dallas Stars,997.096492389781,W Central,,False
+Winnipeg Jets,990.5784040847036,W Central,,False
+Nashville Predators,1013.680494238516,W Central,,True
+Minnesota Wild,995.4848990694777,W Central,,True
+St. Louis Blues,1022.1523521523542,W Central,,False
+Utah Mammoth,994.4832014518174,W Central,,False
+Chicago Blackhawks,979.371051802488,W Central,,True
 Seattle Kraken,980.1847252075888,W Pacific,,False
-Vegas Golden Knights,999.0600664486693,W Pacific,,True
+Vegas Golden Knights,999.0600664486693,W Pacific,,False
 Edmonton Oilers,1026.1007547910565,W Pacific,,False
 Vancouver Canucks,943.9629994257177,W Pacific,,False
-Anaheim Ducks,988.8939693272453,W Pacific,,False
-San Jose Sharks,1003.6565598423354,W Pacific,,False
+Anaheim Ducks,993.0665385737775,W Pacific,,True
+San Jose Sharks,991.1811339191195,W Pacific,,True
 Los Angeles Kings,1021.5366610825042,W Pacific,,False
-Calgary Flames,996.4785468344644,W Pacific,,True
+Calgary Flames,996.4785468344644,W Pacific,,False
